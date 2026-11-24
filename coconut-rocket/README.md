@@ -18,9 +18,10 @@ All images come from the game's own drawing code. In the CoconutRocket repo run
 target with `SITE_ASSETS`). The pilot canvas is 278 x 589 with the pilot's visual centre at (139.5, 174.5), which is
 why `.pilot` uses `translate: -50% -29.6%`.
 
-## At launch
+## Store links
 
-- Put the App Store and Google Play URLs in `storeLinks` in `script.js`. Until then each button opens the "coming soon" dialog. The App Store link needs no country.
+- The game is on the App Store. The link is in `storeLinks` in `script.js`, and in the buttons and JSON-LD in `index.html`. Keep it without a country: on an iPhone a `/us/` link is passed to the App Store app with the country, and a link without one opens the player's own storefront.
+- Android is not out. When it is, put the Google Play URL in `storeLinks`. Until then that button opens the "coming soon" dialog.
 - In `index.html`, the JSON-LD says `"gamePlatform": "iOS"`; add Android when it ships.
 - AdMob's `app-ads.txt` is at the site root and already lists the publisher ID.
 

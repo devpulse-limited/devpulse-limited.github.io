@@ -27,7 +27,7 @@ The service names and logos shown on the AuthSome page are examples. AuthSome is
 - [AuthSome](https://devpulse.co.uk/authsome/): A free authenticator app for iPhone, iPad and Mac that makes 2FA codes. Coming soon to the App Store. Its facts are above.
 - [Kids Paint](https://devpulse.co.uk/kidspaint/): A colouring and drawing app for kids on iPhone and iPad, with no ads. Free on the App Store. Its facts are below.
 - [TwinFin](https://devpulse.co.uk/twinfin/): A one thumb arcade game for iPhone with a new level every day.
-- [Coconut Rocket](https://devpulse.co.uk/coconut-rocket/): An endless arcade climber for iPhone.
+- [Coconut Rocket](https://devpulse.co.uk/coconut-rocket/): An endless arcade climber for iPhone. Free on the App Store at https://apps.apple.com/app/coconut-rocket-fly-up-dodge/id6833490206 and coming soon to Android.
 - [All apps](https://devpulse.co.uk/apps/): Every DevPulse app, including the free Mac utilities FannyBoost and ScreenBoost.
 
 ## AuthSome

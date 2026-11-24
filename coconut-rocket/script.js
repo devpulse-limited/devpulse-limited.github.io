@@ -1,9 +1,9 @@
 'use strict';
 
-// The store listings. Both stay null (a "coming soon" message) until the game is out. The App Store link needs no
-// country in it: the App Store opens each player's own storefront.
+// The store listings. Google Play stays null (a "coming soon" message) until the game is out there. The App Store link
+// has no country in it, so the App Store app opens each player's own storefront.
 const storeLinks = {
-  'App Store': null,
+  'App Store': 'https://apps.apple.com/app/coconut-rocket-fly-up-dodge/id6833490206',
   'Google Play': null,
 };
 
@@ -20,7 +20,6 @@ for (const link of document.querySelectorAll('[data-store]')) {
   } else if (comingSoon) {
     link.addEventListener('click', event => {
       event.preventDefault();
-      document.querySelector('#store-name').textContent = store === 'App Store' ? 'the App Store' : 'Google Play';
       comingSoon.showModal();
     });
   }
