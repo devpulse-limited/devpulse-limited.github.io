@@ -1,32 +1,5 @@
 'use strict';
 
-// Until AuthSome is out, the App Store badge is a button that opens the "coming soon" dialog. Without scripts it stays
-// a label on glass, which says the same. At launch it becomes a link in index.html and this goes (README, "At launch").
-const comingSoon = document.querySelector('#coming-soon');
-const badge = document.querySelector('[data-coming-soon]');
-if (badge && comingSoon) {
-  const button = document.createElement('button');
-  button.type = 'button';
-  button.className = badge.className;
-  button.setAttribute('aria-haspopup', 'dialog');
-  button.append(...badge.childNodes);
-  button.addEventListener('click', () => comingSoon.showModal());
-  badge.replaceWith(button);
-}
-for (const button of document.querySelectorAll('[data-close-dialog]')) {
-  button.addEventListener('click', () => button.closest('dialog').close());
-}
-// A click on the backdrop closes the dialog too. The backdrop's clicks arrive at the dialog itself, as do clicks on its
-// own padding, so the click has to fall outside its box.
-if (comingSoon) {
-  comingSoon.addEventListener('click', event => {
-    if (event.target !== comingSoon) return;
-    const box = comingSoon.getBoundingClientRect();
-    const inside = event.clientX >= box.left && event.clientX <= box.right && event.clientY >= box.top && event.clientY <= box.bottom;
-    if (!inside) comingSoon.close();
-  });
-}
-
 // ---- Brand colours, worked out as the app does (BrandPalette.swift and SRGBColor.swift in the AuthSome repo) ----
 // Colours are [red, green, blue] from 0 to 1. Keep the numbers here in step with the app's.
 const WHITE = [1, 1, 1];

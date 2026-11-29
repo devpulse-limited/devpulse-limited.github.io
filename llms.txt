@@ -6,7 +6,7 @@ AuthSome is a free authenticator app made by DevPulse. It makes the short codes 
 
 - Price: free. No ads, no subscription, no purchases and no sign up.
 - Platforms: iPhone with iOS 26 or later, iPad with iPadOS 26 or later and Mac with macOS 26 or later. One app for all three. There is no Android or Apple Watch version.
-- Status: coming soon to the App Store. It is not available to download yet.
+- Status: available now, free on the App Store at https://apps.apple.com/app/authsome-2fa-authenticator/id6835941768
 - Profiles: each Profile, such as Personal or Work, holds its own Accounts, and the user sees only the Profile they are in. Inside a Profile, Accounts can be sorted into Folders.
 - AutoFill: AuthSome suggests the 2FA code above the keyboard when a sign in page asks for one. The user confirms with Face ID or Touch ID.
 - Backup and sync: Accounts are backed up privately to iCloud and appear on the other devices signed in to the same Apple Account, so a new device already has them. Everything the user adds is end to end encrypted, including Secrets and recovery codes. Apple cannot read it and neither can DevPulse.
@@ -24,7 +24,7 @@ The service names and logos shown on the AuthSome page are examples. AuthSome is
 
 ## Apps
 
-- [AuthSome](https://devpulse.co.uk/authsome/): A free authenticator app for iPhone, iPad and Mac that makes 2FA codes. Coming soon to the App Store. Its facts are above.
+- [AuthSome](https://devpulse.co.uk/authsome/): A free authenticator app for iPhone, iPad and Mac that makes 2FA codes. Free on the App Store at https://apps.apple.com/app/authsome-2fa-authenticator/id6835941768 Its facts are above.
 - [Kids Paint](https://devpulse.co.uk/kidspaint/): A colouring and drawing app for kids on iPhone and iPad, with no ads. Free on the App Store. Its facts are below.
 - [TwinFin](https://devpulse.co.uk/twinfin/): A one thumb arcade game for iPhone with a new level every day.
 - [Coconut Rocket](https://devpulse.co.uk/coconut-rocket/): An endless arcade climber for iPhone. Free on the App Store at https://apps.apple.com/app/coconut-rocket-fly-up-dodge/id6833490206 and coming soon to Android.

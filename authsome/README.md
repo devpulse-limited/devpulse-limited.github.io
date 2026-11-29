@@ -32,7 +32,6 @@ The Apps page (`../apps/index.html`) has AuthSome's card (`.as-feature`) and nam
   turn every 30 seconds with the countdown ring. Each Account starts from a digit of its own, its place in its Profile, so two services show different samples at the same moment. The page does not work real codes out. The ring is run down by the
   browser's own animation, not redrawn each frame, and steps once a second with Reduce Motion.
 - **Links in the list.** The rows of What AuthSome Does link the words they already have to the guide, support answer or policy that says more. The page gets no new sections for this. "recovery codes" links to the support answer that explains them (`support/#where-can-i-keep-recovery-codes`). Every question on the support page has an id made from its words, so reword a question and its links together. `check.py` finds a link whose id is gone.
-- **The dialog.** Its button comes before its link to the guides in the HTML, so the dialog opens with the focus on Got It.
 - **The line above the tiles** says the screen can be tried and the 2FA codes are samples. It is in the HTML, and the
   no-script style hides it.
 - **On a phone** (760px and under) the chosen Account sits above the App Store badge, by `order` in `styles.css`,
@@ -48,7 +47,7 @@ The Apps page (`../apps/index.html`) has AuthSome's card (`.as-feature`) and nam
   HTML, with nothing between its tags. The tiles' heights (one for the phone layout, one for the wider one) were
   measured for the first Profile, so measure again if its Accounts or Folders change.
 - **Without `accounts.js`**, if it fails to load, `script.js` sets `no-demo` on the page, which then stands as it
-  does without scripts, and puts the Mac capture in itself. The App Store badge still opens its dialog.
+  does without scripts, and puts the Mac capture in itself. The App Store badge is a plain link, so it works either way.
 - **Without scripts** the Mac capture (`mac-personal.jpg`) stands in for the tiles, the pitch stands in one column
   and the App Store badge is a label on glass, not the black button. Those styles are a `<noscript><style>` in the
   head of `index.html`, not in `styles.css`, so none of it shows for a moment before the scripts run.
@@ -107,9 +106,8 @@ data that says what to write next comes from Google Search Console (the `sc-doma
   Store privacy label is read in a browser, on the app's UK page, since a text fetch does not show it reliably.
 - **Links both ways.** The About AuthSome box links to the home page and the support page, and three support
   answers link to the guide that is the long form of the same answer. Keep those in step when a guide is renamed.
-- **At launch.** Change "coming soon" in the About AuthSome box (`build.py`, `ABOUT` and `ABOUT_SHORT`), in each
-  guide's own AuthSome section and in the table rows that say "AuthSome, coming soon", make the box's button the
-  App Store link, and give `APP` in `build.py` the same `offers` as the home page.
+- **The App Store link.** The About AuthSome box's button goes to the App Store (`STORE` in `build.py`), and `APP`
+  there carries the same `offers` as the home page.
 
 ## Being found
 
@@ -137,33 +135,25 @@ data that says what to write next comes from Google Search Console (the `sc-doma
   llms.txt layout: prose and plain bullets come before the first `##` heading, and each `##` section holds only
   links, so AuthSome's facts sit at the top and "## AuthSome" lists its three pages.
 
-## At launch
+## The App Store link
 
-- In `index.html`, replace the App Store badge (`<div class="store-button" data-coming-soon>`) with a link, so it
-  works without JavaScript: `<a class="store-button" href="https://apps.apple.com/app/id…">`, with no country in the
-  URL, and "Download on the" as its small line. Then delete the "coming soon" dialog from `index.html` and the
-  lines that open and close it at the top of `script.js`. Take the badge's rule out of the `<noscript><style>` in the head too.
-- Add the Smart App Banner to the three pages: `<meta name="apple-itunes-app" content="app-id=…">`.
-- In `index.html`, the app's JSON-LD has no `offers` while there is nothing to get. Put it back
-  (`"offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}`), add `installUrl` and `sameAs` (the App
-  Store URL), consider a `downloadUrl`, and take "Coming soon" out of the descriptions there and in the meta tags.
-- Change "Status: coming soon" and the AuthSome line under Apps in `/llms.txt`.
-- The "coming soon" dialog also states the system requirement. When the dialog goes, the footer still has it.
-- In `support/index.html`, take "coming soon" out of the first paragraph and the descriptions, rewrite the answer
-  to "When Can I Get AuthSome?" (and its copy in the `FAQPage`), and put "Make sure you have the latest version from
-  the App Store." at the start of Need a Hand?, which is the last section.
-- In `privacy/index.html`, take "and is coming soon to the App Store" out of Who We Are.
-- In `../apps/index.html`, change the card's "Coming soon to iPhone, iPad and Mac", and in its JSON-LD entry for
-  AuthSome take "Coming soon" out of the description and add `offers` as above.
-- The app has no link to these pages yet. The App Store listing needs the privacy policy URL
-  (`https://devpulse.co.uk/authsome/privacy/`) and the support URL (`https://devpulse.co.uk/authsome/support/`).
+AuthSome is on the App Store at `https://apps.apple.com/app/authsome-2fa-authenticator/id6835941768`. The address
+has no country in it, so each visitor lands in their own country's store. Keep it that way.
+
+- It is written by hand in `index.html` (the badge and the app's JSON-LD, as `offers`, `installUrl` and `sameAs`),
+  `support/index.html` (the answer to "Where Can I Get AuthSome?"), `guides/_source/build.py` (`STORE`), `/llms.txt`
+  and the Apps page's JSON-LD entry. Change them together.
+- The home, privacy and support pages carry the Smart App Banner (`<meta name="apple-itunes-app">`), which Safari
+  on iPhone and iPad shows above the page.
+- The App Store listing needs the privacy policy URL (`https://devpulse.co.uk/authsome/privacy/`) and the support
+  URL (`https://devpulse.co.uk/authsome/support/`).
 
 ## Keep in step with the app
 
 - **Privacy.** The policy and the home page's Free and Private row say what the in-app Privacy page says (SPEC §4.14 and §5):
   nothing is collected, and usage notes stay in the system log. If an analytics provider is ever chosen (ADR 0012),
   update `privacy/index.html` and its date, and the Free and Private row on the home page, before that version ships.
-- **Facts quoted on the pages**: iOS, iPadOS and macOS 26 (the home page's footer and dialog, and the support page), 44
+- **Facts quoted on the pages**: iOS, iPadOS and macOS 26 (the home page's footer, and the support page), 44
   languages and no Android or Apple Watch version (the support page), Face ID or Touch ID to
   confirm AutoFill, the lock with Face ID, Touch ID or the passcode (the login password on a Mac, which the support
   page and `/llms.txt` say), 30 days in Recently Deleted, the five seconds before the next 2FA code is copied, the

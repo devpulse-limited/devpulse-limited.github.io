@@ -42,7 +42,7 @@
     {
       "h2": "Where AuthSome Fits",
       "nav": "Where AuthSome Fits",
-      "html": "<p>AuthSome is a free authenticator app, coming soon to the App Store, that syncs your Accounts between iPhone, iPad and Mac through your own iCloud, end to end encrypted. Sign in to iCloud with the same Apple Account on each device and your Profiles, Folders and Accounts arrive by themselves. For an Account already in AuthSome, Account details can show its Secret and QR code after Face ID, Touch ID or your passcode, so you can scan it into another app or device.</p><p>It needs iOS 26, iPadOS 26 or macOS 26 or later. There is no Android, Windows or Apple Watch version, so for an iPhone and an Android phone scan the same QR code on both, or use an app that runs on both. For 2FA codes beside your browser, see <a href=\"../authenticator-app-on-mac/\">using an authenticator app on a Mac</a>.</p>"
+      "html": "<p>AuthSome is a free authenticator app on the App Store that syncs your Accounts between iPhone, iPad and Mac through your own iCloud, end to end encrypted. Sign in to iCloud with the same Apple Account on each device and your Profiles, Folders and Accounts arrive by themselves. For an Account already in AuthSome, Account details can show its Secret and QR code after Face ID, Touch ID or your passcode, so you can scan it into another app or device.</p><p>It needs iOS 26, iPadOS 26 or macOS 26 or later. There is no Android, Windows or Apple Watch version, so for an iPhone and an Android phone scan the same QR code on both, or use an app that runs on both. For 2FA codes beside your browser, see <a href=\"../authenticator-app-on-mac/\">using an authenticator app on a Mac</a>.</p>"
     }
   ],
   "faq": [

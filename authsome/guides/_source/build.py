@@ -56,14 +56,17 @@ AUTHOR = {"@type": "Person", "@id": "https://devpulse.co.uk/#junaid-younus", "na
           "url": "https://devpulse.co.uk/", "worksFor": {"@id": ORG["@id"]}}
 # The same app as the home page's JSON-LD describes in full. A page is read by itself, so each guide carries
 # enough of it for the reference to mean something. These values are copied from ../../index.html.
+STORE = "https://apps.apple.com/app/authsome-2fa-authenticator/id6835941768"
 APP = {"@type": "SoftwareApplication", "@id": BASE + "#app", "name": "AuthSome", "url": BASE,
-       "applicationCategory": "UtilitiesApplication", "operatingSystem": "iOS 26, iPadOS 26, macOS 26"}
+       "applicationCategory": "UtilitiesApplication", "operatingSystem": "iOS 26, iPadOS 26, macOS 26",
+       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP", "availability": "https://schema.org/InStock", "url": STORE},
+       "installUrl": STORE}
 # A guide that uses one of these words must explain it where it first appears, inside <dfn>.
 TERM_WORDS = {"secret key": r"\bsecret keys?\b", "entry": r"\bentr(?:y|ies)\b"}
 CAUTION_LABEL = "Caution"
 LLMS = "https://devpulse.co.uk/llms.txt"
-ABOUT = "AuthSome is a free authenticator app for iPhone, iPad and Mac, made by DevPulse. It keeps personal and work Accounts apart in Profiles and backs up to your own iCloud. It is coming soon to the App Store."
-ABOUT_SHORT = "A free authenticator app for iPhone, iPad and Mac, coming soon to the App Store."
+ABOUT = "AuthSome is a free authenticator app for iPhone, iPad and Mac, made by DevPulse. It keeps personal and work Accounts apart in Profiles and backs up to your own iCloud. It is free on the App Store."
+ABOUT_SHORT = "A free authenticator app for iPhone, iPad and Mac, on the App Store now."
 INDEX_TITLE = "AuthSome Guides. Help With 2FA Codes and Authenticator Apps"
 INDEX_DESCRIPTION = "Short, plain guides to 2FA codes and authenticator apps on iPhone, iPad and Mac. Moving to a new phone, using a Mac, free apps and AutoFill."
 
@@ -203,7 +206,7 @@ def about_box(up, short=False):
         <img class="squircle" src="{up}assets/app-icon-112.png" width="56" height="56" alt="" loading="lazy" decoding="async">
         <h2 id="app-title">About AuthSome</h2>
         <p>{text}</p>
-        <p class="app-links"><a class="button" href="{up}">See AuthSome</a> <a href="{up}support/">Read the Support Page</a></p>
+        <p class="app-links"><a class="button" href="{STORE}">Download on the App Store</a> <a href="{up}">See AuthSome</a> <a href="{up}support/">Read the Support Page</a></p>
       </section>
 """
 

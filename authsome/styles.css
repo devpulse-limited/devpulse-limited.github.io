@@ -86,7 +86,6 @@ h1 { font-size: clamp(40px, 5.6vw, 68px); font-weight: 700; line-height: 1.02; l
 /* 24px, so it counts as large text: the Brand's own shades hold white to 3 to 1, which is enough for large text only. */
 .pitch p { margin: 18px 0 26px; font-size: 24px; line-height: 1.3; letter-spacing: -.01em; text-wrap: pretty; }
 .store-button { display: inline-grid; padding: 9px 22px 10px; border: 0; border-radius: 14px; background: #000; color: #fff; font: inherit; line-height: 1.15; text-align: start; text-decoration: none; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .22); }
-button.store-button { cursor: pointer; }
 .store-button small { font-size: 12px; opacity: .8; }
 .store-button strong { font-size: 21px; font-weight: 600; letter-spacing: -.01em; }
 
@@ -181,13 +180,6 @@ h2 { margin-bottom: 18px; font-size: clamp(26px, 3.4vw, 34px); font-weight: 700;
 .site-footer .note { flex-basis: 100%; max-width: 46em; font-size: 13px; }
 
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 24px; border: 0; border-radius: 99px; background: #5B2EE0; color: #fff; font-size: 16px; font-weight: 600; text-decoration: none; cursor: pointer; }
-dialog { width: min(380px, 100% - 32px); padding: 30px 26px 24px; border: 0; border-radius: 26px; background: var(--plate); color: var(--ink); text-align: center; box-shadow: 0 30px 70px rgba(0, 0, 0, .35); }
-dialog::backdrop { background: rgba(0, 0, 0, .4); }
-dialog h2 { font-size: 24px; letter-spacing: -.02em; }
-dialog p { margin: 10px 0 20px; color: var(--muted); }
-/* The way on from the dialog, under its button, which comes first so that it is what opens with the focus. */
-dialog .dialog-more { margin: 6px 0 -8px; }
-dialog .dialog-more a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; text-underline-offset: 3px; }
 
 @media (max-width: 760px) {
   /* One column on a phone. The pitch gives up its box so the chosen Account can sit above the App Store badge, which
