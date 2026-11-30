@@ -128,7 +128,7 @@ if (screenElement && (typeof PROFILES === 'undefined' || typeof LOGOS === 'undef
   capture.src = 'assets/images/mac-personal.jpg';
   capture.width = 1600;
   capture.height = 1000;
-  capture.alt = 'AuthSome on a Mac. The chosen Account and its 2FA code across the top, and the other Accounts in a grid below.';
+  capture.alt = 'AuthSome on a Mac. The chosen account and its 2FA code across the top, and the other accounts in a grid below.';
   document.querySelector('#tiles').after(capture);
 } else if (screenElement) {
   const PERIOD = 30;

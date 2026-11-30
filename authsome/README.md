@@ -34,10 +34,10 @@ The Apps page (`../apps/index.html`) has AuthSome's card (`.as-feature`) and nam
 - **Links in the list.** The rows of What AuthSome Does link the words they already have to the guide or policy that says more. Each row is one line, and the page gets no new sections for this. Every question on the support page has an id made from its words, so reword a question and its links together. `check.py` finds a link whose id is gone.
 - **No instructions.** The page says nothing about how to use the page itself. The screen can be tried without being told, and the visually hidden heading ("Sample Accounts") tells a screen reader the Accounts are samples.
 - **On a phone** (760px and under) the chosen Account sits above the App Store badge, by `order` in `styles.css`,
-  so the 2FA code is on the first screen. At 375 by 812 the 2FA code ends 460px down and the tiles start 621px
+  so the 2FA code is on the first screen. At 375 by 812 the 2FA code ends 491px down and the tiles start 652px
   down. Tab still reaches the badge before the Profile button there, as in the HTML. At 359px and under the header's links take less padding on all three pages, and on
   the home page the header also takes a little of the page's margin and its links are 14px, so the wordmark, which
-  never shrinks, and the two links fit side by side. The line under the headline takes two lines at 375px. Each extra line pushes the 2FA code and the tiles down by 31px, so measure again if it changes.
+  never shrinks, and the two links fit side by side. The line under the headline takes three lines at 375px. Each extra line pushes the 2FA code and the tiles down by 31px, so measure again if it changes.
 - **Folder names** are `h3` headings, as in the app, under a visually hidden `h2` ("Sample Accounts") in the HTML.
 - **Resting.** The spheres stop drifting while the band is off screen (`script.js` sets `resting` on `.band`).
 - **Room kept for the script.** `.account:empty` and `#tiles:empty` in `styles.css` hold the height of what
@@ -71,8 +71,8 @@ data that says what to write next comes from Google Search Console (the `sc-doma
   `python3 lint.py && python3 build.py` in `_source`. The rendered pages are committed, so the site still has no
   build step. GitHub Pages does not publish a folder whose name begins with an underscore.
 - **Shared pieces.** `guides/_source/sources.json` holds each source's one name and URL, and a guide lists sources
-  by key. Guides say "secret key" and "entry" for other apps. Secret and Account, with capitals, are only for
-  AuthSome. A guide that uses either word explains it in a sentence of its own, where the word is first needed and
+  by key. Guides say "secret key" and "entry" for other apps. "Secret" on its own, and "account" meaning a
+  service the user added, are AuthSome's words. A guide that uses either word explains it in a sentence of its own, where the word is first needed and
   never inside a warning or a one line answer, and marks that first use `<dfn>secret key</dfn>` or
   `<dfn>entry</dfn>`. The build fails if the word is used with no such mark, or before it. A guide that can do
   without the word "entry" ("each service you added") should. The build also checks the punctuation of the
@@ -121,11 +121,11 @@ data that says what to write next comes from Google Search Console (the `sc-doma
 - **The same facts in several places.** What the app is and the devices it needs are written by hand in
   `index.html` (the pitch, the meta and social descriptions and the JSON-LD), `guides/_source/build.py` (`ABOUT`,
   `ABOUT_SHORT` and `APP`), `/llms.txt` and the Apps page (the card and its JSON-LD entry). Change all four together.
-  The pitch's second sentence, "No ads, no sign up.", appears word for word in the social descriptions and the
+  The pitch's second sentence, "Free for iPhone, iPad, and Mac.", appears word for word in the social descriptions and the
   Apps card (`check.py` compares them). The pitch must stay at
   least two sentences, as `check.py` compares what follows its first full stop. The JSON-LD says the same at more
   length, says "the short codes" and spells out two factor authentication for search engines. The devices are
-  always written "iOS 26, iPadOS 26 or macOS 26 or later".
+  always written "iOS 26, iPadOS 26, or macOS 26 or later".
   The home page's `featureList` names only what the visible list says.
 - **AI agents.** `/llms.txt` at the site root is a plain summary of DevPulse's apps with AuthSome's facts in full
   (price, platforms, features, privacy, status), and the date those facts were last checked, which changes when
@@ -162,8 +162,13 @@ has no country in it, so each visitor lands in their own country's store. Keep i
 
 ## Copy rules
 
-- Use the app's vocabulary from `GLOSSARY.md` in the AuthSome repo, with its capitals: Account, Profile, Folder,
-  Issuer, Secret, Brand, Website, Theme, Recently Deleted, Apple Account. Sentences say "2FA codes", not "Codes".
+- Use the app's vocabulary from `GLOSSARY.md` in the AuthSome repo (account, profile, folder, issuer, secret,
+  brand, website, theme). App words are lowercase in sentences, headings are Title Case ("How Do I Add an
+  Account?"). Capitals stay only at the start of a sentence, for names (AuthSome, Apple Account, Face ID, a profile
+  called Personal or Work) and for the label of a screen, button, or field quoted from the app (Recently Deleted,
+  New Profile, Import Accounts, Recovery codes). Sentences say "2FA codes", not "Codes".
+- Every list of three or more takes a comma before its last "and" or "or": "iPhone, iPad, and Mac", "Face ID,
+  Touch ID, or your passcode". `lint.py` flags the lists the pages repeat most when the comma is missing.
 - As on the other DevPulse pages, copy uses only commas, full stops, question marks and exclamation marks (no colons,
   semicolons, dashes, hyphens, apostrophes or contractions), apart from email addresses and URLs. So it is "end to
   end encrypted" and "sign in page". Headings are in title case, on all three pages and including the support
@@ -173,11 +178,12 @@ has no country in it, so each visitor lands in their own country's store. Keep i
 - Keep it short and to the point. Say a thing once, on the page where it belongs, and never explain how to use the
   site itself (no "try it", no notes on how to read a page). The app's words need not be defined on every page that uses them. Where a
   support answer needs one, a few words in the answer are enough. Visible text says "2FA" and need not spell out two
-  factor authentication. The structured data spells it out for search engines. A Folder is a "section" of a
-  Profile, never a "group", as `GLOSSARY.md` asks.
+  factor authentication. The structured data spells it out for search engines. A folder is a "section" of a
+  profile, never a "group", as `GLOSSARY.md` asks.
 - On the support page the `+` button is a `kbd`, so the symbol does not read as punctuation. The names of controls
   (Scan QR Code, Set Up Codes In, Move to) are plain text with their own capitals.
-- A lower case "account" is never used for a sign up, since an Account is a service the user added. Say "sign up".
+- "Account" is never used for a sign up, since an account is a service the user added. Say "sign up". Another
+  company's product keeps its name (Apple Account, Google Account, Proton Account).
 - The support page's headings are all questions, because each one is a `Question` in the `FAQPage`.
 - The home page's rows began as the app's own sentences (onboarding, AutoFill setup and the Privacy page) and were
   rewritten for a visitor who has not installed it yet. They need not match the app's wording, but every fact in

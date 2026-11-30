@@ -12,6 +12,8 @@ ALLOW = ["Import &amp; Export", "Import & Export", "AutoFill &amp; Passwords", "
          "Time-based One-time Password"]
 HERE = pathlib.Path(__file__).parent
 MARKS = re.compile(r"[:;—–\-'’‘\"“”&/()\[\]]")
+# A list of three or more takes a comma before its last "and" or "or". These are the lists the pages repeat most.
+SERIAL = re.compile(r"\biPad and Mac\b|\biPadOS 26 (?:and|or) macOS\b|\bFace ID, Touch ID (?:and|or)\b")
 SLOP = re.compile(r"\b(seamless|robust|leverage|delve|effortless|game changer|in today's|peace of mind|simply|unlock)\b", re.I)
 
 
@@ -31,6 +33,7 @@ def issues(text):
     plain = strip(text)
     found = [f"{m.group()!r} | …{plain[max(0, m.start() - 40):m.end() + 30].strip()}…" for m in MARKS.finditer(plain)]
     found += [f"slop word {w.group()!r}" for w in SLOP.finditer(plain)]
+    found += [f"no comma before the last item {s.group()!r}" for s in SERIAL.finditer(plain)]
     return found
 
 

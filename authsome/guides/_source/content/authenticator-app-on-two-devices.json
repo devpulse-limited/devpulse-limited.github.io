@@ -22,7 +22,7 @@
     {
       "h2": "Or Add the Same QR Code to Both Devices",
       "nav": "Scan the Same QR Code",
-      "html": "<p>This works with any authenticator app that makes standard 2FA codes, on any mix of devices, and needs no cloud account. Do it while the service is still showing the QR code.</p><ol><li>At the service, open the security settings, turn on 2FA and choose the authenticator app option. It shows a QR code, and usually the secret key as a line of letters and numbers too.</li><li>Scan the QR code with the first device. Do not type the 2FA code into the service yet.</li><li>Scan the same QR code with the second device. If that device cannot scan, type the secret key in by hand.</li><li>Check that both devices show the same 2FA code.</li><li>Type that 2FA code into the service to finish, and save the recovery codes it offers.</li></ol><p>Each device now holds its own copy. Nothing syncs, so renaming or deleting on one device changes nothing on the other. Do not keep a photo or screenshot of the QR code, because anyone who has it can make your 2FA codes.</p>"
+      "html": "<p>This works with any authenticator app that makes standard 2FA codes, on any mix of devices, and needs no cloud account. Do it while the service is still showing the QR code.</p><ol><li>At the service, open the security settings, turn on 2FA, and choose the authenticator app option. It shows a QR code, and usually the secret key as a line of letters and numbers too.</li><li>Scan the QR code with the first device. Do not type the 2FA code into the service yet.</li><li>Scan the same QR code with the second device. If that device cannot scan, type the secret key in by hand.</li><li>Check that both devices show the same 2FA code.</li><li>Type that 2FA code into the service to finish, and save the recovery codes it offers.</li></ol><p>Each device now holds its own copy. Nothing syncs, so renaming or deleting on one device changes nothing on the other. Do not keep a photo or screenshot of the QR code, because anyone who has it can make your 2FA codes.</p>"
     },
     {
       "h2": "What to Do for a Service You Already Set Up",
@@ -37,12 +37,12 @@
     {
       "h2": "Is It Less Safe on Two Devices?",
       "nav": "Is It Less Safe",
-      "html": "<p>In principle, a little, and you have to weigh that against the gain. The gain is that if one device is lost, broken or stolen, the other still signs you in, and you are not left hunting for recovery codes.</p><p>The cost is that there are now two places your secret keys can be taken from. Keep both devices behind a passcode, and erase a device before you sell it or hand it on.</p><p>Sync adds one more thing to protect, the cloud account that carries the secret keys. Read what the maker says about that. Google says it encrypts 2FA codes in transit and at rest. Ente says its sync is end to end encrypted, so its servers cannot read your 2FA codes. Whichever you choose, give that cloud account a strong password, and keep its recovery codes somewhere outside the authenticator app.</p>"
+      "html": "<p>In principle, a little, and you have to weigh that against the gain. The gain is that if one device is lost, broken, or stolen, the other still signs you in, and you are not left hunting for recovery codes.</p><p>The cost is that there are now two places your secret keys can be taken from. Keep both devices behind a passcode, and erase a device before you sell it or hand it on.</p><p>Sync adds one more thing to protect, the cloud account that carries the secret keys. Read what the maker says about that. Google says it encrypts 2FA codes in transit and at rest. Ente says its sync is end to end encrypted, so its servers cannot read your 2FA codes. Whichever you choose, give that cloud account a strong password, and keep its recovery codes somewhere outside the authenticator app.</p>"
     },
     {
       "h2": "Where AuthSome Fits",
       "nav": "Where AuthSome Fits",
-      "html": "<p>AuthSome is a free authenticator app on the App Store that syncs your Accounts between iPhone, iPad and Mac through your own iCloud, end to end encrypted. Sign in to iCloud with the same Apple Account on each device and your Profiles, Folders and Accounts arrive by themselves. For an Account already in AuthSome, Account details can show its Secret and QR code after Face ID, Touch ID or your passcode, so you can scan it into another app or device.</p><p>It needs iOS 26, iPadOS 26 or macOS 26 or later. There is no Android, Windows or Apple Watch version, so for an iPhone and an Android phone scan the same QR code on both, or use an app that runs on both. For 2FA codes beside your browser, see <a href=\"../authenticator-app-on-mac/\">using an authenticator app on a Mac</a>.</p>"
+      "html": "<p>AuthSome is a free authenticator app on the App Store that syncs your accounts between iPhone, iPad, and Mac through your own iCloud, end to end encrypted. Sign in to iCloud with the same Apple Account on each device and your profiles, folders, and accounts arrive by themselves. For an account already in AuthSome, account details can show its secret and QR code after Face ID, Touch ID, or your passcode, so you can scan it into another app or device.</p><p>It needs iOS 26, iPadOS 26, or macOS 26 or later. There is no Android, Windows, or Apple Watch version, so for an iPhone and an Android phone scan the same QR code on both, or use an app that runs on both. For 2FA codes beside your browser, see <a href=\"../authenticator-app-on-mac/\">using an authenticator app on a Mac</a>.</p>"
     }
   ],
   "faq": [
@@ -51,8 +51,8 @@
       "a": "Yes, as long as the service is still showing it. The QR code holds the secret key, and every device that scans it makes the same 2FA codes. A service may not show it again once setup is finished, so scan with both devices before you close the page."
     },
     {
-      "q": "Can I Have the Same 2FA Codes on My iPhone, iPad and Mac?",
-      "a": "Yes. Apple says the verification codes in Passwords, its name for 2FA codes, can be used on all your devices signed in to the same Apple Account with Passwords & Keychain turned on in iCloud settings. Google Authenticator, Ente Auth and Proton Authenticator sync an iPhone and an iPad through their own accounts, and Ente Auth and Proton Authenticator have Mac apps too."
+      "q": "Can I Have the Same 2FA Codes on My iPhone, iPad, and Mac?",
+      "a": "Yes. Apple says the verification codes in Passwords, its name for 2FA codes, can be used on all your devices signed in to the same Apple Account with Passwords & Keychain turned on in iCloud settings. Google Authenticator, Ente Auth, and Proton Authenticator sync an iPhone and an iPad through their own accounts, and Ente Auth and Proton Authenticator have Mac apps too."
     },
     {
       "q": "Does Removing an Account From One Device Remove It From the Other?",

@@ -15,11 +15,11 @@ Each content file:
   "related": ["slug", ...]
 }
 
-Words. A guide says "secret key" and "entry" for the things AuthSome calls a Secret and an Account, because a
+Words. A guide says "secret key" and "entry" for the things AuthSome calls a secret and an account, because a
 reader of another app has never met AuthSome's words. A guide that uses either word explains it in its own
 sentence, where the word is first needed, and marks that first use <dfn>secret key</dfn> or <dfn>entry</dfn>. The
-build fails if the word is used with no such mark or before it. Secret and Account, with capitals, are kept for
-sentences about AuthSome itself.
+build fails if the word is used with no such mark or before it. AuthSome's own words, secret and account, are
+kept for sentences about AuthSome itself, in lower case like any other word.
 
 Cautions. The one paragraph in a guide that warns before a step that could lock the reader out is written
 <p class="caution">...</p>. This script sets it on a plate with a visible label and role="note". One a guide at
@@ -46,7 +46,7 @@ OUT = HERE.parent
 BASE = "https://devpulse.co.uk/authsome/"
 MONTHS = "January February March April May June July August September October November December".split()
 IMAGE = BASE + "assets/images/social-preview.jpg"
-IMAGE_ALT = "AuthSome on five iPhones, showing the Personal, Work and Side Projects Profiles, each in the colour of its chosen Account."
+IMAGE_ALT = "AuthSome on five iPhones, showing the Personal, Work, and Side Projects profiles, each in the colour of its chosen account."
 TITLE_LIMIT, DESCRIPTION_LIMIT = 60, 155
 ORG = {"@type": "Organization", "@id": "https://devpulse.co.uk/#organization", "name": "DevPulse", "url": "https://devpulse.co.uk/",
        "logo": {"@type": "ImageObject", "url": "https://devpulse.co.uk/apple-touch-icon.png", "width": 180, "height": 180}}
@@ -65,10 +65,10 @@ APP = {"@type": "SoftwareApplication", "@id": BASE + "#app", "name": "AuthSome",
 TERM_WORDS = {"secret key": r"\bsecret keys?\b", "entry": r"\bentr(?:y|ies)\b"}
 CAUTION_LABEL = "Caution"
 LLMS = "https://devpulse.co.uk/llms.txt"
-ABOUT = "AuthSome is a free authenticator app for iPhone, iPad and Mac. It keeps personal and work 2FA codes apart and backs up to your own iCloud."
-ABOUT_SHORT = "A free authenticator app for iPhone, iPad and Mac."
+ABOUT = "AuthSome is a free authenticator app for iPhone, iPad, and Mac. It keeps personal and work 2FA codes apart and backs up to your own iCloud."
+ABOUT_SHORT = "A free authenticator app for iPhone, iPad, and Mac."
 INDEX_TITLE = "AuthSome Guides. Help With 2FA Codes and Authenticator Apps"
-INDEX_DESCRIPTION = "Short, plain guides to 2FA codes and authenticator apps on iPhone, iPad and Mac. Moving to a new phone, using a Mac, free apps and AutoFill."
+INDEX_DESCRIPTION = "Short, plain guides to 2FA codes and authenticator apps on iPhone, iPad, and Mac. Moving to a new phone, using a Mac, free apps, and AutoFill."
 
 
 def esc(text):
