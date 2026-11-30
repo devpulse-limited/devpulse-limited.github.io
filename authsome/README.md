@@ -31,15 +31,13 @@ The Apps page (`../apps/index.html`) has AuthSome's card (`.as-feature`) and nam
 - **2FA codes.** They are plain samples, one digit repeated (`111 111`, then `222 222`, round to `000 000`), that
   turn every 30 seconds with the countdown ring. Each Account starts from a digit of its own, its place in its Profile, so two services show different samples at the same moment. The page does not work real codes out. The ring is run down by the
   browser's own animation, not redrawn each frame, and steps once a second with Reduce Motion.
-- **Links in the list.** The rows of What AuthSome Does link the words they already have to the guide, support answer or policy that says more. The page gets no new sections for this. "recovery codes" links to the support answer that explains them (`support/#where-can-i-keep-recovery-codes`). Every question on the support page has an id made from its words, so reword a question and its links together. `check.py` finds a link whose id is gone.
-- **The line above the tiles** says the screen can be tried and the 2FA codes are samples. It is in the HTML, and the
-  no-script style hides it.
+- **Links in the list.** The rows of What AuthSome Does link the words they already have to the guide or policy that says more. Each row is one line, and the page gets no new sections for this. Every question on the support page has an id made from its words, so reword a question and its links together. `check.py` finds a link whose id is gone.
+- **No instructions.** The page says nothing about how to use the page itself. The screen can be tried without being told, and the visually hidden heading ("Sample Accounts") tells a screen reader the Accounts are samples.
 - **On a phone** (760px and under) the chosen Account sits above the App Store badge, by `order` in `styles.css`,
-  so the 2FA code is on the first screen. At 375 by 812 the 2FA code ends 585px down and the line above the tiles
-  791px down, so that line shows only when the browser's bars are out of the way. Tab still reaches the badge before
-  the Profile button there, as in the HTML. At 359px and under the header's links take less padding on all three pages, and on
+  so the 2FA code is on the first screen. At 375 by 812 the 2FA code ends 460px down and the tiles start 621px
+  down. Tab still reaches the badge before the Profile button there, as in the HTML. At 359px and under the header's links take less padding on all three pages, and on
   the home page the header also takes a little of the page's margin and its links are 14px, so the wordmark, which
-  never shrinks, and the two links fit side by side. The line under the headline is worded to take six lines at 375px. A seventh pushes the 2FA code and the tiles down by 31px, so measure again if it changes.
+  never shrinks, and the two links fit side by side. The line under the headline takes two lines at 375px. Each extra line pushes the 2FA code and the tiles down by 31px, so measure again if it changes.
 - **Folder names** are `h3` headings, as in the app, under a visually hidden `h2` ("Sample Accounts") in the HTML.
 - **Resting.** The spheres stop drifting while the band is off screen (`script.js` sets `resting` on `.band`).
 - **Room kept for the script.** `.account:empty` and `#tiles:empty` in `styles.css` hold the height of what
@@ -59,8 +57,7 @@ The Apps page (`../apps/index.html`) has AuthSome's card (`.as-feature`) and nam
   still measured above 4.5 to 1 there. In the light .9 measured under it, so it is not used. Folder headings on the
   wash are the text colour at three quarters strength, because the muted grey measured under 4.5 to 1 in the light.
 - **Captures.** The three sit three across at every width, in line with the list above them. On a phone they are a
-  strip to glance at, which keeps the page short there, and each one is a link that opens it at full size, and says so in hidden text for a screen reader. Under
-  each is a caption that names the Profile and how it is shown (Personal, as a Grid. Work, as a List. Side Projects, Dark Theme), since the `alt` text is not seen. At 375px a caption takes two lines.
+  strip to glance at, which keeps the page short there, and each one is a link that opens it at full size, and says so in hidden text for a screen reader. They have no captions, as the pictures show what they are, and each has `alt` text.
 - Text is the system font, and light or dark follows the device.
 
 ## Guides
@@ -104,7 +101,7 @@ data that says what to write next comes from Google Search Console (the `sc-doma
 - **Keeping them true.** Other companies change their apps. When a guide's facts are checked again, change its
   `modified` date, and its `lastmod` in the sitemap. The byline shows that date as "Facts last checked". An App
   Store privacy label is read in a browser, on the app's UK page, since a text fetch does not show it reliably.
-- **Links both ways.** The About AuthSome box links to the home page and the support page, and three support
+- **Links both ways.** The About AuthSome box links to the App Store and the home page, and three support
   answers link to the guide that is the long form of the same answer. Keep those in step when a guide is renamed.
 - **The App Store link.** The About AuthSome box's button goes to the App Store (`STORE` in `build.py`), and `APP`
   there carries the same `offers` as the home page.
@@ -124,10 +121,11 @@ data that says what to write next comes from Google Search Console (the `sc-doma
 - **The same facts in several places.** What the app is and the devices it needs are written by hand in
   `index.html` (the pitch, the meta and social descriptions and the JSON-LD), `guides/_source/build.py` (`ABOUT`,
   `ABOUT_SHORT` and `APP`), `/llms.txt` and the Apps page (the card and its JSON-LD entry). Change all four together.
-  One sentence says what the app does, "It makes the 2FA codes websites ask for after your password, on your
-  device, and keeps personal and work ones apart.", word for word in the pitch, the social descriptions and the
-  Apps card (`check.py` compares them). It has no "short" before "2FA codes" because that word gave the pitch a seventh line at 375px. The JSON-LD says the same in the same order, says "the short codes" and spells out two factor authentication. The devices are
-  always written "iOS 26, iPadOS 26 or macOS 26 or later", or one device at a time as on the support page.
+  The pitch's second sentence, "No ads, no sign up.", appears word for word in the social descriptions and the
+  Apps card (`check.py` compares them). The pitch must stay at
+  least two sentences, as `check.py` compares what follows its first full stop. The JSON-LD says the same at more
+  length, says "the short codes" and spells out two factor authentication for search engines. The devices are
+  always written "iOS 26, iPadOS 26 or macOS 26 or later".
   The home page's `featureList` names only what the visible list says.
 - **AI agents.** `/llms.txt` at the site root is a plain summary of DevPulse's apps with AuthSome's facts in full
   (price, platforms, features, privacy, status), and the date those facts were last checked, which changes when
@@ -141,7 +139,7 @@ AuthSome is on the App Store at `https://apps.apple.com/app/authsome-2fa-authent
 has no country in it, so each visitor lands in their own country's store. Keep it that way.
 
 - It is written by hand in `index.html` (the badge and the app's JSON-LD, as `offers`, `installUrl` and `sameAs`),
-  `support/index.html` (the answer to "Where Can I Get AuthSome?"), `guides/_source/build.py` (`STORE`), `/llms.txt`
+  `guides/_source/build.py` (`STORE`), `/llms.txt`
   and the Apps page's JSON-LD entry. Change them together.
 - The home, privacy and support pages carry the Smart App Banner (`<meta name="apple-itunes-app">`), which Safari
   on iPhone and iPad shows above the page.
@@ -150,15 +148,16 @@ has no country in it, so each visitor lands in their own country's store. Keep i
 
 ## Keep in step with the app
 
-- **Privacy.** The policy and the home page's Free and Private row say what the in-app Privacy page says (SPEC §4.14 and §5):
-  nothing is collected, and usage notes stay in the system log. If an analytics provider is ever chosen (ADR 0012),
+- **Privacy.** The policy and the home page's Free and Private row ("Nothing collected") say what the in-app Privacy page says (SPEC §4.14 and §5):
+  nothing is collected, and usage notes stay in the system log. The policy also says DevPulse runs no servers. If an analytics provider is ever chosen (ADR 0012),
   update `privacy/index.html` and its date, and the Free and Private row on the home page, before that version ships.
-- **Facts quoted on the pages**: iOS, iPadOS and macOS 26 (the home page's footer, and the support page), 44
-  languages and no Android or Apple Watch version (the support page), Face ID or Touch ID to
+- **Facts quoted on the pages**: iOS, iPadOS and macOS 26 (the home page's footer, and the support page), no
+  Android or Apple Watch version (the support page), 44 languages (`/llms.txt` only), Face ID or Touch ID to
   confirm AutoFill, the lock with Face ID, Touch ID or the passcode (the login password on a Mac, which the support
   page and `/llms.txt` say), 30 days in Recently Deleted, the five seconds before the next 2FA code is copied, the
   import sources (Google Authenticator, 2FAS, Aegis, setup links, AuthSome backups), and, on the support page, how a
-  2FA code is copied in the Grid, the List and the Mac menu bar, and recovery codes kept in the Account details. The home page names the Mac menu bar and recovery codes as well, and says there is no Android version.
+  2FA code is copied in the Grid and the List, and recovery codes kept in the Account details. The Mac menu bar is
+  named only in `/llms.txt`.
 - Only what v1 has is claimed. No Apple Watch, Android, widgets or scanning a QR code on a Mac's screen.
 
 ## Copy rules
@@ -168,17 +167,14 @@ has no country in it, so each visitor lands in their own country's store. Keep i
 - As on the other DevPulse pages, copy uses only commas, full stops, question marks and exclamation marks (no colons,
   semicolons, dashes, hyphens, apostrophes or contractions), apart from email addresses and URLs. So it is "end to
   end encrypted" and "sign in page". Headings are in title case, on all three pages and including the support
-  page's questions ("How Do I Add an Account?"). The one exception is the home page's headline, "Every 2FA code in
-  its place.", which is the tagline as the social preview image writes it.
-- Write for someone who has never used an authenticator. Say what a 2FA code is for (the short code a website asks
-  for after your password) in the sentence that first names it. The home page says what the app does before it uses the app's words,
-  so the line above the tiles says "service" and "Personal", not Account and Profile, and the Profiles row then
-  explains Account, Profile and Folder. Each of the app's words is explained on the page that uses it, in the answer
-  that is about it: an Account, a Profile and a Folder on the home and support pages, a Secret, an Issuer and a Website on
-  the privacy and support pages, a Brand on the support page. The home page is kept short, so it explains 2FA codes in plain
-  words and does not spell the term out in its visible text. Its title and descriptions say "2FA", its
-  structured data spells out "two factor authentication" for search engines, and the support and privacy pages
-  spell it out once, then say "2FA". A Folder is a "section" of a Profile, never a "group", as `GLOSSARY.md` asks.
+  page's questions ("How Do I Add an Account?"). The one exception is the home page's headline, "Awesome 2FA without
+  the faff", which is a slogan in sentence case with no full stop. The social preview image still shows the old
+  tagline, "Every 2FA code in its place.", until it is redrawn.
+- Keep it short and to the point. Say a thing once, on the page where it belongs, and never explain how to use the
+  site itself (no "try it", no notes on how to read a page). The app's words need not be defined on every page that uses them. Where a
+  support answer needs one, a few words in the answer are enough. Visible text says "2FA" and need not spell out two
+  factor authentication. The structured data spells it out for search engines. A Folder is a "section" of a
+  Profile, never a "group", as `GLOSSARY.md` asks.
 - On the support page the `+` button is a `kbd`, so the symbol does not read as punctuation. The names of controls
   (Scan QR Code, Set Up Codes In, Move to) are plain text with their own capitals.
 - A lower case "account" is never used for a sign up, since an Account is a service the user added. Say "sign up".
@@ -190,5 +186,4 @@ has no country in it, so each visitor lands in their own country's store. Keep i
   made from `ScreenshotAccounts.swift` and the app's Brand catalogue, whose logos are Simple Icons, CC0; no script
   that makes it is kept in either repo, so when the app's screenshot Accounts change, copy each Account's Issuer,
   Account name and Folder from that file, and its Brand's colour and logo path from the catalogue). CC0 covers
-  the drawings, not the trademarks, so the footer says the services are examples and are not affiliated with
-  AuthSome. Keep that line while any service is shown, and drop a service from `accounts.js` if its owner asks.
+  the drawings, not the trademarks, so the footer says AuthSome is not affiliated with the services shown. Keep that line while any service is shown, and drop a service from `accounts.js` if its owner asks.

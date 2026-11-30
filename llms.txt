@@ -34,7 +34,7 @@ The service names and logos shown on the AuthSome page are examples. AuthSome is
 
 - [AuthSome home](https://devpulse.co.uk/authsome/): what the app is and what it does.
 - [Privacy policy](https://devpulse.co.uk/authsome/privacy/): what stays on the device, what goes to iCloud, and what is not collected.
-- [Support](https://devpulse.co.uk/authsome/support/): what the app does, what it costs and which devices it works on, then how to add Accounts, use a 2FA code, set up AutoFill, import from another app, back up and move to a new device.
+- [Support](https://devpulse.co.uk/authsome/support/): which devices it works on, then how to add Accounts, use a 2FA code, set up AutoFill, import from another app, back up and move to a new device.
 
 ## AuthSome Guides
 

@@ -91,8 +91,8 @@
 .guide .plate .all-guides { margin: 14px 0 0; padding-top: 6px; border-top: 1px solid var(--line); font-size: 16px; }
 .guide .plate .all-guides a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-underline-offset: 3px; }
 
-/* The index is a list, not an article. */
-.guide-index .doc-lede { margin-bottom: 26px; }
+/* The index is a list, not an article, so its plate sits straight under the heading. */
+.guide-index h1 + .plate { margin-top: 26px; }
 
 @media (max-width: 520px) {
   .guide .prose { margin-top: 38px; }

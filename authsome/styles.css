@@ -129,7 +129,6 @@ h1 { font-size: clamp(40px, 5.6vw, 68px); font-weight: 700; line-height: 1.02; l
 
 /* The other Accounts, as the Grid's tiles */
 .tiles-area { padding: 30px 0 clamp(48px, 7vw, 80px); }
-.demo-note { margin: 0 0 24px; font-size: 15px; }
 /* The first Profile's tiles are this tall, here and in the phone layout below, so the room is kept until script.js
    draws them and the page below does not move down. Measure again if that Profile's Accounts or Folders change. */
 #tiles:empty { min-height: 284px; margin-bottom: 22px; }   /* 22px is the last list of tiles' own margin */
@@ -149,7 +148,7 @@ h1 { font-size: clamp(40px, 5.6vw, 68px); font-weight: 700; line-height: 1.02; l
 /* If accounts.js does not arrive there is nothing to draw, so script.js sets no-demo and the page stands as it does
    without scripts (the style in the head of index.html): the pitch alone, no room kept, and the Mac capture. */
 .no-demo .band-grid { grid-template-columns: minmax(0, 620px); }
-.no-demo .account, .no-demo .demo-note, .no-demo #tiles { display: none; }
+.no-demo .account, .no-demo #tiles { display: none; }
 
 /* ---- What it does ---- */
 .what { margin-top: clamp(40px, 6vw, 72px); }
@@ -165,7 +164,6 @@ h2 { margin-bottom: 18px; font-size: clamp(26px, 3.4vw, 34px); font-weight: 700;
 /* Three across at every width. On a phone they are a strip to glance at, as the screen above shows the detail. */
 .shots { display: grid; grid-template-columns: repeat(3, minmax(0, 232px)); gap: clamp(12px, 3vw, 32px); margin-bottom: clamp(48px, 7vw, 80px); }
 .shots figure { margin: 0; }
-.shots figcaption { margin-top: 8px; color: var(--muted); font-size: 14px; text-align: center; }
 /* The Work capture is there twice, light and dark, each in a link to its own file, and one of the two is shown. */
 .shots .in-dark { display: none; }
 @media (prefers-color-scheme: dark) { .shots .in-light { display: none; } .shots .in-dark { display: block; } }
@@ -231,12 +229,10 @@ h2 { margin-bottom: 18px; font-size: clamp(26px, 3.4vw, 34px); font-weight: 700;
 .trail a { display: inline-flex; align-items: center; min-height: 32px; color: inherit; }
 .doc h1 { font-size: clamp(36px, 6vw, 52px); }
 .doc-lede { margin: 12px 0 30px; color: var(--muted); font-size: 19px; }
-/* The support page's sections, as one line of links under the lede, so a visitor with one question need not scroll
-   past the rest. Each link is as tall as a touch target. */
-.doc-jump { display: flex; flex-wrap: wrap; gap: 0 20px; margin: -20px 0 22px; font-size: 15px; font-weight: 600; }
+/* The support page's sections, as one line of links under the heading, so a visitor with one question need not
+   scroll past the rest. Each link is as tall as a touch target. */
+.doc-jump { display: flex; flex-wrap: wrap; gap: 0 20px; margin: 6px 0 0; font-size: 15px; font-weight: 600; }
 .doc-jump a { display: inline-flex; align-items: center; min-height: 44px; }
-/* A note on how to read the answers, under the links to them, so the paragraph above can say what the page covers. */
-.doc-note { margin: -10px 0 24px; font-size: 15px; }
 .doc section { margin-top: 28px; scroll-margin-top: 16px; }
 .doc section > h2 { margin: 0 0 8px 20px; color: var(--muted); font-size: 15px; font-weight: 600; }
 .plate { padding: 18px 20px; border-radius: 20px; background: var(--plate); }

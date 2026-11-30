@@ -156,7 +156,7 @@ def main():
         if line not in llms:
             problems.append(f'llms.txt: no line for {guide["slug"]} with its title and card')
 
-    # One sentence says what the app does.
+    # The pitch's second sentence is repeated in the social descriptions and the Apps card.
     home = read["index.html"][0]
     sentence = re.search(r'<div class="pitch">.*?<p>(.*?)</p>', home, re.S).group(1).split(". ", 1)[1]
     for where, text in [("og:description", meta(home, "og:description")), ("twitter:description", meta(home, "twitter:description")), ("the Apps card", plain(card))]:

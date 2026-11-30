@@ -65,8 +65,8 @@ APP = {"@type": "SoftwareApplication", "@id": BASE + "#app", "name": "AuthSome",
 TERM_WORDS = {"secret key": r"\bsecret keys?\b", "entry": r"\bentr(?:y|ies)\b"}
 CAUTION_LABEL = "Caution"
 LLMS = "https://devpulse.co.uk/llms.txt"
-ABOUT = "AuthSome is a free authenticator app for iPhone, iPad and Mac, made by DevPulse. It keeps personal and work Accounts apart in Profiles and backs up to your own iCloud. It is free on the App Store."
-ABOUT_SHORT = "A free authenticator app for iPhone, iPad and Mac, on the App Store now."
+ABOUT = "AuthSome is a free authenticator app for iPhone, iPad and Mac. It keeps personal and work 2FA codes apart and backs up to your own iCloud."
+ABOUT_SHORT = "A free authenticator app for iPhone, iPad and Mac."
 INDEX_TITLE = "AuthSome Guides. Help With 2FA Codes and Authenticator Apps"
 INDEX_DESCRIPTION = "Short, plain guides to 2FA codes and authenticator apps on iPhone, iPad and Mac. Moving to a new phone, using a Mac, free apps and AutoFill."
 
@@ -192,7 +192,7 @@ def foot(depth):
   <footer class="col site-footer">
     <p>AuthSome is made by <a href="https://devpulse.co.uk/">DevPulse</a> in the UK.</p>
     <p><a href="{up}guides/">Guides</a><a href="{up}privacy/">Privacy</a><a href="{up}support/">Support</a></p>
-    <p class="note">AuthSome is not affiliated with, sponsored by or endorsed by any of the apps and services named in these guides. Their names are trademarks of their owners.</p>
+    <p class="note">AuthSome is not affiliated with the apps and services named in these guides. Their names are trademarks of their owners.</p>
   </footer>
 </body>
 </html>
@@ -206,7 +206,7 @@ def about_box(up, short=False):
         <img class="squircle" src="{up}assets/app-icon-112.png" width="56" height="56" alt="" loading="lazy" decoding="async">
         <h2 id="app-title">About AuthSome</h2>
         <p>{text}</p>
-        <p class="app-links"><a class="button" href="{STORE}">Download on the App Store</a> <a href="{up}">See AuthSome</a> <a href="{up}support/">Read the Support Page</a></p>
+        <p class="app-links"><a class="button" href="{STORE}">Download on the App Store</a> <a href="{up}">See AuthSome</a></p>
       </section>
 """
 
@@ -309,11 +309,9 @@ def render_index(guides, problems):
     <div class="doc guide guide-index">
       {trail([("AuthSome", "../")])}
       <h1>Guides to 2FA Codes and Authenticator Apps</h1>
-      <p class="doc-lede">Plain answers about 2FA codes and authenticator apps on iPhone, iPad and Mac. Each guide answers one question, and none of them needs AuthSome.</p>
-      <section class="plate">
-        <h2>All Guides</h2>
+      <div class="plate">
 {guide_list(guides, "")}
-      </section>
+      </div>
 {about_box("../")}    </div>
   </main>
 """)
