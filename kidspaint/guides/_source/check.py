@@ -9,7 +9,8 @@ It reads the files, not a server, changes nothing, and exits with 1 if anything 
 - Every page's canonical address is its og:url and is listed in /sitemap.xml, whose lastmod is not older than the
   page's dateModified. The sitemap lists no Kids Paint page that does not exist.
 - A guide's FAQPage matches its content file, and the home page's FAQPage matches its visible questions.
-- /llms.txt lists every guide by its title and its one line card, and the home page links to every guide.
+- /llms.txt lists every guide by its title and its one line card. Every guide is linked from at least two other
+  guides, and the home page features 4 to 8 of them, each by its title.
 - No Kids Paint page offers the app as available on Android or calls it coming soon to the App Store.
 - Every link, image and stylesheet on a Kids Paint page that points inside the site exists, with its fragment.
 - Every App Store link in an href is build.APP_STORE with an escaped query of a campaign name (ct, at most 40
@@ -153,8 +154,19 @@ def main():
         line = f'- [{guide["title"]}]({ORIGIN}kidspaint/guides/{guide["slug"]}/): {guide["card"]}'
         if line not in llms:
             problems.append(f'llms.txt: no line for {guide["slug"]} with its title and card')
-        if f'href="guides/{guide["slug"]}/"' not in home:
-            problems.append(f'home: no link to the guide {guide["slug"]}')
+        # The guides index lists every guide. New guides also need links from guides that already have readers,
+        # which is how Google finds and weighs them.
+        inbound = [g["slug"] for g in guides if g is not guide and (guide["slug"] in g.get("related", [])
+                   or f'href="../{guide["slug"]}/' in " ".join(s["html"] for s in g["sections"]))]
+        if len(inbound) < 2:
+            problems.append(f'{guide["slug"]}: linked from {len(inbound)} other guides, needs at least 2')
+    featured = re.findall(r'<li class="[a-z]+-card"><a href="guides/([a-z0-9-]+)/">(.*?)</a>', home)
+    if not 4 <= len(featured) <= 8:
+        problems.append(f"home: the guide list shows {len(featured)} guides, keep it between 4 and 8")
+    titles = {g["slug"]: g["title"] for g in guides}
+    for slug, text in featured:
+        if html.unescape(text) != titles.get(slug):
+            problems.append(f"home: the link to {slug} should read {titles.get(slug)!r}, the guide's title")
 
     for problem in problems:
         print("PROBLEM", problem)

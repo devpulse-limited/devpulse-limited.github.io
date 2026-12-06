@@ -104,7 +104,18 @@ The provider token is set to `127329907` in `APP_STORE_PROVIDER_TOKEN` at the to
 
 ### Facts
 
-Say only what is true of the App Store version. iPhone and iPad, no Android yet, no template count and no prices in guide copy. Facts about Apple, Google, the WHO and anyone else come from the pages in `sources.json`, read on the guide's `modified` date. When a fact is checked again, update `modified`, the sitemap `lastmod`, and nothing else.
+Say only what is true of the App Store version. These are the facts a guide may state about Kids Paint, as the home page and the App Store listing state them.
+
+- On the App Store for iPhone and iPad, iOS and iPadOS 15 or later, rated 4+. Not on Android. Guides do not mention Android plans.
+- Free to download, with free pictures, blank paper, and every painting tool. An optional weekly or yearly subscription unlocks the premium pictures. The price is shown in the app before buying. Guides name no price and no picture count.
+- Finger painting with crayon colours, tap to fill an enclosed area, undo, redo, eraser, and zoom.
+- No ads and no behavioural profiling. No public profiles and no chat. A grown up check comes before buying or sharing.
+- Pictures save on the device in My Art. A grown up can share or export a picture as a PNG.
+- The pictures are part of the app, so painting, filling, and saving work in Airplane Mode. Buying or restoring a subscription needs a connection.
+- Any usage analytics are anonymous and do not include drawings, entered text, or credentials.
+- Picture themes are not stated until the developer confirms them for the App Store version. See the gated entries in `guides/_source/queue.json`.
+
+Facts about Apple, Google, the WHO and anyone else come from the pages in `sources.json`, read on the guide's `modified` date. When a fact is checked again, update `modified`, the sitemap `lastmod`, and nothing else. A fix to a source's URL alone, with the same page and facts, changes no dates.
 
 ### Adding a guide each day, from Search Console
 
@@ -126,12 +137,7 @@ gum read searchconsole.urlInspection.index.inspect --output json --args '{
 gum read searchconsole.sitemaps.list --output json --args '{"siteUrl": "sc-domain:devpulse.co.uk"}'
 ```
 
-1. Pull the query and page report. Look for queries with impressions and few or no clicks, at an average position of about 8 to 60. Those are searches Google already connects with the site.
-2. If an existing guide is the page shown, improve that guide first. Answer the query in its lede or a heading, and add a common question.
-3. If no page answers the query, write one new guide for it, only where the honest answer involves a colouring or drawing app. One good guide a day at most.
-4. Link to the new guide from the pages that already get impressions. That means the home page's guide list, two or three related guides' `related` lists, and a sentence in a guide's text where it helps.
-5. Run the three scripts, publish, and ask Search Console to index the new address (URL Inspection, Request Indexing). Google usually takes a few days.
-6. Two to four weeks later, read the report again for that page and adjust its title and lede to the words people actually searched.
+The daily run follows `guides/_source/DAILY.md`, with the plan in `guides/_source/queue.json`, the mechanical steps in `guides/_source/publish.py` and a line per run in `guides/_source/log.md`. A scheduled Claude task on the developer's Mac runs it each morning. It chooses a refresh or a new guide from Search Console and the queue, writes one guide, has it reviewed blind by a Fable subagent, publishes it, and submits the sitemap through gum. Google offers no API to request indexing of an ordinary page. Its Indexing API is only for job postings and livestreams, so it is not used. DAILY.md is the rule where this README and it differ.
 
 Keyword Planner volumes need a Google Ads account. After `gum config set googleads.customer_id=<10 digit id>` and a developer token, run `gum read googleads.keywordPlanIdeas.generateKeywordIdeas --args '{"keywords":["colouring app for kids"],"url":"https://devpulse.co.uk/kidspaint/"}' --output json`. Until then, Google's own search suggestions and App Store popularity (ASO Atlas) are the demand signals, and Search Console takes over once the site has impressions.
 

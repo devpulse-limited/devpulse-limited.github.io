@@ -11,6 +11,7 @@ Each content file:
   "description": "<= 155 chars", "lede": "plain text, the short answer", "published": "2026-11-19",
   "modified": "2026-11-19", "order": 1, "query": "the search the guide answers, for the README's list",
   "card": "one line for the guides list and llms.txt",
+  "campaign": "optional short name for App Store campaign links, at most 20 characters, never changed once live",
   "sections": [{"h2": "...", "nav": "short name for the list of sections", "id": "optional", "html": "<p>...</p>"}],
   "faq": [{"q": "...", "a": "plain text"}],
   "sources": ["a key from sources.json", ...],
@@ -135,8 +136,11 @@ def store_href(campaign):
     return esc(store_link(campaign))
 
 
-def campaign_name(slug):
-    """A guide's short name in campaign names, its slug without the filler words."""
+def campaign_name(slug, chosen=None):
+    """A guide's short name in campaign names. A content file's "campaign" field if it has one, such as
+    "christmas-toddlers", or else its slug without the filler words."""
+    if chosen:
+        return chosen
     return "-".join(word for word in slug.split("-") if word not in CAMPAIGN_FILLER)[:24].strip("-")
 
 
@@ -270,7 +274,7 @@ def render_guide(g, guides, sources, problems):
     jump_links = "".join(f'<a href="#{name}">{esc(label)}</a>' for label, name in jump)
     dates = f'Published {time_tag(g["published"])}. Facts last checked {time_tag(g["modified"])}.'
 
-    short = campaign_name(g["slug"])
+    short = campaign_name(g["slug"], g.get("campaign"))
     out = [head(g["meta_title"], g["description"], url, "article", graph, 2, f"kp-guide-{short}-header", (g["published"], g["modified"]))]
     out.append(f"""  <main id="main">
     <div class="info-hero guide-hero wrap">
@@ -369,7 +373,7 @@ def main():
             problems.append(f"{name}: title ends with a full stop")
         if len(description) > DESCRIPTION_LIMIT:
             problems.append(f"{name}: description is {len(description)} characters")
-    shorts = [campaign_name(g["slug"]) for g in guides]
+    shorts = [campaign_name(g["slug"], g.get("campaign")) for g in guides]
     for g, short in zip(guides, shorts):
         if not short or shorts.count(short) > 1:
             problems.append(f'{g["slug"]}: its campaign name {short!r} is empty or shared with another guide')
