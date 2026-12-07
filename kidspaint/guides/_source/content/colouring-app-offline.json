@@ -21,7 +21,7 @@
     {
       "h2": "A Checklist for the Night Before",
       "nav": "The Night Before",
-      "html": "<ul><li>Charge the iPhone or iPad, and pack the cable.</li><li>Update the apps on Wi-Fi at home, so nothing asks to update on the way.</li><li>Open each app once with a connection, so any subscription is confirmed on the device.</li><li>Do the Airplane Mode test above.</li><li>Set up Guided Access, so a child stays in one app. Our guide to <a href=\"../drawing-app-for-kids-ipad/#guided-access\">setting up an iPad for a child</a> has the steps.</li><li>Pack paper and crayons too. They never run out of battery.</li></ul>"
+      "html": "<ul><li>Charge the iPhone or iPad, and pack the cable.</li><li>Update the apps on Wi-Fi at home, so nothing asks to update on the way.</li><li>Open each app once with a connection, so any subscription is confirmed on the device.</li><li>Do the Airplane Mode test above.</li><li>Set up Guided Access, so a child stays in one app. Our guide to <a href=\"../drawing-app-for-kids-ipad/#guided-access\">setting up an iPad for a child</a> has the steps.</li><li>Pack paper and crayons too. They never run out of battery.</li></ul><p>For games and things to pack for the drive itself, see our <a href=\"../car-journey-activities-for-kids/\">car journey activities for kids</a>.</p>"
     },
     {
       "h2": "Kids Paint Without the Internet",
@@ -50,7 +50,8 @@
   "related": [
     "drawing-app-for-kids-ipad",
     "colouring-app-for-toddlers",
-    "screen-time-for-toddlers"
+    "screen-time-for-toddlers",
+    "car-journey-activities-for-kids"
   ],
   "published": "2026-11-19",
   "modified": "2026-11-19"

@@ -8,7 +8,7 @@
   "apple-block-purchases": {"name": "Apple Support, Turn Off Apple In App Purchases From Screen Time", "url": "https://support.apple.com/en-gb/102470"},
   "apple-cancel-subscription": {"name": "Apple Support, Cancel a Subscription From Apple", "url": "https://support.apple.com/en-gb/118428"},
   "apple-guided-access": {"name": "Apple Support, Use Guided Access on iPhone or iPad", "url": "https://support.apple.com/en-gb/111795"},
-  "apple-airplane-mode": {"name": "Apple Support, Use Airplane Mode on Your iPhone and iPad", "url": "https://support.apple.com/en-gb/108785"},
+  "apple-airplane-mode": {"name": "Apple Support, Use Airplane Mode on Your iPhone, iPad, Apple Watch and Apple Vision Pro", "url": "https://support.apple.com/en-gb/108785"},
   "play-contains-ads": {"name": "Play Console Help, Prepare Your App for Review", "url": "https://support.google.com/googleplay/android-developer/answer/9859455?hl=en-GB"},
   "play-in-app-purchases": {"name": "Google Play Help, Make In App Purchases in Android Apps", "url": "https://support.google.com/googleplay/answer/1061913?hl=en-GB"},
   "who-under-5": {"name": "World Health Organization, To Grow Up Healthy, Children Need to Sit Less and Play More", "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more"},
@@ -30,5 +30,9 @@
   "nhs-toddler-activities": {"name": "NHS Best Start in Life, Playtime and Bonding With Your Toddler", "url": "https://www.nhs.uk/best-start-in-life/toddler/activities-for-toddlers/"},
   "nhs-toddler-safety": {"name": "NHS, Baby and Toddler Safety", "url": "https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/"},
   "nhs-foods-to-avoid": {"name": "NHS, Foods to Avoid Giving Babies and Young Children", "url": "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/"},
-  "rospa-christmas": {"name": "RoSPA, Christmas Safety", "url": "https://www.rospa.com/home-safety/christmas-safety"}
+  "rospa-christmas": {"name": "RoSPA, Christmas Safety", "url": "https://www.rospa.com/home-safety/christmas-safety"},
+  "nhs-motion-sickness": {"name": "NHS, Motion Sickness", "url": "https://www.nhs.uk/conditions/motion-sickness/"},
+  "highway-code-89-102": {"name": "GOV.UK, The Highway Code, Rules for Drivers and Motorcyclists, 89 to 102", "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"},
+  "highway-code-103-158": {"name": "GOV.UK, The Highway Code, General Rules, Techniques and Advice for All Drivers and Riders, 103 to 158", "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"},
+  "gov-uk-child-car-seats": {"name": "GOV.UK, Child Car Seats, the Law", "url": "https://www.gov.uk/child-car-seats-the-rules"}
 }
