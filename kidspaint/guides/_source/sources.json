@@ -34,5 +34,14 @@
   "nhs-motion-sickness": {"name": "NHS, Motion Sickness", "url": "https://www.nhs.uk/conditions/motion-sickness/"},
   "highway-code-89-102": {"name": "GOV.UK, The Highway Code, Rules for Drivers and Motorcyclists, 89 to 102", "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"},
   "highway-code-103-158": {"name": "GOV.UK, The Highway Code, General Rules, Techniques and Advice for All Drivers and Riders, 103 to 158", "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"},
-  "gov-uk-child-car-seats": {"name": "GOV.UK, Child Car Seats, the Law", "url": "https://www.gov.uk/child-car-seats-the-rules"}
+  "gov-uk-child-car-seats": {"name": "GOV.UK, Child Car Seats, the Law", "url": "https://www.gov.uk/child-car-seats-the-rules"},
+  "caa-cabin-safety": {"name": "UK Civil Aviation Authority, Cabin Safety", "url": "https://www.caa.co.uk/air-passengers/about-your-trip/cabin-safety/"},
+  "caa-planning-trip": {"name": "UK Civil Aviation Authority, Planning Your Trip", "url": "https://www.caa.co.uk/air-passengers/about-your-trip/planning-your-trip/"},
+  "caa-air-travel-health": {"name": "UK Civil Aviation Authority, Air Travel and Your Health", "url": "https://www.caa.co.uk/air-passengers/about-your-trip/health-and-medical/air-travel-and-your-health/"},
+  "caa-what-to-pack": {"name": "UK Civil Aviation Authority, What Items Can I Travel With and Which Are Restricted", "url": "https://www.caa.co.uk/air-passengers/about-your-trip/baggage/safety-advice-on-what-to-pack/"},
+  "gov-uk-hand-luggage-liquids": {"name": "GOV.UK, Hand Luggage Restrictions at UK Airports, Liquids", "url": "https://www.gov.uk/hand-luggage-restrictions/liquids"},
+  "gov-uk-hand-luggage-baby": {"name": "GOV.UK, Hand Luggage Restrictions at UK Airports, Baby Food and Baby Milk", "url": "https://www.gov.uk/hand-luggage-restrictions/baby-food-and-baby-milk"},
+  "gov-uk-hand-luggage-electronics": {"name": "GOV.UK, Hand Luggage Restrictions at UK Airports, Electronic Devices and Electrical Items", "url": "https://www.gov.uk/hand-luggage-restrictions/electronic-devices-and-electrical-items"},
+  "who-safe-listening": {"name": "World Health Organization, Deafness and Hearing Loss, Safe Listening", "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"},
+  "apple-headphone-levels": {"name": "Apple Support, Use Headphone Audio Level Features on iPad", "url": "https://support.apple.com/en-gb/guide/ipad/ipade8c21895/ipados"}
 }
