@@ -7,6 +7,8 @@
   "apple-iphone-passwords": {"name": "Apple iPhone User Guide, Use Passwords on iPhone", "url": "https://support.apple.com/guide/iphone/use-passwords-iphd18e98624/ios"},
   "apple-iphone-verification-codes": {"name": "Apple iPhone User Guide, Automatically Fill In Verification Codes", "url": "https://support.apple.com/guide/iphone/automatically-fill-in-verification-codes-ipha6173c19f/ios"},
   "apple-iphone-strong-passwords": {"name": "Apple iPhone User Guide, Automatically Fill In Strong Passwords", "url": "https://support.apple.com/guide/iphone/automatically-fill-in-strong-passwords-iphf9219d8c9/ios"},
+  "apple-iphone-import-passwords": {"name": "Apple iPhone User Guide, Import Passwords From Another Password Manager", "url": "https://support.apple.com/guide/iphone/import-passwords-iph984b8ac1f/ios"},
+  "apple-mac-import-passwords": {"name": "Apple Passwords User Guide for Mac, Import Passwords From Another App", "url": "https://support.apple.com/guide/passwords/import-passwords-mchl2f1a184c/mac"},
   "apple-iphone-qr": {"name": "Apple iPhone User Guide, Scan a QR Code", "url": "https://support.apple.com/guide/iphone/scan-a-qr-code-iphe8bda8762/ios"},
   "apple-mac-verification-codes": {"name": "Apple Passwords User Guide for Mac, Verification Codes", "url": "https://support.apple.com/guide/passwords/verification-codes-mchl873a6e72/mac"},
   "apple-mac-passwords": {"name": "Apple Passwords User Guide for Mac, The Passwords App", "url": "https://support.apple.com/guide/passwords/the-passwords-app-mchl901b1b95/mac"},
