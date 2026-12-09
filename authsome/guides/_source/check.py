@@ -13,7 +13,8 @@ nothing. It exits with 1 if anything is out of step.
 - A guide's FAQPage matches its content file.
 - Every page's canonical address is its og:url and is in the sitemap, whose lastmod is not older than the page's
   dateModified. The sitemap lists no AuthSome page that does not exist.
-- /llms.txt lists every guide by its title and its one line card.
+- /llms.txt lists every guide by its title and its one line card. Every guide is linked from at least two other
+  guides, in their text or their More Guides list.
 - The sentence that says what the app does is the same on the home page, in its social description and on the
   Apps card.
 - Every link, image, stylesheet and script on an AuthSome page that points inside the site exists, with its fragment.
@@ -155,6 +156,14 @@ def main():
         line = f'- [{guide["title"]}]({ORIGIN}authsome/guides/{guide["slug"]}/): {guide["card"]}'
         if line not in llms:
             problems.append(f'llms.txt: no line for {guide["slug"]} with its title and card')
+
+    # A new guide is found through the guides Google already knows, so each needs links from at least two others.
+    guides = [json.loads(file.read_text()) for file in sorted((HERE / "content").glob("*.json"))]
+    for guide in guides:
+        linkers = [g["slug"] for g in guides if g is not guide and (guide["slug"] in g.get("related", [])
+                   or f'href="../{guide["slug"]}/' in " ".join(s["html"] for s in g["sections"]))]
+        if len(linkers) < 2:
+            problems.append(f'{guide["slug"]}: linked from {len(linkers)} other guides, it needs two')
 
     # The pitch's second sentence is repeated in the social descriptions and the Apps card.
     home = read["index.html"][0]

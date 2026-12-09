@@ -83,14 +83,20 @@ data that says what to write next comes from Google Search Console (the `sc-doma
 - **Section ids** come from the heading's words. Give a section an `"id"` in its content file when another page
   links to it, so rewording the heading does not break the link.
 - **More Guides** under a guide lists only its `related` guides, then a link to the index.
-- **Adding a guide.** Add a content file (copy an existing one for its shape, and give it the next `order`), run the
-  two scripts, then add its URL to `/sitemap.xml` and a line under "AuthSome Guides" in `/llms.txt` (its title as
-  the link and its `card` as the text). Link to it from two or three guides that already get visits, in their text
-  or their `related` list. Then run `python3 check.py`.
+- **Adding a guide.** Add a content file (copy an existing one for its shape), link to it from at least two
+  guides that already get visits, in their text or their `related` list, then run `python3 publish.py prepare <slug>`
+  in `_source`. It dates the guide, gives it the next `order`, writes its line in `/sitemap.xml` and under "AuthSome
+  Guides" in `/llms.txt`, and runs the three scripts. After the push, `python3 publish.py live <slug>` waits for the
+  page and submits the sitemap to Search Console.
+- **One guide a day.** A scheduled Claude task (`authsome-daily-guide`) follows `guides/_source/DAILY.md` once a
+  day: it reads Search Console, takes a query from there or the next entry in `queue.json`, writes or refreshes one
+  guide, has it fact checked by a reviewer that sees only the page, and publishes it. `log.md` has a line for each
+  day. The Kids Paint guides have a run of their own in this repo, and each run stops if it finds the other's
+  changes uncommitted, so both leave the tree clean. To pause it, turn the task off in the app's Scheduled list.
 - **`check.py`** (`python3 check.py` in `_source`, plain Python, nothing to install) checks what is kept in step
   by hand, and changes nothing: the copy rules on the home, privacy and support pages and the Apps card, every
   JSON-LD block, titles and descriptions, the support page's `FAQPage` against its questions, canonical addresses
-  against the sitemap and its dates, the guides' lines in `/llms.txt`, the one sentence about the app on the home
+  against the sitemap and its dates, the guides' lines in `/llms.txt`, that every guide is linked from two others, the one sentence about the app on the home
   page, its social description and the Apps card, and every link and file inside the site. Run it after any change
   to those pages: `python3 lint.py && python3 build.py && python3 check.py`.
 - **Rules.** A guide answers one question, in its first two sentences, for someone who never installs AuthSome.
@@ -105,6 +111,45 @@ data that says what to write next comes from Google Search Console (the `sc-doma
   answers link to the guide that is the long form of the same answer. Keep those in step when a guide is renamed.
 - **The App Store link.** The About AuthSome box's button goes to the App Store (`STORE` in `build.py`), and `APP`
   there carries the same `offers` as the home page.
+
+## Facts for guides
+
+What a guide may say about AuthSome. The lines come from `/llms.txt` and from `docs/SPEC.md` in the AuthSome repo,
+and were read against the spec on 9 December 2026. A guide says nothing about AuthSome that is not here or plainly
+in the spec. When the app changes, change this section, `/llms.txt` and the pages together.
+
+- **What it is.** A free authenticator app for iPhone, iPad, and Mac, made by DevPulse in the UK. One app for all
+  three. It makes 2FA codes on the device. It is on the App Store now.
+- **Price.** Free. No ads, no subscription, no purchases, and no sign up.
+- **Devices.** iOS 26, iPadOS 26, or macOS 26 or later.
+- **Profiles and folders.** Each profile, such as Personal or Work, holds its own accounts, and the user sees only
+  the profile they are in. Inside a profile, accounts can be sorted into folders.
+- **Adding an account.** Scan a QR code with the camera, choose an image of a QR code from Photos or Files or paste
+  one, paste a setup link, or type the setup key. A Mac has no camera to scan with, so there it takes an image of
+  the QR code, chosen, dropped, or pasted. It cannot yet read a QR code straight off the Mac's screen.
+- **2FA codes.** Standard time based codes (TOTP) and counter based codes (HOTP), of 6, 7, or 8 digits. It shows
+  a countdown, and can show the next 2FA code. It does not make Steam Guard codes.
+- **Import.** Google Authenticator's export QR codes, scanned or read from screenshots, including an export split
+  over several codes. A 2FAS backup file with no password. An Aegis backup file, plain or encrypted. A text file of
+  otpauth setup links. An AuthSome backup. Nothing else, so not Authy, Microsoft Authenticator, Ente Auth, Proton
+  Authenticator, 1Password, or Bitwarden.
+- **Export.** A file protected with a password, holding everything, or a plain list of otpauth setup links behind
+  a warning. Either asks for Face ID, Touch ID, or the passcode first.
+- **Backup and sync.** Accounts back up privately to the user's own iCloud and appear on their other devices signed
+  in to the same Apple Account. Everything the user adds is end to end encrypted, including secrets and recovery
+  codes. Apple cannot read it and neither can DevPulse. With iCloud off the app still works, on that device only.
+- **AutoFill.** It suggests the 2FA code above the keyboard when a sign in page asks for one, and the user confirms
+  with Face ID or Touch ID.
+- **Lock.** The app is locked, and opens with Face ID, Touch ID, or the device passcode, or the login password on
+  a Mac. Secrets are kept in the device Keychain.
+- **Recovery codes.** A service's recovery codes can be kept with its account. Seeing them needs Face ID, Touch ID,
+  or the passcode each time.
+- **Recently Deleted.** A deleted account stays there for 30 days.
+- **Mac menu bar.** A panel lists the accounts with their 2FA codes, and a click copies one.
+- **Privacy.** AuthSome collects nothing. No servers of its own, no tracking, no code from other companies.
+- **Languages.** 44.
+- **What it does not have.** No Android, Windows, or Apple Watch version, no widgets, no push sign in approvals, and
+  no sync with Android. It keeps no passwords or passkeys, as the spec describes neither.
 
 ## Being found
 
