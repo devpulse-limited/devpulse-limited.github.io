@@ -6,7 +6,7 @@
 
   <!-- ============ SEO ============ -->
   <title>Apps by Devpulse. AuthSome, Kids Paint, TwinFin and More.</title>
-  <meta name="description" content="Apps by Devpulse. A free authenticator called AuthSome, Kids Paint, the arcade games TwinFin and Coconut Rocket, and free Mac utilities.">
+  <meta name="description" content="Apps by Devpulse. A free authenticator called AuthSome, Kids Paint, the games TwinFin, Coconut Rocket and Office Meltdown, and free Mac utilities.">
   <meta name="author" content="Devpulse">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://devpulse.co.uk/apps/">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Devpulse">
   <meta property="og:title" content="Apps by Devpulse. AuthSome, Kids Paint, TwinFin and More.">
-  <meta property="og:description" content="Discover AuthSome, Kids Paint, TwinFin, Coconut Rocket, FannyBoost and ScreenBoost. A free authenticator, a playful colouring app for kids, two arcade games and practical Mac tools.">
+  <meta property="og:description" content="Discover AuthSome, Kids Paint, TwinFin, Coconut Rocket, Office Meltdown, FannyBoost and ScreenBoost. A free authenticator, a playful colouring app for kids, three games and practical Mac tools.">
   <meta property="og:url" content="https://devpulse.co.uk/apps/">
   <meta property="og:locale" content="en_GB">
   <meta property="og:image" content="https://devpulse.co.uk/og.png">
@@ -28,7 +28,7 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Apps by Devpulse. AuthSome, Kids Paint, TwinFin and More.">
-  <meta name="twitter:description" content="Discover AuthSome, Kids Paint, TwinFin, Coconut Rocket, FannyBoost and ScreenBoost. A free authenticator, a playful colouring app for kids, two arcade games and practical Mac tools.">
+  <meta name="twitter:description" content="Discover AuthSome, Kids Paint, TwinFin, Coconut Rocket, Office Meltdown, FannyBoost and ScreenBoost. A free authenticator, a playful colouring app for kids, three games and practical Mac tools.">
   <meta name="twitter:image" content="https://devpulse.co.uk/og.png">
 
   <!-- Favicon (inline, no extra request) + iOS home-screen icon -->
@@ -1031,6 +1031,24 @@
     @keyframes cr-hover { 50% { transform:translateY(-10px) rotate(-3deg); } }
     @media(max-width:700px) { .cr-feature { grid-template-columns:1fr; gap:24px; } .cr-art { max-width:390px; } }
     @media(prefers-reduced-motion:reduce) { .cr-link { transition:none; } .cr-pilot { animation:none; } }
+    /* Office Meltdown's card is a page from the game's comic: yellow halftone paper, the blue Bangers logo on a bone
+       plate, ink borders with a hard offset shadow, and a word burst. */
+    @font-face { font-family: MeltdownDisplay; src: url('../office-meltdown/assets/fonts/Bangers-Regular.ttf') format('truetype'); font-display: swap; }
+    .om-feature { position:relative; overflow:hidden; isolation:isolate; display:grid; grid-template-columns:1.15fr 1fr; gap:40px; align-items:center; margin-top:28px; padding:clamp(24px,5vw,56px); border-radius:var(--radius,24px); background:#ffd21f; color:#14121c; box-shadow:0 0 0 4px #14121c inset; }
+    .om-feature::before { content:""; position:absolute; inset:0; z-index:-1; background-image:radial-gradient(circle,#14121c33 1.7px,transparent 2px); background-size:10px 10px; -webkit-mask-image:linear-gradient(115deg,#000,transparent 45%,transparent 70%,#000); mask-image:linear-gradient(115deg,#000,transparent 45%,transparent 70%,#000); }
+    .om-label { display:inline-block; margin:0; padding:5px 12px; background:#fffdf4; border:3px solid #14121c; box-shadow:4px 4px 0 #14121c; color:#14121c; font-size:12px; font-weight:800; letter-spacing:.06em; transform:rotate(-1.5deg); }
+    .om-brand { display:flex; align-items:center; gap:14px; margin:20px 0 16px; }
+    .om-brand img { width:52px; height:52px; border-radius:13px; border:3px solid #14121c; }
+    .om-word { display:inline-block; padding:6px 16px 4px; background:#fffdf4; border:4px solid #14121c; box-shadow:6px 6px 0 #14121c; transform:rotate(-2deg); font-family:MeltdownDisplay,Impact,sans-serif; font-size:clamp(34px,4.6vw,56px); font-weight:400; line-height:1; letter-spacing:.03em; text-transform:uppercase; color:#1560c8; -webkit-text-stroke:1.5px #14121c; paint-order:stroke fill; text-shadow:3px 3px 0 #14121c; }
+    .om-feature p.om-copy { max-width:480px; margin:0; color:#14121c; font-weight:600; line-height:1.7; }
+    .om-link { display:inline-flex; align-items:center; margin-top:24px; padding:11px 22px; background:#1560c8; color:#fff; border:4px solid #14121c; box-shadow:6px 6px 0 #14121c; font-family:MeltdownDisplay,Impact,sans-serif; font-size:22px; letter-spacing:.05em; text-transform:uppercase; text-decoration:none; transform:rotate(-1.5deg); transition:transform .15s,box-shadow .15s; }
+    .om-link:hover { transform:rotate(-1.5deg) translate(-2px,-2px); box-shadow:8px 8px 0 #14121c; }
+    .om-link:focus-visible { outline:4px solid #14121c; outline-offset:5px; }
+    .om-art { position:relative; display:grid; grid-template-columns:1fr 1fr; gap:16px; align-items:center; max-width:340px; margin:auto; padding:10px; }
+    .om-art img { width:100%; height:auto; border:4px solid #14121c; box-shadow:7px 7px 0 #14121c; transform:rotate(-4deg); }
+    .om-art img:last-of-type { transform:rotate(4deg) translateY(12px); }
+    @media(max-width:700px) { .om-feature { grid-template-columns:1fr; gap:28px; } .om-art { max-width:390px; } }
+    @media(prefers-reduced-motion:reduce) { .om-link { transition:none; } }
     /* AuthSome's card is the app's hero in AuthSome's own violet: the colour turns slowly while soft spheres in its
        tones drift over it, under the fine grain the app lays over its hero (GrainTexture.swift: a 256 pixel tile of
        noise, blended as overlay at a tenth strength, drawn by the script below). The app icon sits inside its
@@ -1206,6 +1224,18 @@
             <img class="shot" src="../coconut-rocket/assets/images/shot-flight.jpg" width="508" height="1104" loading="lazy" alt="Coconut Rocket mid run. Kiko the lemur weaves between spiked logs and coins, with the poison rising below.">
             <img class="shot" src="../coconut-rocket/assets/images/shot-shop.jpg" width="508" height="1104" loading="lazy" alt="The Coconut Rocket shop, with characters to collect.">
             <img class="cr-pilot" src="../coconut-rocket/assets/images/pilot-kiko-flame-1.png" width="278" height="589" alt="">
+          </div>
+        </article>
+        <article class="om-feature reveal" id="office-meltdown">
+          <div>
+            <p class="om-label">Made by Devpulse. Coming soon to iPhone and Android.</p>
+            <h3 class="om-brand"><img src="../office-meltdown/assets/app-icon-192.png" width="52" height="52" alt=""><span class="om-word">Office Meltdown</span></h3>
+            <p class="om-copy">The office has lost it. Grab a staple gun, fight off waves of staff and take down five bosses, from the Area Manager all the way up to the CEO. A twin stick arena shooter drawn like a comic book, with ten staff to play, office guns, upgrades and Overtime. No ads, and it plays in portrait or landscape.</p>
+            <a class="om-link" href="../office-meltdown/">Explore Office Meltdown <svg class="twin-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <div class="om-art">
+            <img src="../office-meltdown/assets/images/shot-play.webp" width="540" height="1174" loading="lazy" alt="Office Meltdown mid run. An office worker with a staple gun fights off a crowd of staff with a combo of six.">
+            <img src="../office-meltdown/assets/images/shot-boss.webp" width="540" height="1174" loading="lazy" alt="The Area Manager boss fight in Office Meltdown, under night colours.">
           </div>
         </article>
         <article class="as-feature reveal" id="authsome">

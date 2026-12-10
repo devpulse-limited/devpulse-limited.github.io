@@ -1,0 +1,185 @@
+--- a/scripts/devtest.gd	2026-12-10 04:10:27
++++ b/scripts/devtest.gd	2026-12-10 04:10:27
+@@ -170,7 +170,7 @@
+ 			for u: Dictionary in Game.SHOP:
+ 				game.SAVE.owned[u.k] = 1
+ 			game.startGame()
+-		"heroes", "about", "save", "fixes":
++		"heroes", "portraits", "about", "save", "fixes":
+ 			pass
+ 		"endlong":
+ 			# --wur-shot <dir> endlong <hero>: with another hero, to see a long name fall back to the short title
+@@ -194,11 +194,34 @@
+ 			game.startGame()
+ 		"flow":
+ 			pass
+-		"play", "boss", "pads", "over_wind", "death", "rotate", "marble", "rocket", "disc", "glue", "xray", "seq", "roster", "train", "zones", "win", "tele", "acts", "evo", "props", "cont", "captions", "ride", "finish", "king2", "gold", "kingtrain", "walls", "sun", "crates", "pauseboss", "tells", "perf":
++		"reel", "bossreel", "play", "boss", "pads", "over_wind", "death", "rotate", "marble", "rocket", "disc", "glue", "xray", "seq", "roster", "train", "zones", "win", "tele", "acts", "evo", "props", "cont", "captions", "ride", "finish", "king2", "gold", "kingtrain", "walls", "sun", "crates", "pauseboss", "tells", "perf":
+ 			game.G.startWave = int(a[3]) - 1 if a.size() > 3 else 3
+ 			game.bot = _bot
+ 			game.startGame()
++			if scene == "reel" or scene == "bossreel":
++				seed(int(a[5]) if a.size() > 5 else 777)
++				reel_gun = a[4] if a.size() > 4 else "rocket"
++				# an optional score to start on, as a run that has reached this level would have one
++				reel_score = int(a[6]) if a.size() > 6 and a[6].is_valid_int() else 0
+ 
++var key_wall: MeshInstance3D
++var reel_gun := "rocket"
++var reel_step := 0
++var reel_score := 0
++var reel_near := false
++func _reel_ups(lv: int) -> void:
++	var list := ["rate"]
++	if lv >= 6:
++		list += ["twin", "pinata"]
++	if lv >= 10:
++		list += ["pierce", "ricochet", "rate"]
++	if lv >= 14:
++		list += ["dmg", "magnet", "oil"]
++	if lv >= 18:
++		list += ["twin", "rate", "long", "cluster", "blade", "hotglue", "sawn"]
++	for k: String in list:
++		game.applyUpgrade({"k":k})
++
+ func _bot() -> void:
+ 	var g: Game = game
+ 	if g.Pl.bats >= 3 and g.Pl.over <= 0.0:
+@@ -224,6 +247,11 @@
+ 		m = Vector2(g.G.sunMark.x - g.Pl.x, g.G.sunMark.z - g.Pl.z).limit_length(1.0)
+ 	elif best and bd < 9.0:
+ 		m = Vector2(g.Pl.x - best.x, g.Pl.z - best.z).normalized()
++	if reel_near and g.G.boss and g.G.pads.is_empty() and not _crate_near():
++		var side := sin(sim_t * .9) * 5.0
++		m = Vector2(g.G.boss.x + side - g.Pl.x, g.G.boss.z + 6.5 + cos(sim_t * .6) * 1.5 - g.Pl.z).limit_length(1.0)
++		if Game.hyp(g.G.boss.x - g.Pl.x, g.G.boss.z - g.Pl.z) < 14.0:
++			best = g.G.boss
+ 	g.moveV = m
+ 	if best:
+ 		var v := Vector2(best.x - g.Pl.x, best.z - g.Pl.z).normalized()
+@@ -734,6 +762,54 @@
+ 				_snap("pause_boss")
+ 			if t > 4.8:
+ 				get_tree().quit()
++		"portraits":
++			# each of the ten alone on a flat key colour, close on the head and shoulders, each turned their own way
++			var list := ["tock","zip","brick","rivet","cog","fan","coil","pip","gear","bolt"]
++			# body turn, head turn, head tilt, gun arm lift, other arm lift
++			var pose := [[-.3, .12, .05, 0.0, 0.0], [.5, -.2, -.09, -.3, 0.0], [0.0, 0.0, 0.0, -.15, -.15], [-.6, .25, .1, .1, -.3], [.35, -.1, .08, -.35, 0.0],
++				[-.15, -.2, -.1, 0.0, 0.0], [.65, -.3, .06, -.2, .2], [-.45, .3, -.12, -.3, 0.0], [.2, .2, .1, 0.0, -.35], [-.7, .3, -.05, -.2, -.1]]
++			process_priority = 1000
++			var step := 16
++			var i := frames / step - 3
++			if i >= 0 and i < list.size():
++				if frames % step == 0:
++					g.pickHero(list[i])
++					g.hud.visible = false
++					g.splatMM.visible_instance_count = 0
++					for e: Game.Enemy in g.G.enemies:
++						e.g.queue_free()
++					g.G.enemies.clear()
++					g.hero["root"].get_child(1).visible = false
++					Render.hero_rim.set_shader_parameter("uRim", float(Pal.WHITE))
++					if key_wall == null:
++						var m := StandardMaterial3D.new()
++						m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
++						m.albedo_color = Color(1, 0, 1)
++						m.cull_mode = BaseMaterial3D.CULL_DISABLED
++						key_wall = MeshInstance3D.new()
++						var q := QuadMesh.new()
++						q.size = Vector2(80, 60)
++						key_wall.mesh = q
++						key_wall.material_override = m
++						g.add_child(key_wall)
++						key_wall.position = Vector3(g.Pl.x, 10, g.Pl.z - 2.5)
++						var fl := MeshInstance3D.new()
++						var pm := PlaneMesh.new()
++						pm.size = Vector2(80, 80)
++						fl.mesh = pm
++						fl.material_override = m
++						g.add_child(fl)
++						fl.position = Vector3(g.Pl.x, .08, g.Pl.z)
++				var ps: Array = pose[i]
++				g.hero["root"].rotation.y = ps[0]
++				g.hero["head"].rotation = Vector3(-.08, ps[1], ps[2])
++				g.hero["armR"].rotation.x = ps[3]
++				g.hero["armL"].rotation.x = ps[4]
++				g.cam.fov = 22.0
++				if frames % step == step - 2:
++					_snap("portrait_" + list[i])
++			elif i >= list.size():
++				get_tree().quit()
+ 		"heroes":
+ 			var list := ["tock","zip","brick","rivet","cog","fan","coil","pip","gear","bolt"]
+ 			var i := frames / 14 - 3
+@@ -896,7 +972,56 @@
+ 			if t > 2.5 and shots == 0:
+ 				_snap("xray")
+ 			if t > 3.0:
++				get_tree().quit()
++		"reel":
++			# a long busy stretch for the trailer: a build, an office gun, Overtime in the crowd, then the pads
++			g.Pl.inv = 1.0
++			var lv := g.G.startWave + 1
++			if frames == 20:
++				_reel_ups(lv)
++				g.G.score = reel_score
++			if t > 5.0 and reel_step == 0:
++				reel_step = 1
++				g.spawnPickup("crate", g.Pl.x + 4.0, g.Pl.z - 3.0, reel_gun, lv >= 14)
++			if t > 13.0 and reel_step == 1:
++				reel_step = 2
++				g.Pl.bats = 3
++				g.hud.draw_bats(3)
++			if t > 21.0 and reel_step == 2 and g.G.pads.is_empty():
++				reel_step = 3
++				g.G.pend = 1
++				g.G.padT = 0.0
++			if t > 29.0:
+ 				get_tree().quit()
++		"bossreel":
++			# a whole boss fight in twenty seconds: chewed down in steps so every act shows, then finished
++			g.Pl.inv = 1.0
++			reel_near = true
++			if frames == 20:
++				_reel_ups(g.G.startWave + 1)
++				g.G.score = reel_score
++			if g.G.state == "won":
++				if fin_t == 0.0:
++					fin_t = t
++				elif t > fin_t + 1.5:
++					get_tree().quit()
++			elif g.G.boss and t > 5.0:
++				acts_t += get_process_delta_time()
++				if reel_step == 0 and t > 9.0 and reel_gun != "none" and reel_gun != "fast" and reel_gun != "kill":
++					reel_step = 1
++					g.spawnPickup("crate", g.Pl.x + 3.0, g.Pl.z - 2.0, reel_gun, false)
++				if reel_gun == "kill" and t > 16.0 and reel_step == 0:
++					reel_step = 1
++					g.G.boss.hp = 0.0
++					g.killEnemy(g.G.boss)
++				elif acts_t > (1.7 if reel_gun == "fast" or reel_gun == "kill" else 3.5):
++					acts_t = 0.0
++					g.hitEnemy(g.G.boss, maxf(g.G.boss.maxHp * .22, 40.0))
++			if t > 30.0 or (g.G.boss == null and t > 12.0 and fin_t == 0.0 and g.G.state == "play"):
++				if fin_t == 0.0:
++					fin_t = -t
++			if fin_t < 0.0 and t > -fin_t + 3.0:
++				get_tree().quit()
+ 		"play":
+ 			if t > 6.0 and shots == 0:
+ 				_snap("play_a")
+--- a/scripts/hud.gd	2026-12-10 04:10:27
++++ b/scripts/hud.gd	2026-12-10 04:10:27
+@@ -1279,6 +1279,11 @@
+ 	if t == "" or life <= 0.0:
+ 		_cap_drop()
+ 		return
++	# the trailer is recorded without the teaching captions, which nobody can read at that size
++	if OS.get_cmdline_user_args().has("--reel-quiet"):
++		if undo.is_valid():
++			undo.call()
++		return
+ 	# the boss card holds this spot while it is up
+ 	if card.visible:
+ 		if undo.is_valid():

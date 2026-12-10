@@ -28,6 +28,7 @@ The service names and logos shown on the AuthSome page are examples. AuthSome is
 - [Kids Paint](https://devpulse.co.uk/kidspaint/): A colouring and drawing app for kids on iPhone and iPad, with no ads. Free on the App Store. Its facts are below.
 - [TwinFin](https://devpulse.co.uk/twinfin/): A one thumb arcade game for iPhone with a new level every day.
 - [Coconut Rocket](https://devpulse.co.uk/coconut-rocket/): An endless arcade climber for iPhone. Free on the App Store at https://apps.apple.com/app/coconut-rocket-fly-up-dodge/id6833490206 and coming soon to Android.
+- [Office Meltdown](https://devpulse.co.uk/office-meltdown/): A comic book twin stick arena shooter for iPhone and Android, with no ads. Coming soon. Its facts are below.
 - [All apps](https://devpulse.co.uk/apps/): Every DevPulse app, including the free Mac utilities FannyBoost and ScreenBoost.
 
 ## AuthSome
@@ -85,6 +86,50 @@ Plain guides for parents about colouring and drawing apps, screen time and early
 - [Car Journey Activities for Kids, by Age](https://devpulse.co.uk/kidspaint/guides/car-journey-activities-for-kids/): Games with nothing to pack, a small activity bag by age, NHS advice on car sickness, breaks and snacks, and how to set up a tablet.
 - [Plane Activities for Toddlers, From Take Off to Landing](https://devpulse.co.uk/kidspaint/guides/plane-activities-for-toddlers/): Lap games for take off, an activity bag by age, UK security rules for milk and devices, headphone volume, and help for sore ears on the way down.
 - [Quiet Activities for Toddlers, for Restaurants, Waiting Rooms, and Church](https://devpulse.co.uk/kidspaint/guides/quiet-activities-for-toddlers/): A small quiet bag by age, table games for restaurants, games for waiting rooms that need nothing at all, ideas for church, and what to do while a sibling naps.
+
+## Office Meltdown
+
+Office Meltdown is a twin stick arena shooter for phones, drawn like a comic book and made by DevPulse in the UK. The player is an office worker who fights through waves of staff with a staple gun, picks upgrades while levelling up, and beats a boss every fifth wave.
+
+- Status: not released yet. Coming soon to iPhone and Android. No release date, no price and no store links have been announced.
+- Controls: the left thumb moves and the right thumb aims and fires. It plays in portrait and in landscape.
+- Characters: ten playable staff. Dave (Accounts), Tingting (Sales), Lars (Facilities), Safiyah (IT), Karen (Complaints), Tyrone (Security), José (Chef), Pooja (Customer Support), Rosa (Maintenance), Hamish (Design). Dave is available from the start and the other nine are hired with coins, from 200 to 800 each. Each has different hearts, speed, strengths and trade offs, and the Shop card of each shows the best level reached with them.
+- Bosses: five, always in this order. The Area Manager, The Paper Shredder, The Mega Copier, The HR Director, The CEO. After the last one the player can end the run or keep playing into a tougher second lap.
+- Enemies: nine kinds of ordinary staff. Copier, Intern, Coffee Machine, Security Guard, Middle Manager, Human Resources, Filing Tank, Office Chair, Conference Phone.
+- Office guns: supply boxes give one of four guns that replace the staple gun for 22 seconds. They are the hole punch, toner rockets, CD-ROM and correction fluid.
+- Overtime: three coffees fill the cup. Tapping it starts Overtime, which lasts 7 seconds, and the player cannot lose a heart while it lasts.
+- Upgrades: two are offered every third level and after each boss, and they last for one run. There are 20 upgrades and 8 super upgrades, which are made by holding both halves of a pair.
+- Shop and coins: coins come from taking staff down, gold stars, bosses and missions. The Shop offers the nine staff and 32 perks that last for good, all paid for with coins earned by playing. Anything costing 500 coins or more needs a second tap to confirm. There are 25 missions, three active at a time. A run started part way in, after a boss already beaten, earns half coins.
+- Areas: the office floor has four areas with a rule each. The Cubicle Farm, the Bean Counters, the Boardroom and the Mail Room.
+- Ads and purchases: no ads and no purchases inside the game. The price of the game has not been announced.
+- Privacy: the game collects no personal data. It has no accounts, no tracking and no code that uses the internet, so it works offline. Progress is saved on the device. On Android it asks only for the vibration permission.
+- Maker: DevPulse (Devpulse Limited), United Kingdom.
+- Contact: support@devpulse.co.uk
+- Facts last checked: 10 December 2026. The game is not out yet, so numbers may change before release.
+
+- [Office Meltdown home](https://devpulse.co.uk/office-meltdown/): a 28 second clip of the game, how it plays, the ten staff, the five bosses, screenshots and three common questions.
+- [Support](https://devpulse.co.uk/office-meltdown/support/), [Privacy policy](https://devpulse.co.uk/office-meltdown/privacy/) and [Terms](https://devpulse.co.uk/office-meltdown/terms/).
+
+## Office Meltdown Guides
+
+Five general guides to twin stick and arena shooters on a phone, which name no other game or company, then ten guides to the game written by its makers, with facts read from the game itself.
+
+- [All guides](https://devpulse.co.uk/office-meltdown/guides/)
+- [How to Get Better at Twin Stick Shooters](https://devpulse.co.uk/office-meltdown/guides/twin-stick-shooter-tips/): Thumb placement, aiming, kiting, what to shoot first, using cover and how to practise, for any twin stick shooter.
+- [What Is a Twin Stick Shooter?](https://devpulse.co.uk/office-meltdown/guides/what-is-a-twin-stick-shooter/): One thumb moves, one thumb aims and fires. What the genre is, how it works on a touch screen and the words you will meet.
+- [Portrait or Landscape for Action Games?](https://devpulse.co.uk/office-meltdown/guides/portrait-vs-landscape-touch-controls/): What turning the phone changes for your thumbs, your grip and your view, how to set up touch controls, and a five minute test.
+- [How to Kite Enemies in Arena Shooters](https://devpulse.co.uk/office-meltdown/guides/how-to-kite-enemies-in-arena-shooters/): The basic loop, three shapes to run, the enemies that break them, and when to stop running and stand your ground.
+- [How to Choose Upgrades in Run Based Shooters](https://devpulse.co.uk/office-meltdown/guides/how-to-choose-upgrades-in-run-based-shooters/): The three kinds of upgrade, what to take early and late, why multiplying beats adding, and five questions for every choice.
+- [Office Meltdown Beginner Tips](https://devpulse.co.uk/office-meltdown/guides/office-meltdown-beginner-tips/): Twelve things to know before your first run, from controls and combos to what to buy first.
+- [Office Meltdown Characters, Which Staff to Play](https://devpulse.co.uk/office-meltdown/guides/office-meltdown-characters/): Our pick of the best staff for each job, then all ten side by side with hearts, speed, trade offs and prices.
+- [How to Beat Every Boss in Office Meltdown](https://devpulse.co.uk/office-meltdown/guides/office-meltdown-boss-guide/): The weak moment of each of the five bosses, from the Area Manager to the CEO, and what the second lap changes.
+- [The Best Upgrades in Office Meltdown](https://devpulse.co.uk/office-meltdown/guides/office-meltdown-best-upgrades/): All 20 upgrades, the 8 pairs that merge into super upgrades, and how the pads decide what to offer.
+- [Coins and the Shop in Office Meltdown](https://devpulse.co.uk/office-meltdown/guides/office-meltdown-coins-and-shop/): How coins are earned and banked, every perk in the Shop with its price, and what to buy first.
+- [How Overtime Works in Office Meltdown](https://devpulse.co.uk/office-meltdown/guides/office-meltdown-overtime-and-coffees/): Where coffees come from, how long Overtime lasts, what makes it longer and when to use it.
+- [Every Weapon in Office Meltdown](https://devpulse.co.uk/office-meltdown/guides/office-meltdown-weapons/): How the staple gun and the four office guns behave, how long a gun lasts, and which box to open.
+- [Every Enemy in Office Meltdown](https://devpulse.co.uk/office-meltdown/guides/office-meltdown-enemies/): The nine kinds of staff you fight, when each turns up, what its attack looks like and how to handle it.
+- [Every Mission in Office Meltdown](https://devpulse.co.uk/office-meltdown/guides/office-meltdown-missions/): All 25 missions with what each pays, how the three slots work and how pay grows each time round.
+- [The Office Meltdown Map and Its Four Areas](https://devpulse.co.uk/office-meltdown/guides/office-meltdown-areas/): The Cubicle Farm, the Bean Counters, the Boardroom and the Mail Room, the rule of each, and how to use the mail bot.
 
 ## Optional
 

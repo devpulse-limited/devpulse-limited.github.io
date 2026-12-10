@@ -1,0 +1,1129 @@
+{
+ "SHOP": [
+  {
+   "k": "zip",
+   "hero": true,
+   "n": "Tingting",
+   "d": "",
+   "c": 200
+  },
+  {
+   "k": "brick",
+   "hero": true,
+   "n": "Lars",
+   "d": "",
+   "c": 250
+  },
+  {
+   "k": "rivet",
+   "hero": true,
+   "n": "Rosa",
+   "d": "",
+   "c": 600,
+   "need": "chest"
+  },
+  {
+   "k": "fan",
+   "hero": true,
+   "n": "Tyrone",
+   "d": "",
+   "c": 500,
+   "need": "boss"
+  },
+  {
+   "k": "cog",
+   "hero": true,
+   "n": "Safiyah",
+   "d": "",
+   "c": 400
+  },
+  {
+   "k": "coil",
+   "hero": true,
+   "n": "José",
+   "d": "",
+   "c": 500,
+   "need": "saw"
+  },
+  {
+   "k": "gear",
+   "hero": true,
+   "n": "Karen",
+   "d": "",
+   "c": 450,
+   "need": "boss"
+  },
+  {
+   "k": "pip",
+   "hero": true,
+   "n": "Hamish",
+   "d": "",
+   "c": 800,
+   "need": "mother"
+  },
+  {
+   "k": "bolt",
+   "hero": true,
+   "n": "Pooja",
+   "d": "",
+   "c": 500,
+   "need": "saw"
+  },
+  {
+   "k": "battery",
+   "g": "Start of run",
+   "n": "Spare Coffee",
+   "d": "Start every run with 1 coffee",
+   "c": 100
+  },
+  {
+   "k": "battery2",
+   "g": "Start of run",
+   "n": "Spare Coffee II",
+   "d": "Start every run with 2 coffees",
+   "c": 400,
+   "after": "battery",
+   "need": "boss"
+  },
+  {
+   "k": "crate",
+   "g": "Start of run",
+   "n": "Starter Supplies",
+   "d": "Start every run with an office gun",
+   "c": 150
+  },
+  {
+   "k": "plate",
+   "g": "Start of run",
+   "n": "Thick Skin",
+   "d": "One extra heart every run",
+   "c": 400
+  },
+  {
+   "k": "plate2",
+   "g": "Start of run",
+   "n": "Thick Skin II",
+   "d": "A second extra heart every run",
+   "c": 900,
+   "after": "plate",
+   "need": "mother"
+  },
+  {
+   "k": "hat",
+   "g": "Start of run",
+   "n": "Hard Hat",
+   "d": "Shrug off the first hit of every run",
+   "c": 300
+  },
+  {
+   "k": "hat2",
+   "g": "Start of run",
+   "n": "Hard Hat II",
+   "d": "Also shrug off the first hit of every boss fight",
+   "c": 800,
+   "after": "hat",
+   "need": "saw"
+  },
+  {
+   "k": "lucky",
+   "g": "In the run",
+   "n": "Fast Learner",
+   "d": "Level up 15% sooner",
+   "c": 200
+  },
+  {
+   "k": "lucky2",
+   "g": "In the run",
+   "n": "Fast Learner II",
+   "d": "Level up 25% sooner",
+   "c": 550,
+   "after": "lucky",
+   "need": "saw"
+  },
+  {
+   "k": "socks",
+   "g": "In the run",
+   "n": "Magnetic Lanyard",
+   "d": "Pickups reach you from a third further",
+   "c": 180
+  },
+  {
+   "k": "clip",
+   "g": "In the run",
+   "n": "Bigger Box",
+   "d": "Office guns last 4 seconds longer",
+   "c": 350
+  },
+  {
+   "k": "clip2",
+   "g": "In the run",
+   "n": "Bigger Box II",
+   "d": "Office guns last 8 seconds longer",
+   "c": 700,
+   "after": "clip",
+   "need": "chest"
+  },
+  {
+   "k": "shoes",
+   "g": "In the run",
+   "n": "Comfy Shoes",
+   "d": "Move 8% faster",
+   "c": 300
+  },
+  {
+   "k": "shoes2",
+   "g": "In the run",
+   "n": "Comfy Shoes II",
+   "d": "Move 15% faster",
+   "c": 800,
+   "after": "shoes",
+   "need": "mother"
+  },
+  {
+   "k": "deadline",
+   "g": "In the run",
+   "n": "Extended Deadline",
+   "d": "Combos last 25% longer",
+   "c": 250
+  },
+  {
+   "k": "ergo",
+   "g": "In the run",
+   "n": "Ergonomic Grip",
+   "d": "Every gun fires 10% faster",
+   "c": 600,
+   "need": "boss"
+  },
+  {
+   "k": "otpay",
+   "g": "In the run",
+   "n": "Paid Overtime",
+   "d": "Overtime lasts 2 seconds longer",
+   "c": 350
+  },
+  {
+   "k": "aid",
+   "g": "In the run",
+   "n": "First Aid Kit",
+   "d": "Beating a boss refills your hearts",
+   "c": 650,
+   "need": "boss"
+  },
+  {
+   "k": "panic",
+   "g": "In the run",
+   "n": "Panic Button",
+   "d": "Move 10% faster while on your last heart",
+   "c": 350
+  },
+  {
+   "k": "straw",
+   "g": "In the run",
+   "n": "Last Straw",
+   "d": "Guns fire 15% faster while on your last heart",
+   "c": 500,
+   "need": "saw"
+  },
+  {
+   "k": "sticky",
+   "g": "In the run",
+   "n": "Sticky Notes",
+   "d": "When a combo runs out, it restarts from x2",
+   "c": 400,
+   "need": "saw"
+  },
+  {
+   "k": "diver",
+   "g": "In the run",
+   "n": "Dumpster Diver",
+   "d": "Broken cover drops better loot",
+   "c": 300
+  },
+  {
+   "k": "hound",
+   "g": "In the run",
+   "n": "Stationery Hound",
+   "d": "Supply boxes turn up a third sooner",
+   "c": 450,
+   "need": "saw"
+  },
+  {
+   "k": "pocket",
+   "g": "In the run",
+   "n": "Coffee Run",
+   "d": "Coffees turn up more often",
+   "c": 500
+  },
+  {
+   "k": "polish",
+   "g": "Rare",
+   "n": "Star Employee",
+   "d": "Stars are worth 2 coins",
+   "c": 220
+  },
+  {
+   "k": "haul",
+   "g": "Rare",
+   "n": "Coin Haul",
+   "d": "Earn 25% more coins",
+   "c": 250
+  },
+  {
+   "k": "haul2",
+   "g": "Rare",
+   "n": "Coin Haul II",
+   "d": "Earn 50% more coins",
+   "c": 700,
+   "after": "haul",
+   "need": "chest"
+  },
+  {
+   "k": "clean",
+   "g": "Rare",
+   "n": "Clean Desk",
+   "d": "A level without a hit earns 10 coins",
+   "c": 350
+  },
+  {
+   "k": "plasters",
+   "g": "Rare",
+   "n": "Spare Plasters",
+   "d": "A heart you don't need earns 10 coins",
+   "c": 200
+  },
+  {
+   "k": "review",
+   "g": "Rare",
+   "n": "Performance Review",
+   "d": "Beating a boss earns 50 more coins",
+   "c": 300,
+   "need": "boss"
+  },
+  {
+   "k": "second",
+   "g": "Rare",
+   "n": "Second Wind",
+   "d": "Once a run, survive what would finish you",
+   "c": 800
+  },
+  {
+   "k": "second2",
+   "g": "Rare",
+   "n": "Third Wind",
+   "d": "Second Wind also refills your hearts",
+   "c": 1400,
+   "after": "second",
+   "need": "king"
+  }
+ ],
+ "UPS": [
+  {
+   "k": "rate",
+   "s": "+20% fire rate",
+   "n": "Double Espresso",
+   "d": "All guns fire 20% faster",
+   "max": 4,
+   "cat": "gun"
+  },
+  {
+   "k": "dmg",
+   "s": "x2 damage, every gun",
+   "n": "Thick Binder",
+   "d": "Every gun hits twice as hard, then three times",
+   "max": 2,
+   "cat": "gun"
+  },
+  {
+   "k": "twin",
+   "s": "+1 shot, every gun",
+   "n": "Cc'd Everyone",
+   "d": "Every gun fires one more of whatever it fires",
+   "max": 2,
+   "cat": "gun"
+  },
+  {
+   "k": "pierce",
+   "s": "Staples pierce, bite bosses",
+   "n": "Sharp Elbows",
+   "d": "Staples punch through one more enemy, and bite 25% deeper into a boss",
+   "max": 2,
+   "cat": "gun"
+  },
+  {
+   "k": "ricochet",
+   "s": "Staples bounce off cover",
+   "n": "Reply All",
+   "d": "Staples bounce off cover and walls. Any staple that has bounced hits x1.5",
+   "max": 2,
+   "cat": "gun",
+   "new": true
+  },
+  {
+   "k": "windup",
+   "s": "Stand still: x2 damage",
+   "n": "Deep Focus",
+   "d": "Stand still a moment: hit twice as hard for 3 seconds",
+   "max": 2,
+   "cat": "gun",
+   "new": true
+  },
+  {
+   "k": "pinata",
+   "s": "Kills burst into staples",
+   "n": "Paper Trail",
+   "d": "Some kills burst into a ring of staples. So do chunks shot off a boss",
+   "max": 2,
+   "cat": "gun",
+   "new": true
+  },
+  {
+   "k": "speed",
+   "s": "+10% speed",
+   "n": "Late Again",
+   "d": "Move 10% faster",
+   "max": 3,
+   "cat": "move"
+  },
+  {
+   "k": "magnet",
+   "s": "Stars and hearts fly to you",
+   "n": "Schmoozing",
+   "d": "Pickups fly to you from further away",
+   "max": 2,
+   "cat": "move"
+  },
+  {
+   "k": "oil",
+   "s": "Hot combo: run 20% faster",
+   "n": "Deadline Rush",
+   "d": "Run 20% faster while your combo is x3 or more",
+   "max": 1,
+   "cat": "move",
+   "new": true
+  },
+  {
+   "k": "rails",
+   "s": "Fly along the tape",
+   "n": "Fast Track",
+   "d": "Run far faster along the tape, and the mail bot only shoves you",
+   "max": 1,
+   "cat": "move",
+   "new": true
+  },
+  {
+   "k": "lockin",
+   "s": "Keep this gun, lose a heart",
+   "n": "Lock In",
+   "d": "The office gun you last held is yours for good, for the price of a heart. Double-tap its plate to swap back to staples",
+   "max": 1,
+   "cat": "life",
+   "new": true
+  },
+  {
+   "k": "sawn",
+   "gun": "marble",
+   "s": "Hole punch: x3 up close",
+   "n": "Hard Sell",
+   "d": "The hole punch hits x3 up close and throws staff right back",
+   "max": 1,
+   "cat": "gun"
+  },
+  {
+   "k": "cluster",
+   "gun": "rocket",
+   "s": "Rockets throw 3 more",
+   "n": "Toner Cluster",
+   "d": "Toner rockets throw three small ones as they go off",
+   "max": 1,
+   "cat": "gun"
+  },
+  {
+   "k": "blade",
+   "gun": "disc",
+   "s": "Catch: a free disc",
+   "n": "Free Copy",
+   "d": "Catch a CD-ROM and another flies straight back out",
+   "max": 1,
+   "cat": "gun"
+  },
+  {
+   "k": "hotglue",
+   "gun": "glue",
+   "s": "Fluid burns twice as hot",
+   "n": "Extra Fluid",
+   "d": "Fluid pools burn twice as hot",
+   "max": 1,
+   "cat": "gun"
+  },
+  {
+   "k": "heart",
+   "s": "+1 heart, heal 1",
+   "n": "Wellness Day",
+   "d": "One more heart, and heal one",
+   "max": 3,
+   "cat": "life"
+  },
+  {
+   "k": "boots",
+   "s": "Hit: throw staff back",
+   "n": "Health & Safety",
+   "d": "When you are hit, a shockwave throws staff away",
+   "max": 2,
+   "cat": "life",
+   "new": true
+  },
+  {
+   "k": "long",
+   "s": "Power lasts longer",
+   "n": "Unpaid Hours",
+   "d": "Overtime and office guns last longer. An Overtime without a scratch gives a coffee back",
+   "max": 2,
+   "cat": "life"
+  },
+  {
+   "k": "sticky",
+   "s": "Shooting a boss earns coffees",
+   "n": "Caffeine Drip",
+   "d": "Shooting a boss charges your coffees",
+   "max": 1,
+   "cat": "life",
+   "new": true
+  }
+ ],
+ "EVOS": [
+  {
+   "k": "evo_rail",
+   "a": "pierce",
+   "b": "ricochet",
+   "n": "Red Tape",
+   "d": "Staples go through everything and bounce once more"
+  },
+  {
+   "k": "evo_fountain",
+   "a": "pinata",
+   "b": "twin",
+   "n": "Paper Storm",
+   "d": "Bursts are bigger, and come far more often"
+  },
+  {
+   "k": "evo_main",
+   "a": "windup",
+   "b": "rate",
+   "n": "Flow State",
+   "d": "Focuses in half the time, and fires faster while focused"
+  },
+  {
+   "k": "evo_stomp",
+   "a": "boots",
+   "b": "speed",
+   "n": "Power Walk",
+   "d": "Running flat out throws out a shockwave every few seconds"
+  },
+  {
+   "k": "evo_red",
+   "a": "oil",
+   "b": "dmg",
+   "n": "Crunch Time",
+   "d": "At combo x3 or more, every gun fires 40% faster"
+  },
+  {
+   "k": "evo_jump",
+   "a": "sticky",
+   "b": "heart",
+   "n": "Rush Job",
+   "d": "Overtime heals a heart, and bosses charge you faster"
+  },
+  {
+   "k": "evo_live",
+   "a": "long",
+   "b": "magnet",
+   "n": "Live Wire",
+   "d": "While Overtime, every pickup adds time and flies to you"
+  },
+  {
+   "k": "evo_hoard",
+   "a": "magnet",
+   "b": "pinata",
+   "n": "Stock Options",
+   "d": "Far more stars drop, and each is worth double"
+  }
+ ],
+ "BOSSES": [
+  {
+   "type": "boss",
+   "name": "The Area Manager",
+   "short": "Bait them into walls",
+   "tip": "Bait them into a wall or a filing cabinet for a long daze. Stacks just shatter.",
+   "print": "night",
+   "ticks": [
+    0.5
+   ]
+  },
+  {
+   "type": "saw",
+   "name": "The Paper Shredder",
+   "short": "Step off the lane",
+   "tip": "It charges dead straight: step off the lane. Hurt, it saws a ring round you: get out through the gap.",
+   "print": "night",
+   "ticks": [
+    0.5
+   ]
+  },
+  {
+   "type": "chest",
+   "name": "The Mega Copier",
+   "short": "Leave the ring, shoot the mouth",
+   "tip": "Leave the ring before it slams. Shoot the open mouth.",
+   "print": "night",
+   "ticks": [
+    0.5
+   ]
+  },
+  {
+   "type": "mother",
+   "name": "The HR Director",
+   "short": "Shoot them when they land",
+   "tip": "Shoot them while they are stuck after landing. Break the shells before they hatch.",
+   "print": "night",
+   "ticks": [
+    0.66,
+    0.33
+   ]
+  },
+  {
+   "type": "king",
+   "name": "The CEO",
+   "short": "Leave the barrage. Lure it onto the rails",
+   "tip": "Step out of the barrage. Toupee off, staples barely scratch it and the mail bot comes round fast: lead the CEO onto the rails. A hit dazes it, and then it is soft.",
+   "print": "night",
+   "ticks": [
+    0.75,
+    0.4
+   ]
+  }
+ ],
+ "WEAPONS": {
+  "dart": {
+   "name": "Staple gun",
+   "rate": 0.1,
+   "snd": "dart",
+   "time": 0.0
+  },
+  "marble": {
+   "name": "Hole punch",
+   "rate": 0.62,
+   "snd": "marble",
+   "time": 22.0
+  },
+  "rocket": {
+   "name": "Toner rockets",
+   "rate": 0.74,
+   "snd": "rocket",
+   "time": 22.0
+  },
+  "disc": {
+   "name": "CD-ROM",
+   "rate": 0.42,
+   "snd": "saw",
+   "time": 22.0
+  },
+  "glue": {
+   "name": "Correction fluid",
+   "rate": 0.6,
+   "snd": "thunk",
+   "time": 22.0
+  }
+ },
+ "TYPES": {
+  "dice": {
+   "n": "an intern",
+   "hp": 1,
+   "word": "FIRED!"
+  },
+  "bear": {
+   "n": "a coffee machine",
+   "hp": 3,
+   "word": "BOILED OVER!"
+  },
+  "doll": {
+   "n": "a middle manager",
+   "hp": 6,
+   "word": "DELEGATED!"
+  },
+  "tank": {
+   "n": "a filing tank",
+   "hp": 14,
+   "word": "FILED!",
+   "big": true
+  },
+  "chomp": {
+   "n": "a copier",
+   "hp": 2,
+   "word": "PAPER JAM!"
+  },
+  "block": {
+   "n": "a security guard",
+   "hp": 16,
+   "word": "ESCORTED!",
+   "big": true
+  },
+  "jack": {
+   "n": "Human Resources",
+   "hp": 10,
+   "word": "OFFBOARDED!"
+  },
+  "top": {
+   "n": "an office chair",
+   "hp": 8,
+   "word": "SWIVELLED!"
+  },
+  "music": {
+   "n": "a conference phone",
+   "hp": 12,
+   "word": "ON MUTE!",
+   "big": true
+  },
+  "saw": {
+   "hp": 442,
+   "word": "SHREDDED!",
+   "boss": true
+  },
+  "chest": {
+   "hp": 546,
+   "word": "OUT OF TONER!",
+   "boss": true
+  },
+  "mother": {
+   "hp": 720,
+   "word": "ON LEAVE!",
+   "boss": true
+  },
+  "king": {
+   "hp": 740,
+   "word": "BOUGHT OUT!",
+   "boss": true
+  },
+  "boss": {
+   "hp": 364,
+   "word": "DOWNSIZED!",
+   "boss": true
+  }
+ },
+ "SPAWN": [
+  [
+   "chomp",
+   1,
+   34
+  ],
+  [
+   "dice",
+   1,
+   16
+  ],
+  [
+   "bear",
+   2,
+   10
+  ],
+  [
+   "block",
+   2,
+   8
+  ],
+  [
+   "doll",
+   3,
+   12
+  ],
+  [
+   "jack",
+   3,
+   10
+  ],
+  [
+   "tank",
+   4,
+   6
+  ],
+  [
+   "top",
+   6,
+   9
+  ],
+  [
+   "music",
+   8,
+   5
+  ]
+ ],
+ "HERO_TRAITS": {
+  "tock": {
+   "up": [
+    "Good at everything"
+   ],
+   "down": []
+  },
+  "zip": {
+   "up": [
+    "Fires very fast",
+    "Combos last longer"
+   ],
+   "down": [
+    "Hits softer"
+   ]
+  },
+  "brick": {
+   "up": [
+    "Fires 2 staples at once",
+    "Knocks staff back"
+   ],
+   "down": [
+    "Fires slowly"
+   ]
+  },
+  "rivet": {
+   "up": [
+    "Heavy staples go through staff"
+   ],
+   "down": [
+    "Fires slowly"
+   ]
+  },
+  "cog": {
+   "up": [
+    "Staples bounce off walls and cover"
+   ],
+   "down": [
+    "Hits softer"
+   ]
+  },
+  "fan": {
+   "up": [
+    "Sprays 3 staples at once"
+   ],
+   "down": [
+    "Short range",
+    "Fires slowly"
+   ]
+  },
+  "coil": {
+   "up": [
+    "Finds more coffees",
+    "Overtime lasts 3s longer"
+   ],
+   "down": [
+    "Hits softer"
+   ]
+  },
+  "pip": {
+   "up": [
+    "Hits harder as your combo climbs"
+   ],
+   "down": [
+    "Combos run out sooner"
+   ]
+  },
+  "gear": {
+   "up": [
+    "Shoves staff back when crowded",
+    "Hits bosses harder"
+   ],
+   "down": [
+    "Hits staff softer"
+   ]
+  },
+  "bolt": {
+   "up": [
+    "Stalls close staff when crowded"
+   ],
+   "down": [
+    "Hits softer"
+   ]
+  }
+ },
+ "HERO_JOBS": {
+  "tock": "Accounts",
+  "zip": "Sales",
+  "brick": "Facilities",
+  "rivet": "Maintenance",
+  "cog": "IT",
+  "fan": "Security",
+  "coil": "Chef",
+  "pip": "Design",
+  "gear": "Complaints",
+  "bolt": "Customer Support"
+ },
+ "MISSIONS": [
+  {
+   "ev": "kill:dice",
+   "t": "Fire %d interns",
+   "goal": 30,
+   "pay": 30,
+   "grow": 20
+  },
+  {
+   "ev": "star",
+   "t": "Earn %d gold stars",
+   "goal": 25,
+   "pay": 30,
+   "grow": 20
+  },
+  {
+   "ev": "pad",
+   "t": "Pick up %d upgrades",
+   "goal": 4,
+   "pay": 60,
+   "grow": 2
+  },
+  {
+   "ev": "crate",
+   "t": "Open %d supply boxes",
+   "goal": 2,
+   "pay": 35,
+   "grow": 3
+  },
+  {
+   "ev": "level",
+   "t": "Reach level %d",
+   "goal": 6,
+   "pay": 30,
+   "grow": 3,
+   "run": true,
+   "most": 40
+  },
+  {
+   "ev": "boss:boss",
+   "t": "Beat the Area Manager",
+   "goal": 1,
+   "pay": 40
+  },
+  {
+   "ev": "over",
+   "t": "Work Overtime %d times",
+   "goal": 2,
+   "pay": 30,
+   "grow": 2
+  },
+  {
+   "ev": "kill:chomp",
+   "t": "Unjam %d copiers",
+   "goal": 15,
+   "pay": 30,
+   "grow": 15
+  },
+  {
+   "ev": "mult",
+   "t": "Hit a x%d combo",
+   "goal": 3,
+   "pay": 30,
+   "grow": 1,
+   "run": true,
+   "most": 12
+  },
+  {
+   "ev": "gun",
+   "t": "Take out %d with office guns",
+   "goal": 30,
+   "pay": 40,
+   "grow": 30
+  },
+  {
+   "ev": "clean_level",
+   "t": "Reach level %d without a hit",
+   "goal": 4,
+   "pay": 50,
+   "grow": 1,
+   "run": true,
+   "most": 10
+  },
+  {
+   "ev": "boss:saw",
+   "t": "Beat the Paper Shredder",
+   "goal": 1,
+   "pay": 60,
+   "after": "boss"
+  },
+  {
+   "ev": "score",
+   "t": "Score %d in one run",
+   "goal": 3000,
+   "pay": 40,
+   "grow": 3000,
+   "run": true
+  },
+  {
+   "ev": "kill:doll",
+   "t": "Delegate %d middle managers",
+   "goal": 12,
+   "pay": 45,
+   "grow": 12
+  },
+  {
+   "ev": "overkill",
+   "t": "Take out %d during Overtime",
+   "goal": 25,
+   "pay": 50,
+   "grow": 25
+  },
+  {
+   "ev": "clean:boss",
+   "t": "Beat the Area Manager, no hits",
+   "goal": 1,
+   "pay": 80,
+   "after": "boss"
+  },
+  {
+   "ev": "evo",
+   "t": "Get %d super upgrades",
+   "one": "Get 1 super upgrade",
+   "goal": 1,
+   "pay": 60,
+   "grow": 1
+  },
+  {
+   "ev": "boss:chest",
+   "t": "Beat the Mega Copier",
+   "goal": 1,
+   "pay": 80,
+   "after": "saw"
+  },
+  {
+   "ev": "kill:tank",
+   "t": "Archive %d filing tanks",
+   "goal": 6,
+   "pay": 60,
+   "grow": 6
+  },
+  {
+   "ev": "level",
+   "t": "Reach level %d",
+   "goal": 15,
+   "pay": 70,
+   "grow": 3,
+   "run": true,
+   "most": 40
+  },
+  {
+   "ev": "boss:mother",
+   "t": "Beat the HR Director",
+   "goal": 1,
+   "pay": 100,
+   "after": "chest"
+  },
+  {
+   "ev": "mult",
+   "t": "Hit a x%d combo",
+   "goal": 8,
+   "pay": 70,
+   "grow": 1,
+   "run": true,
+   "most": 12
+  },
+  {
+   "ev": "clean:saw",
+   "t": "Beat the Paper Shredder, no hits",
+   "goal": 1,
+   "pay": 120,
+   "after": "saw"
+  },
+  {
+   "ev": "boss:king",
+   "t": "Beat the CEO",
+   "goal": 1,
+   "pay": 150,
+   "after": "mother"
+  },
+  {
+   "ev": "score",
+   "t": "Score %d in one run",
+   "goal": 25000,
+   "pay": 100,
+   "grow": 10000,
+   "run": true
+  }
+ ],
+ "ZONE_NAMES": [
+  "THE CUBICLE FARM",
+  "THE BEAN COUNTERS",
+  "THE BOARDROOM",
+  "THE MAIL ROOM"
+ ],
+ "ZONE_RULES": [
+  "paper stacks always drop stars",
+  "staples bounce off the files",
+  "red tape slows staff down",
+  "step on the plate to send the bot"
+ ],
+ "HERO_STATS": {
+  "tock": [
+   3,
+   1
+  ],
+  "zip": [
+   2,
+   1.14
+  ],
+  "brick": [
+   5,
+   0.88
+  ],
+  "cog": [
+   3,
+   1.0
+  ],
+  "fan": [
+   4,
+   0.94
+  ],
+  "coil": [
+   3,
+   0.92
+  ],
+  "pip": [
+   2,
+   1.02
+  ],
+  "gear": [
+   3,
+   1.0
+  ],
+  "bolt": [
+   3,
+   1.0
+  ],
+  "rivet": [
+   3,
+   0.96
+  ]
+ },
+ "NUM": {
+  "shop_ask": 500,
+  "mission_slots": 3,
+  "mission_lap_gain": 0.25,
+  "mission_lap_cap": 8,
+  "overtime": 7,
+  "overtime_long": 3,
+  "overtime_otpay": 2,
+  "overtime_coil": 3,
+  "overtime_boss_hit": 1.4,
+  "coffees": 3,
+  "combo_step": 7,
+  "combo_max": 12,
+  "combo_time": 2.2,
+  "combo_time_zip": 3.3,
+  "combo_time_pip": 1.76,
+  "coins_boss": 25,
+  "coins_big": 3,
+  "coins_kill": 1,
+  "coins_boss_review": 75,
+  "coins_ceo": 100,
+  "coin_pile": 20,
+  "clear_bonus": 100,
+  "upgrade_every": 3,
+  "boss_every": 5,
+  "continue_coins": 0.5,
+  "gun_long": 0.5,
+  "tape_speed": 1.22,
+  "lap_boss_health": 0.7
+ }
+}

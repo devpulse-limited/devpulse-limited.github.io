@@ -1,0 +1,469 @@
+{
+ "shot-play.webp": [
+  540,
+  1174,
+  85184
+ ],
+ "shot-overtime.webp": [
+  540,
+  1174,
+  117746
+ ],
+ "shot-boss.webp": [
+  540,
+  1174,
+  64726
+ ],
+ "shot-copier.webp": [
+  540,
+  1174,
+  61952
+ ],
+ "shot-ceo.webp": [
+  540,
+  1174,
+  53616
+ ],
+ "shot-pads.webp": [
+  540,
+  1174,
+  68934
+ ],
+ "shot-shop.webp": [
+  540,
+  1174,
+  63840
+ ],
+ "shot-start.webp": [
+  540,
+  1174,
+  59024
+ ],
+ "shot-end.webp": [
+  540,
+  1174,
+  62406
+ ],
+ "land-hr.webp": [
+  1100,
+  507,
+  76426
+ ],
+ "land-play.webp": [
+  1100,
+  507,
+  91308
+ ],
+ "land-manager.webp": [
+  1100,
+  507,
+  72960
+ ],
+ "land-overtime.webp": [
+  1100,
+  507,
+  60042
+ ],
+ "area-cubicle-farm.webp": [
+  1100,
+  507,
+  97284
+ ],
+ "area-bean-counters.webp": [
+  1100,
+  507,
+  85150
+ ],
+ "area-boardroom.webp": [
+  1100,
+  507,
+  82732
+ ],
+ "area-mail-room.webp": [
+  1100,
+  507,
+  92296
+ ],
+ "gun-hole-punch.webp": [
+  560,
+  700,
+  61368
+ ],
+ "gun-toner-rockets.webp": [
+  560,
+  700,
+  86612
+ ],
+ "gun-cd-rom.webp": [
+  560,
+  700,
+  63238
+ ],
+ "gun-correction-fluid.webp": [
+  560,
+  700,
+  58286
+ ],
+ "fig-shop.webp": [
+  1100,
+  507,
+  62984
+ ],
+ "fig-missions.webp": [
+  756,
+  225,
+  13202
+ ],
+ "panel-waves.webp": [
+  640,
+  800,
+  59404
+ ],
+ "panel-pads.webp": [
+  640,
+  800,
+  55232
+ ],
+ "panel-boss.webp": [
+  640,
+  800,
+  73206
+ ],
+ "staff-dave.webp": [
+  480,
+  480,
+  40524
+ ],
+ "staff-tingting.webp": [
+  480,
+  480,
+  33492
+ ],
+ "staff-lars.webp": [
+  480,
+  480,
+  26466
+ ],
+ "staff-rosa.webp": [
+  480,
+  480,
+  43934
+ ],
+ "staff-safiyah.webp": [
+  480,
+  480,
+  39262
+ ],
+ "staff-tyrone.webp": [
+  480,
+  480,
+  34714
+ ],
+ "staff-jose.webp": [
+  480,
+  480,
+  39188
+ ],
+ "staff-hamish.webp": [
+  480,
+  480,
+  50608
+ ],
+ "staff-karen.webp": [
+  480,
+  480,
+  43810
+ ],
+ "staff-pooja.webp": [
+  480,
+  480,
+  36992
+ ],
+ "boss-1.webp": [
+  360,
+  360,
+  27340
+ ],
+ "boss-2.webp": [
+  360,
+  360,
+  23934
+ ],
+ "boss-3.webp": [
+  360,
+  360,
+  27268
+ ],
+ "boss-4.webp": [
+  360,
+  360,
+  25322
+ ],
+ "boss-5.webp": [
+  360,
+  360,
+  22758
+ ],
+ "foe-intern.webp": [
+  220,
+  220,
+  7414
+ ],
+ "foe-copier.webp": [
+  220,
+  220,
+  7586
+ ],
+ "foe-coffee-machine.webp": [
+  220,
+  220,
+  6888
+ ],
+ "foe-middle-manager.webp": [
+  220,
+  220,
+  10018
+ ],
+ "foe-filing-tank.webp": [
+  220,
+  220,
+  8000
+ ],
+ "foe-security-guard.webp": [
+  220,
+  220,
+  10378
+ ],
+ "foe-human-resources.webp": [
+  220,
+  220,
+  8148
+ ],
+ "foe-office-chair.webp": [
+  220,
+  220,
+  8502
+ ],
+ "foe-conference-phone.webp": [
+  220,
+  220,
+  6966
+ ],
+ "art-privacy.webp": [
+  640,
+  480,
+  30466
+ ],
+ "art-terms.webp": [
+  640,
+  480,
+  41894
+ ],
+ "art-support.webp": [
+  640,
+  480,
+  50722
+ ],
+ "fig-two-sticks.webp": [
+  1100,
+  338,
+  66110
+ ],
+ "fig-kite.webp": [
+  560,
+  700,
+  69582
+ ],
+ "fig-two-pads.webp": [
+  560,
+  700,
+  64246
+ ],
+ "fig-both-ways.webp": [
+  1400,
+  640,
+  131942
+ ],
+ "social-preview.jpg": [
+  1200,
+  630,
+  228783
+ ],
+ "thumb-beginner-tips.webp": [
+  720,
+  405,
+  33122
+ ],
+ "og-beginner-tips.jpg": [
+  1200,
+  630,
+  121609
+ ],
+ "thumb-characters.webp": [
+  720,
+  405,
+  75872
+ ],
+ "og-characters.jpg": [
+  1200,
+  630,
+  174165
+ ],
+ "thumb-boss-guide.webp": [
+  720,
+  405,
+  41728
+ ],
+ "og-boss-guide.jpg": [
+  1200,
+  630,
+  141508
+ ],
+ "thumb-best-upgrades.webp": [
+  720,
+  405,
+  43790
+ ],
+ "og-best-upgrades.jpg": [
+  1200,
+  630,
+  134365
+ ],
+ "thumb-coins-and-shop.webp": [
+  720,
+  405,
+  25690
+ ],
+ "og-coins-and-shop.jpg": [
+  1200,
+  630,
+  112048
+ ],
+ "thumb-overtime.webp": [
+  720,
+  405,
+  66566
+ ],
+ "og-overtime.jpg": [
+  1200,
+  630,
+  171506
+ ],
+ "thumb-weapons.webp": [
+  720,
+  405,
+  45442
+ ],
+ "og-weapons.jpg": [
+  1200,
+  630,
+  139668
+ ],
+ "thumb-enemies.webp": [
+  720,
+  405,
+  61134
+ ],
+ "og-enemies.jpg": [
+  1200,
+  630,
+  170507
+ ],
+ "thumb-missions.webp": [
+  720,
+  405,
+  29344
+ ],
+ "og-missions.jpg": [
+  1200,
+  630,
+  118479
+ ],
+ "thumb-areas.webp": [
+  720,
+  405,
+  44240
+ ],
+ "og-areas.jpg": [
+  1200,
+  630,
+  155839
+ ],
+ "thumb-twin-stick.webp": [
+  720,
+  405,
+  51814
+ ],
+ "og-twin-stick.jpg": [
+  1200,
+  630,
+  155554
+ ],
+ "thumb-what-is.webp": [
+  720,
+  405,
+  48518
+ ],
+ "og-what-is.jpg": [
+  1200,
+  630,
+  165780
+ ],
+ "thumb-touch-controls.webp": [
+  720,
+  405,
+  45524
+ ],
+ "og-touch-controls.jpg": [
+  1200,
+  630,
+  143400
+ ],
+ "thumb-kiting.webp": [
+  720,
+  405,
+  42674
+ ],
+ "og-kiting.jpg": [
+  1200,
+  630,
+  126146
+ ],
+ "thumb-choosing-upgrades.webp": [
+  720,
+  405,
+  39808
+ ],
+ "og-choosing-upgrades.jpg": [
+  1200,
+  630,
+  146696
+ ],
+ "hero-play-poster.webp": [
+  720,
+  1566,
+  122372
+ ],
+ "hero-play.mp4": [
+  720,
+  1566,
+  2929224
+ ],
+ "hero-play-av1.webm": [
+  720,
+  1566,
+  2143954
+ ],
+ "tints": {
+  "dave": "#ffd21f",
+  "tingting": "#ff8fb8",
+  "lars": "#74c6ff",
+  "rosa": "#ff7a66",
+  "safiyah": "#7fe39a",
+  "tyrone": "#b9a4ff",
+  "jose": "#ffa94d",
+  "hamish": "#c8f04a",
+  "karen": "#4fd8c8",
+  "pooja": "#f3a6ff"
+ }
+}

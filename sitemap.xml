@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://devpulse.co.uk/</loc></url>
   <url><loc>https://devpulse.co.uk/apps/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://devpulse.co.uk/authsome/</loc><lastmod>2026-11-30</lastmod></url>
@@ -21,6 +21,36 @@
   <url><loc>https://devpulse.co.uk/coconut-rocket/</loc></url>
   <url><loc>https://devpulse.co.uk/coconut-rocket/privacy/</loc></url>
   <url><loc>https://devpulse.co.uk/coconut-rocket/support/</loc></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/</loc><lastmod>2026-12-10</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://devpulse.co.uk/office-meltdown/assets/images/hero-play-poster.webp</video:thumbnail_loc>
+      <video:title>Office Meltdown Gameplay Clip</video:title>
+      <video:description>A silent 28 second clip of Office Meltdown. Quick shots of Overtime in a crowd, the hole punch, the CD-ROM, toner rockets and correction fluid, cut with the five bosses in turn. The Area Manager and the Paper Shredder go down, the Mega Copier slams the floor, the HR Director lands and the CEO is beaten at the end.</video:description>
+      <video:content_loc>https://devpulse.co.uk/office-meltdown/assets/video/hero-play.mp4</video:content_loc>
+      <video:duration>28</video:duration>
+      <video:publication_date>2026-12-10T00:00:00+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/privacy/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/terms/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/support/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/twin-stick-shooter-tips/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/what-is-a-twin-stick-shooter/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/portrait-vs-landscape-touch-controls/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/how-to-kite-enemies-in-arena-shooters/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/how-to-choose-upgrades-in-run-based-shooters/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/office-meltdown-beginner-tips/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/office-meltdown-characters/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/office-meltdown-boss-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/office-meltdown-best-upgrades/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/office-meltdown-coins-and-shop/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/office-meltdown-overtime-and-coffees/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/office-meltdown-weapons/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/office-meltdown-enemies/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/office-meltdown-missions/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://devpulse.co.uk/office-meltdown/guides/office-meltdown-areas/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://devpulse.co.uk/kidspaint/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://devpulse.co.uk/kidspaint/guides/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://devpulse.co.uk/kidspaint/guides/colouring-app-for-kids-no-ads/</loc><lastmod>2026-11-19</lastmod></url>
