@@ -82,6 +82,7 @@
     "authenticator-app-on-mac",
     "free-authenticator-app-no-ads",
     "authenticator-app-on-two-devices",
-    "google-authenticator-to-apple-passwords"
+    "google-authenticator-to-apple-passwords",
+    "scan-authenticator-qr-code-on-same-phone"
   ]
 }

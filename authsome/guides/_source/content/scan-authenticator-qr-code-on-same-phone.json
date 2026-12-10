@@ -1,0 +1,66 @@
+{
+  "slug": "scan-authenticator-qr-code-on-same-phone",
+  "title": "How to Scan an Authenticator QR Code on the Same Phone",
+  "meta_title": "How to Scan an Authenticator QR Code on the Same Phone",
+  "description": "A phone cannot scan its own screen. Paste the setup key shown with it, add the QR code from a screenshot, or touch and hold it for Apple Passwords.",
+  "card": "You cannot, and you do not need to. Paste the setup key, add the QR code from a screenshot, or touch and hold it for Apple Passwords.",
+  "lede": "A phone cannot scan a QR code that is on its own screen, and it does not need to. Copy the setup key that the service shows with the QR code and paste it into your authenticator app, or take a screenshot and add the QR code from that image if your app reads one. On an iPhone, Apple Passwords can also take a QR code when you touch and hold it.",
+  "sections": [
+    {
+      "h2": "Why You Do Not Need the Camera",
+      "nav": "Why No Camera Is Needed",
+      "html": "<p>When you turn on two factor authentication, or 2FA, a service shows a QR code for your authenticator app. The QR code is only a way to carry a short line of letters and numbers, the <dfn>secret key</dfn>, from which the app works out every 2FA code. Many services call it a setup key when they show it as text. GitHub, for one, says its setup key is the same secret that its QR code holds.</p><p>The camera is one way to get the secret key into the app, and it needs the QR code on a second screen. Apple says as much in its own steps, which describe scanning with the iPhone camera when you have another device to show the QR code on, and entering a setup key when you cannot scan. So when the QR code is on the phone that holds the app, use one of the three ways below. Each gives the app the same secret key that a scan would. The setup key and the screenshot work on any phone, and the touch and hold menu is for iPhone.</p>"
+    },
+    {
+      "h2": "Copy the Setup Key and Paste It In",
+      "nav": "Paste the Setup Key",
+      "html": "<p>Start here. Four of the makers below document typing or pasting the key.</p><ol><li>On the page of the service, look near the QR code for a link that shows the key as text. The wording varies. GitHub labels its link setup key, and Ente says to look for an option to show the setup key or one for when you cannot scan.</li><li>Copy the setup key. Keep the page of the service open.</li><li>Open your authenticator app and choose to add by typing. The table below has the name each maker gives this.</li><li>Paste the setup key, and give it the name of the service and your user name there if the app asks.</li><li>Go back to the page of the service and type the 2FA code that the app now shows. The service accepts it only if the key went in correctly.</li><li>Save the recovery codes if the service offers them.</li></ol><div class=\"table-scroll\"><table><caption>Where each maker says to type a setup key</caption><thead><tr><th>App</th><th>What its maker says to do</th></tr></thead><tbody><tr><td>Apple Passwords</td><td>Tap All, tap your account for the website or app, tap Edit, then Set Up Code, enter the setup key, and tap Use Setup Key</td></tr><tr><td>Microsoft Authenticator</td><td>Select the plus icon and the kind of account, then tap Enter code manually</td></tr><tr><td>2FAS</td><td>Tap the plus icon, choose the manual option, type the service name, then the secret key</td></tr><tr><td>Ente Auth</td><td>Tap the + button, choose Enter details manually, and enter the account name, the issuer, and the setup key in Secret</td></tr></tbody></table></div><p>Apple calls a 2FA code a verification code. Its steps start from your account for the website or app in Passwords, so Passwords needs to hold that login already.</p><p>The Google help page for Google Authenticator does not cover adding a service to the app, by QR code or by setup key. The only scanning it describes is for moving 2FA codes from one device to another. So open the app and look at what it offers when you add a 2FA code.</p><p>Most apps also show settings such as the number of digits. 2FAS says to change these only if the service asks for it.</p><p>If the service rejects the 2FA code, its page may have loaded again with a new QR code and a new key while you were in the other app. Start again with the key it shows now.</p>"
+    },
+    {
+      "h2": "Touch and Hold the QR Code for Apple Passwords",
+      "nav": "Touch and Hold It",
+      "html": "<p>If you keep your 2FA codes in Apple Passwords, the app built in to iPhone, you may not need the setup key at all. Apple says that if the website offers a QR code, you can touch and hold it, then choose Add Verification in Passwords, and the setup is done for you. Then type the verification code that Passwords shows into the page of the service to finish, and save the recovery codes if the service offers them.</p><p>Apple describes this for a QR code that a website shows. If the service is an app and not a website, or the menu does not appear, use the setup key or a screenshot.</p><p>The pages from Google, Microsoft, 2FAS, and Ente listed below describe no touch and hold option for their own apps.</p>"
+    },
+    {
+      "h2": "Add the QR Code From a Screenshot",
+      "nav": "Use a Screenshot",
+      "html": "<p>Some services show only a QR code. If your app reads a QR code from an image, a screenshot does the job of the camera.</p><ol><li>Take a screenshot of the page with the QR code on it.</li><li>In your authenticator app, choose to add from an image, and pick the screenshot.</li><li>Type the 2FA code that the app shows into the page of the service to finish.</li><li>Save the recovery codes if the service offers them.</li><li>Delete the screenshot.</li></ol><p>Two makers document this for their phone apps.</p><ul><li><strong>2FAS.</strong> After you tap the plus icon, one of the choices is Upload a QR Code Image, for a screenshot or an image of the QR code on your phone.</li><li><strong>Ente Auth.</strong> Its page for scanning a QR code has an Import from Gallery button, which Ente says is for a screenshot or photo of a QR code.</li></ul><p>The Google and Microsoft pages listed below describe no way to add from an image, and neither does the Apple guide to Passwords.</p><p>Treat the screenshot like a password, because anyone who has it can make your 2FA codes. Ente gives this advice where it describes its desktop app, and it applies on a phone too. Keep the screenshot private and delete it after setup, including from any photo backups where it may have been saved.</p>"
+    },
+    {
+      "h2": "Where AuthSome Fits",
+      "nav": "Where AuthSome Fits",
+      "html": "<p>AuthSome is our own free authenticator app for iPhone, iPad, and Mac, and it has the setup key route and the screenshot route. It adds an account from an image of a QR code that you choose from Photos or Files, or paste in, so a screenshot is enough. Or tap <kbd>+</kbd>, then Enter Manually, and paste the setup key. It also takes a pasted setup link, the kind that starts otpauth://, for a service that offers one.</p><p>The same goes for moving out of Google Authenticator when both apps are on one phone. AuthSome reads the Google Authenticator export QR codes from screenshots. See <a href=\"../export-google-authenticator-to-another-app/\">how to export Google Authenticator to another app</a>.</p><p>AuthSome needs iOS 26, iPadOS 26, or macOS 26 or later, and there is no Android version.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What If the Service Shows No Setup Key?",
+      "a": "Look again near the QR code for a link that shows it. If there is none, take a screenshot and add the QR code from the image, in an app that reads one. Failing that, open the page of the service on a computer or tablet and scan the QR code from that screen."
+    },
+    {
+      "q": "Will a Typed Setup Key Give the Same 2FA Codes as the QR Code?",
+      "a": "Yes. The QR code and the setup key carry the same secret key, so the app makes the same 2FA codes either way. You will know it worked when the service accepts the first 2FA code."
+    },
+    {
+      "q": "Can Google Authenticator Scan a QR Code on the Same Phone?",
+      "a": "Not with its camera. The Google help page for the app does not cover adding a service, so it does not say whether the app takes a typed setup key or an image. Look at what the app offers when you add a 2FA code. Showing the QR code on another screen and scanning it from there works with any app that scans."
+    }
+  ],
+  "sources": [
+    "apple-iphone-verification-codes",
+    "google-authenticator",
+    "microsoft-add-accounts",
+    "2fas-tutorial",
+    "ente-faq",
+    "ente-features",
+    "github-configure-2fa"
+  ],
+  "related": [
+    "authenticator-app-on-two-devices",
+    "google-authenticator-to-apple-passwords",
+    "autofill-2fa-codes-iphone"
+  ],
+  "published": "2026-12-10",
+  "order": 10,
+  "modified": "2026-12-10"
+}

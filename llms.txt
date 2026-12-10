@@ -51,6 +51,7 @@ Plain guides to 2FA codes and authenticator apps on iPhone, iPad, and Mac. Facts
 - [Which Authenticator Apps Are Free With No Ads or Subscription?](https://devpulse.co.uk/authsome/guides/free-authenticator-app-no-ads/): 2FAS and Proton say they have no ads. Which apps are free, and how to spot one that charges weekly.
 - [How to AutoFill 2FA Codes From an Authenticator App on iPhone](https://devpulse.co.uk/authsome/guides/autofill-2fa-codes-iphone/): Turn it on in Settings, General, AutoFill & Passwords. Which apps say they fill 2FA codes.
 - [How to Move Google Authenticator to Apple Passwords](https://devpulse.co.uk/authsome/guides/google-authenticator-to-apple-passwords/): The Apple guides describe no import for the export QR code, so set up each service again in Passwords, one at a time.
+- [How to Scan an Authenticator QR Code on the Same Phone](https://devpulse.co.uk/authsome/guides/scan-authenticator-qr-code-on-same-phone/): You cannot, and you do not need to. Paste the setup key, add the QR code from a screenshot, or touch and hold it for Apple Passwords.
 
 ## Kids Paint
 

@@ -54,5 +54,7 @@
   "bitwarden-authenticator-app": {"name": "Bitwarden Help, Bitwarden Authenticator", "url": "https://bitwarden.com/help/bitwarden-authenticator/"},
   "app-store-bitwarden-authenticator": {"name": "App Store, Bitwarden Authenticator", "url": "https://apps.apple.com/gb/app/bitwarden-authenticator/id6497335175"},
   "2fas-support": {"name": "2FAS Support, 2FAS Auth Mobile App", "url": "https://2fas.com/support/2fas-auth-mobile-app/"},
-  "ente-features": {"name": "Ente Help, Ente Auth Features", "url": "https://ente.com/help/auth/features/"}
+  "ente-features": {"name": "Ente Help, Ente Auth Features", "url": "https://ente.com/help/auth/features/"},
+  "microsoft-add-accounts": {"name": "Microsoft Support, How to Add Your Accounts to Microsoft Authenticator", "url": "https://support.microsoft.com/en-us/authenticator/how-to-add-your-accounts-to-microsoft-authenticator"},
+  "github-configure-2fa": {"name": "GitHub Docs, Configuring Two Factor Authentication", "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication"}
 }
