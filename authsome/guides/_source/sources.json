@@ -56,5 +56,17 @@
   "2fas-support": {"name": "2FAS Support, 2FAS Auth Mobile App", "url": "https://2fas.com/support/2fas-auth-mobile-app/"},
   "ente-features": {"name": "Ente Help, Ente Auth Features", "url": "https://ente.com/help/auth/features/"},
   "microsoft-add-accounts": {"name": "Microsoft Support, How to Add Your Accounts to Microsoft Authenticator", "url": "https://support.microsoft.com/en-us/authenticator/how-to-add-your-accounts-to-microsoft-authenticator"},
-  "github-configure-2fa": {"name": "GitHub Docs, Configuring Two Factor Authentication", "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication"}
+  "github-configure-2fa": {"name": "GitHub Docs, Configuring Two Factor Authentication", "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication"},
+  "google-backup-codes": {"name": "Google Account Help, Sign In With Backup Codes", "url": "https://support.google.com/accounts/answer/1187538?hl=en-GB"},
+  "google-2sv-issues": {"name": "Google Account Help, Fix Common Issues With 2 Step Verification", "url": "https://support.google.com/accounts/answer/185834?hl=en-GB"},
+  "google-find-android": {"name": "Google Account Help, Find, Secure, or Erase a Lost Android Device", "url": "https://support.google.com/accounts/answer/6160491?hl=en-GB"},
+  "apple-lost-iphone": {"name": "Apple Support, How to Find Your Lost iPhone or iPad", "url": "https://support.apple.com/en-gb/101593"},
+  "microsoft-two-step": {"name": "Microsoft Support, How to Use Two Step Verification With Your Microsoft Account", "url": "https://support.microsoft.com/en-us/account-billing/how-to-use-two-step-verification-with-your-microsoft-account-c7910146-672f-01e9-50a0-93b4585e7eb4"},
+  "2fas-lost-tokens": {"name": "2FAS Support, I Have Lost All of My Tokens", "url": "https://2fas.com/support/2fas-auth-mobile-app/i-have-lost-all-of-my-tokens-codes/"},
+  "2fas-icloud-sync": {"name": "2FAS Support, How Does iCloud Synchronization Work?", "url": "https://2fas.com/support/2fas-auth-mobile-app/how-does-icloud-synchronization-work/"},
+  "github-recover-2fa": {"name": "GitHub Docs, Recovering Your Account if You Lose Your 2FA Credentials", "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/recovering-your-account-if-you-lose-your-2fa-credentials"},
+  "ncsc-2sv": {"name": "NCSC, Setting Up 2 Step Verification", "url": "https://www.ncsc.gov.uk/guidance/setting-2-step-verification-2sv"},
+  "ncsc-protect-accounts": {"name": "NCSC, Protect Your Accounts", "url": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-accounts"},
+  "google-change-password": {"name": "Google Account Help, Change or Reset Your Password", "url": "https://support.google.com/accounts/answer/41078?hl=en-GB"},
+  "apple-2fa": {"name": "Apple Support, Two Factor Authentication for Apple Account", "url": "https://support.apple.com/en-gb/102660"}
 }

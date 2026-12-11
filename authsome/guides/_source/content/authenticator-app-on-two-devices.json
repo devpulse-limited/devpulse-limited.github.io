@@ -79,6 +79,7 @@
     "authenticator-app-on-mac",
     "free-authenticator-app-no-ads",
     "authy-desktop-alternative-mac",
-    "scan-authenticator-qr-code-on-same-phone"
+    "scan-authenticator-qr-code-on-same-phone",
+    "lost-phone-with-authenticator-app"
   ]
 }

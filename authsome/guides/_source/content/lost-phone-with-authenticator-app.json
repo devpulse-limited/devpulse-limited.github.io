@@ -1,0 +1,85 @@
+{
+  "slug": "lost-phone-with-authenticator-app",
+  "title": "Lost Your Phone With Your Authenticator App? What to Do",
+  "meta_title": "Lost Your Phone With Your Authenticator App? What to Do",
+  "description": "Lock the phone, then use a recovery code, a copy your authenticator app synced, or a device still signed in. What to do first, and what is gone for good.",
+  "card": "Lock the phone, then use a recovery code, a synced copy, or a device still signed in. What to do first, and what is gone for good.",
+  "lede": "Lock the lost phone, then work out what you still have. A recovery code you saved, a copy that your authenticator app synced or backed up, or a device that is still signed in can each get you back in. If you have none of them, every service has to be recovered through its own steps, and a few cannot be recovered at all.",
+  "sections": [
+    {
+      "h2": "Lock the Lost Phone First",
+      "nav": "Lock the Phone First",
+      "html": "<p>If the phone may only be mislaid, lock it before you think about erasing it. Apple and Google each have a way to do this without the phone in your hand.</p><ul><li><strong>iPhone.</strong> Apple says to open the Find My app on another device, select the missing iPhone, and turn on Lost Mode. With no other Apple device, use Find Devices on the iCloud website, which Apple says needs no verification code, so it works even when the lost iPhone was the device that received them. Apple says Lost Mode locks the iPhone with your passcode and suspends the cards you use with Apple Pay.</li><li><strong>Android.</strong> Google says Mark as lost in Find Hub locks the phone with your PIN, pattern, or password. Google says the phone must have power, be connected to mobile data or Wi-Fi, be signed in to a Google Account, have Find Hub turned on, and be visible on Google Play.</li></ul><p>For an iPhone that is gone for good, Apple also says to report it to the police and to your mobile network. Anyone holding the SIM can receive the 2FA codes that services send by text until the network stops it. Ask the network for a replacement SIM with the same number in the same call, since you may need texts to that number to get back in.</p><p class=\"caution\">Erasing a phone cannot be undone. If your 2FA codes were only on that phone, erasing it removes the last copy, so a phone that turns up later can no longer show them. Lock it first, and erase it once you are sure it is gone or you are back in to your services.</p><p>If the phone was stolen and you do not expect it back, erase it. Google says that when a device is lost or stolen you should immediately make sure nobody else can reach the 2FA codes on it, and it names remote erase as the way to do that. Apple says a phone that is offline is erased the next time it is online, and that you should not remove it from Find My afterwards, because that removes Activation Lock. Google says a factory reset permanently deletes all data on an Android phone, and that the phone is then no longer available in Find Hub.</p><p>Where remote erase is not available, Google gives two other ways to cut off the Google Authenticator 2FA codes on the lost phone. If they were synced, remove the device from your Google Account. If they were not, visit every site where you set up Google Authenticator, remove the 2FA codes there, and link your new device.</p><p>Google also recommends that you sign out of the lost phone, which you can do at once. It recommends changing your Google Account password too, but first make sure you hold a backup code or another second step. Google says a password change signs you out everywhere except the devices you use to verify that it is you and a few others.</p>"
+    },
+    {
+      "h2": "Check Whether Your Authenticator App Kept a Copy",
+      "nav": "Check for a Copy",
+      "html": "<p>An authenticator app makes each 2FA code from a <dfn>secret key</dfn>, which the service gave it inside a QR code when you turned on 2FA. If the secret keys were only on the lost phone, the app maker has nothing to send you. If the app synced or backed them up, a new phone can get them back.</p><div class=\"table-scroll\"><table><caption>Where each authenticator app may have kept a copy, from each maker</caption><thead><tr><th>App</th><th>Where a copy may be</th><th>How you get it back</th></tr></thead><tbody><tr><td>Google Authenticator</td><td>Your Google Account, if you signed in to it in the app</td><td>Install the app on the new device, tap Get Started, and sign in to the same Google Account</td></tr><tr><td>Apple Passwords</td><td>iCloud Keychain</td><td>Sign in to the same Apple Account and turn on Passwords &amp; Keychain in iCloud settings</td></tr><tr><td>Microsoft Authenticator</td><td>On iPhone, iCloud, if iCloud Drive, iCloud Keychain, and iCloud Backup were on for it. On Android, its Cloud Backup setting</td><td>On a phone of the same kind. Microsoft says a backup made on an iPhone cannot be restored on Android</td></tr><tr><td>2FAS</td><td>iCloud on iPhone or Google Drive on Android, if its backup sync was on</td><td>Connect the new phone to the same Apple Account or Google Account</td></tr><tr><td>Ente Auth</td><td>Your Ente account</td><td>Install the app, tap Log in, and enter your Ente email and password</td></tr><tr><td>Authy</td><td>Its encrypted backup, where backups are enabled</td><td>Authy says a new device is added by text message, voice call, or approval from an existing device. You also need the backup password, which Authy cannot recover</td></tr><tr><td>Proton Authenticator</td><td>Your Proton Account, if you signed in to it in the app</td><td>Sign in to your Proton Account in the app, which Proton says syncs your 2FA codes across your devices</td></tr></tbody></table></div><ul><li>Google says that if you chose to use Authenticator without an account, your 2FA codes are stored on the device and are not available on your other devices.</li><li>Microsoft says the sign in details of a work or school account are not backed up. Only the name is saved, and you must sign in and register it again on the new device.</li><li>2FAS says its iCloud sync is turned on automatically on an iPhone that has iCloud on, so there may be a copy even if you never set one up. If you set a password for that cloud backup, 2FAS says it is needed on a new phone and cannot be recovered. With no sync and no backup file, 2FAS says it cannot restore your 2FA codes, because they are stored only on your device.</li><li>Ente says that under Use without backups your 2FA codes stay on that device and cannot be restored from its servers. With an Ente account, it says they can also be opened on the web at auth.ente.com.</li><li>Proton says the app also supports encrypted backups, with a Proton Account or on iOS.</li></ul><p>The cloud account that holds the copy has its own sign in to get through, and its second step may have been on the lost phone too.</p><ul><li><strong>Google Account.</strong> Google lists other ways to show it is you. They are another phone signed in to your Google Account, another phone number you added, a backup code you saved, a security key, or a passkey made on another device.</li><li><strong>Apple Account.</strong> Apple says that signing in on a new device needs your password and a verification code, which is shown on your trusted devices or sent to your trusted phone number. If the lost iPhone was your only trusted device, that leaves the phone number, so ask your mobile network for a new SIM with your old number.</li><li><strong>Ente account.</strong> Ente says its recovery key gets you past a 2FA code that was only on the lost phone.</li></ul>"
+    },
+    {
+      "h2": "Get Back In to Each Service",
+      "nav": "Get Back In",
+      "html": "<p>For anything the app did not keep, work through your services one at a time. Start with your email, since that is where most services send what you need to recover them.</p><p>A work app is the exception, so ask your IT team first. Microsoft says a work or school account has to be registered again on the new device. Duo says that whether a work account can be restored depends on the administrator having turned on its Duo Restore feature.</p><p>For everything else, try these in order.</p><ol><li><strong>Use a recovery code.</strong> Many services give you a set of recovery codes, which some call backup codes, when you turn on 2FA. Look for a printout, a saved file, or a note in a password manager. At Google, choose Try another way when you are asked for a 2FA code, then the option to enter a backup code. At GitHub, the link is 2FA recovery code, under More options.</li><li><strong>Use a device that is still signed in.</strong> If a computer or tablet is still signed in to the service, open the security settings there and look for the option to change the authenticator app. Some services ask for a 2FA code before they let you change it, and then you need one of the other routes. Google says a computer where you ticked the box to not be asked again might let you sign in with no second step.</li><li><strong>Use another second step.</strong> A service may offer a text message, a security key, or a passkey in place of the 2FA code. If texts went to the lost phone, Google points out that your mobile network can move your number to a new SIM.</li><li><strong>Use the recovery steps of the service.</strong> Google has account recovery steps to follow when you cannot sign in. For a personal Microsoft account, Microsoft says that if you lose your contact method it can take 30 days to get back in, and that its support agents are not allowed to change account details. At GitHub, if you know your password, you can have a one time password sent to your verified email address, then verify with a device you have used before, an SSH key, or a personal access token. GitHub says its support team reviews the request and emails you within three business days.</li></ol><p>Once you are in, set up 2FA again at each service whose 2FA codes you could not get back. Setting it up again gives the service a new secret key, so any copy of the old one stops working. Do not do it for a service whose 2FA codes came back with a synced copy. Use the option of the service to change the authenticator app, or turn 2FA off and on, and scan the new QR code with your new phone.</p><p>Recovery codes run down as you use them. Google says a new set of backup codes makes the old set inactive, so when you make a fresh set, replace the copy you saved.</p>"
+    },
+    {
+      "h2": "What Cannot Be Recovered",
+      "nav": "What Cannot Be Recovered",
+      "html": "<ul><li><strong>Secret keys that were only on the phone.</strong> Ente says 2FA codes that were never uploaded cannot be recovered from its servers once the device is lost. Expect the same from any app that kept no copy.</li><li><strong>A backup with a forgotten password.</strong> Authy says it never receives your backup password and cannot recover it. Duo says it cannot recover the recovery password that protects the 2FA codes for other services in Duo Mobile.</li><li><strong>A service with no other way in.</strong> GitHub says its support team will not be able to restore access to an account with 2FA on if you lose your 2FA credentials or lose access to your recovery methods, and that if you cannot use any recovery method you have permanently lost access. Microsoft says you may even lose access to a personal Microsoft account.</li></ul><p>Losing the secret key does not delete anything at the service, so ask each service what recovery it offers before you give up on it.</p>"
+    },
+    {
+      "h2": "Before It Happens Again",
+      "nav": "Before It Happens Again",
+      "html": "<p>The National Cyber Security Centre, the NCSC, says to make sure you can still get in if you lose, replace, or damage your device. Where a service offers them, it says to set up a recovery email address, a recovery phone number, an authenticator app on another trusted device, and backup codes stored somewhere safe. It says backup codes are ideal because they work even if you lose your phone.</p><ul><li>Save the recovery codes for each service as you turn on 2FA, somewhere you can reach with no phone.</li><li>Turn on the sync or backup in your authenticator app, using the table above, and check that it is working.</li><li>Keep your 2FA codes on a second device. See <a href=\"../authenticator-app-on-two-devices/\">using the same authenticator app on two devices</a>.</li></ul><p>If you are setting up a replacement iPhone and still have the old one, see <a href=\"../do-authenticator-apps-transfer-to-new-iphone/\">whether authenticator apps transfer to a new iPhone</a>.</p>"
+    },
+    {
+      "h2": "Where AuthSome Fits",
+      "nav": "Where AuthSome Fits",
+      "html": "<p>AuthSome is our own free authenticator app for iPhone, iPad, and Mac. It backs up your accounts to your own iCloud, end to end encrypted, and they appear on your other devices signed in to the same Apple Account. So if the iPhone is lost, an iPad or a Mac that already has them can go on making your 2FA codes.</p><p>If the iPhone was your only Apple device, you first have to sign in to your Apple Account on a new one, as set out above, and AuthSome cannot help with that sign in. With iCloud off, your accounts are on that one device only.</p><p>AuthSome can also keep the recovery codes of a service with its account, behind Face ID, Touch ID, or your passcode. They are backed up with everything else, but you can only read them where you can open AuthSome. Keep the recovery codes for your email somewhere outside your phone as well.</p><p>AuthSome cannot bring back 2FA codes that are already lost. It needs iOS 26, iPadOS 26, or macOS 26 or later, has no Android version, and cannot import from Authy or Microsoft Authenticator.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Will Restoring an iPhone Backup Bring My 2FA Codes Back?",
+      "a": "It depends on the app. 2FAS says that with iCloud Backup on, it is stored in that backup and restored with it. Microsoft says its own backup on an iPhone relies on iCloud Backup, together with iCloud Drive and iCloud Keychain. Ente says device backups are not a supported way to recover 2FA codes kept under Use without backups. The Google help page for Google Authenticator describes only its Google Account sync and its export QR codes. Where a maker says nothing, do not count on it."
+    },
+    {
+      "q": "Does a New SIM With My Old Number Bring Back My Authenticator App?",
+      "a": "No. A new SIM brings back the 2FA codes that a service sends by text message, which is why Google suggests it. The 2FA codes in an authenticator app come from secret keys stored in the app, and a phone number does not carry those."
+    },
+    {
+      "q": "Can I Use a Recovery Code More Than Once?",
+      "a": "No. Google says a backup code becomes inactive after you sign in with it, and the NCSC says each one works only once, so you need to create more when you have used them all. Google gives a set of 10 and lets you make a new set whenever you want."
+    }
+  ],
+  "sources": [
+    "google-authenticator",
+    "google-backup-codes",
+    "google-2sv-issues",
+    "google-change-password",
+    "google-find-android",
+    "apple-lost-iphone",
+    "apple-2fa",
+    "apple-iphone-passwords",
+    "microsoft-backup",
+    "microsoft-two-step",
+    "2fas-lost-tokens",
+    "2fas-icloud-sync",
+    "2fas-more-devices",
+    "2fas-ios-backup",
+    "ente-faq",
+    "ente-offline",
+    "authy-features",
+    "proton-authenticator",
+    "duo-restore",
+    "github-recover-2fa",
+    "ncsc-2sv",
+    "ncsc-protect-accounts"
+  ],
+  "related": [
+    "do-authenticator-apps-transfer-to-new-iphone",
+    "authenticator-app-on-two-devices"
+  ],
+  "published": "2026-12-11",
+  "order": 11,
+  "modified": "2026-12-11"
+}
