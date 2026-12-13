@@ -35,7 +35,7 @@
   ],
   "refresh": [
     {"guide": "drawing-app-for-kids-ipad", "why": "Shown for ipad drawing app for kids, kids ipad drawing app and drawing app on ipad for kids at positions 5 to 9, with no clicks, 15 November to 5 December 2026.", "do": "Put the words ipad drawing app for kids in the title or first heading, answer which app in the lede, and add a question about choosing a drawing app for a child on iPad.", "done": "2026-12-06"},
-    {"guide": "screen-time-for-toddlers", "why": "Shown for screen time for 2 year olds at position 67 and screen time recommendations by age at 26.", "do": "Add a short table of screen time by age, under 2, 2 to 5, and 5 to 8, from the sources already cited, and a question about 2 year olds."},
+    {"guide": "screen-time-for-toddlers", "why": "Shown for screen time for 2 year olds at position 67 and screen time recommendations by age at 26.", "do": "Add a short table of screen time by age, under 2, 2 to 5, and 5 to 8, from the sources already cited, and a question about 2 year olds.", "done": "2026-12-13"},
     {"guide": "colouring-app-for-kids-no-ads", "why": "The queue entry kids-games-with-no-ads is answered best by widening this guide. App Store popularity for kids games no ads is 30 of 100 in the UK.", "do": "Mention games as well as colouring apps in a heading and the lede, and add a question about finding kids games with no ads. Keep the title about colouring apps unless Search Console shows games queries reaching the page."}
   ],
   "excluded": [
