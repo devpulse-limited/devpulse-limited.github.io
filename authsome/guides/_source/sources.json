@@ -1,6 +1,6 @@
 {
   "google-authenticator": {"name": "Google Account Help, Get Verification Codes With Google Authenticator", "url": "https://support.google.com/accounts/answer/1066447?hl=en-GB&co=GENIE.Platform%3DiOS"},
-  "microsoft-backup": {"name": "Microsoft Support, Back Up Your Accounts in Microsoft Authenticator", "url": "https://support.microsoft.com/en-us/authenticator/back-up-your-accounts-in-microsoft-authenticator"},
+  "microsoft-backup": {"name": "Microsoft Support, Back Up One Time Password Codes in Microsoft Authenticator", "url": "https://support.microsoft.com/en-us/authenticator/back-up-your-accounts-in-microsoft-authenticator"},
   "microsoft-download": {"name": "Microsoft Support, Download Microsoft Authenticator", "url": "https://support.microsoft.com/en-us/account-billing/download-microsoft-authenticator-351498fc-850a-45da-b7b6-27e523b8702a"},
   "apple-passwords-devices": {"name": "Apple Support, Use the Passwords App Across Apple Devices", "url": "https://support.apple.com/en-gb/120758"},
   "apple-messages": {"name": "Apple Support, Use Messages on Your iPhone or iPad", "url": "https://support.apple.com/en-gb/104982"},
@@ -11,7 +11,7 @@
   "apple-mac-import-passwords": {"name": "Apple Passwords User Guide for Mac, Import Passwords From Another App", "url": "https://support.apple.com/guide/passwords/import-passwords-mchl2f1a184c/mac"},
   "apple-iphone-qr": {"name": "Apple iPhone User Guide, Scan a QR Code", "url": "https://support.apple.com/guide/iphone/scan-a-qr-code-iphe8bda8762/ios"},
   "apple-mac-verification-codes": {"name": "Apple Passwords User Guide for Mac, Verification Codes", "url": "https://support.apple.com/guide/passwords/verification-codes-mchl873a6e72/mac"},
-  "apple-mac-passwords": {"name": "Apple Passwords User Guide for Mac, The Passwords App", "url": "https://support.apple.com/guide/passwords/the-passwords-app-mchl901b1b95/mac"},
+  "apple-mac-passwords": {"name": "Apple Passwords User Guide for Mac, Use Passwords on Your Mac", "url": "https://support.apple.com/guide/passwords/the-passwords-app-mchl901b1b95/mac"},
   "apple-developer-otp-autofill": {"name": "Apple Developer, Providing One Time Passcodes to AutoFill", "url": "https://developer.apple.com/documentation/authenticationservices/providing-one-time-passcodes-to-autofill"},
   "apple-developer-otp-identity": {"name": "Apple Developer, ASOneTimeCodeCredentialIdentity", "url": "https://developer.apple.com/documentation/authenticationservices/asonetimecodecredentialidentity"},
   "apple-developer-html-autofill": {"name": "Apple Developer, Enabling Password AutoFill on an HTML Input Element", "url": "https://developer.apple.com/documentation/security/enabling-password-autofill-on-an-html-input-element"},

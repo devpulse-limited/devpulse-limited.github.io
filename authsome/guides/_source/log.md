@@ -6,3 +6,4 @@ One line per run, written by publish.py. See DAILY.md. The first eight guides we
 - 2026-12-10 scan-authenticator-qr-code-on-same-phone. New guide.
 - 2026-12-11 lost-phone-with-authenticator-app. New guide.
 - 2026-12-12 authenticator-app-on-mac. Refreshed.
+- 2026-12-13 authenticator-app-on-two-devices. Refreshed.
