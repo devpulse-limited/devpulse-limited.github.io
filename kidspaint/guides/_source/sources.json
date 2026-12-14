@@ -46,5 +46,7 @@
   "gov-uk-hand-luggage-electronics": {"name": "GOV.UK, Hand Luggage Restrictions at UK Airports, Electronic Devices and Electrical Items", "url": "https://www.gov.uk/hand-luggage-restrictions/electronic-devices-and-electrical-items"},
   "who-safe-listening": {"name": "World Health Organization, Deafness and Hearing Loss, Safe Listening", "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"},
   "apple-headphone-levels": {"name": "Apple Support, Use Headphone Audio Level Features on iPad", "url": "https://support.apple.com/en-gb/guide/ipad/ipade8c21895/ipados"},
-  "aap-hand-skills-preschool": {"name": "HealthyChildren.org, Hand and Finger Skills of Your Preschooler", "url": "https://www.healthychildren.org/English/ages-stages/preschool/Pages/Hand-and-Finger-Skills-of-Your-Preschooler.aspx"}
+  "aap-hand-skills-preschool": {"name": "HealthyChildren.org, Hand and Finger Skills of Your Preschooler", "url": "https://www.healthychildren.org/English/ages-stages/preschool/Pages/Hand-and-Finger-Skills-of-Your-Preschooler.aspx"},
+  "words-for-life-water": {"name": "Words for Life, Painting With Water", "url": "https://wordsforlife.org.uk/activities/painting-water/"},
+  "words-for-life-painting": {"name": "Words for Life, Painting at Home", "url": "https://wordsforlife.org.uk/activities/painting-at-home/"}
 }
