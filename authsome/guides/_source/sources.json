@@ -68,5 +68,7 @@
   "ncsc-2sv": {"name": "NCSC, Setting Up 2 Step Verification", "url": "https://www.ncsc.gov.uk/guidance/setting-2-step-verification-2sv"},
   "ncsc-protect-accounts": {"name": "NCSC, Protect Your Accounts", "url": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-accounts"},
   "google-change-password": {"name": "Google Account Help, Change or Reset Your Password", "url": "https://support.google.com/accounts/answer/41078?hl=en-GB"},
-  "apple-2fa": {"name": "Apple Support, Two Factor Authentication for Apple Account", "url": "https://support.apple.com/en-gb/102660"}
+  "apple-2fa": {"name": "Apple Support, Two Factor Authentication for Apple Account", "url": "https://support.apple.com/en-gb/102660"},
+  "microsoft-entra-authenticator": {"name": "Microsoft Learn, Microsoft Authenticator Authentication Method", "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-authenticator-app"},
+  "microsoft-entra-oath": {"name": "Microsoft Learn, OATH Tokens Authentication Method", "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-oath-tokens"}
 }
