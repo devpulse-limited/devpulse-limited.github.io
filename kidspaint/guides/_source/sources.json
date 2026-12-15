@@ -48,5 +48,10 @@
   "apple-headphone-levels": {"name": "Apple Support, Use Headphone Audio Level Features on iPad", "url": "https://support.apple.com/en-gb/guide/ipad/ipade8c21895/ipados"},
   "aap-hand-skills-preschool": {"name": "HealthyChildren.org, Hand and Finger Skills of Your Preschooler", "url": "https://www.healthychildren.org/English/ages-stages/preschool/Pages/Hand-and-Finger-Skills-of-Your-Preschooler.aspx"},
   "words-for-life-water": {"name": "Words for Life, Painting With Water", "url": "https://wordsforlife.org.uk/activities/painting-water/"},
-  "words-for-life-painting": {"name": "Words for Life, Painting at Home", "url": "https://wordsforlife.org.uk/activities/painting-at-home/"}
+  "words-for-life-painting": {"name": "Words for Life, Painting at Home", "url": "https://wordsforlife.org.uk/activities/painting-at-home/"},
+  "art-at-the-start-painting": {"name": "Art at the Start, University of Dundee, First Painting", "url": "https://sites.dundee.ac.uk/artatthestart/first-painting/"},
+  "art-at-the-start-paints": {"name": "Art at the Start, University of Dundee, Home Made, Safe to Taste, Paints", "url": "https://sites.dundee.ac.uk/artatthestart/home-made-safe-to-taste-paints/"},
+  "bsi-finger-paints": {"name": "BSI, Safety of Toys, Finger Paints, Requirements and Test Methods", "url": "https://knowledge.bsigroup.com/products/safety-of-toys-finger-paints-requirements-and-test-methods-2"},
+  "nhs-poisoning": {"name": "NHS, Poisoning", "url": "https://www.nhs.uk/conditions/poisoning/"},
+  "nhs-food-allergies": {"name": "NHS, Food Allergies in Babies and Young Children", "url": "https://www.nhs.uk/baby/weaning-and-feeding/food-allergies-in-babies-and-young-children/"}
 }
