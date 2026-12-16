@@ -107,7 +107,7 @@ data that says what to write next comes from Google Search Console (the `sc-doma
 - **Keeping them true.** Other companies change their apps. When a guide's facts are checked again, change its
   `modified` date, and its `lastmod` in the sitemap. The byline shows that date as "Facts last checked". An App
   Store privacy label is read in a browser, on the app's UK page, since a text fetch does not show it reliably.
-- **Links both ways.** The About AuthSome box links to the App Store and the home page, and three support
+- **Links both ways.** The About AuthSome box links to the App Store and the home page, and four support
   answers link to the guide that is the long form of the same answer. Keep those in step when a guide is renamed.
 - **The App Store link.** The About AuthSome box's button goes to the App Store (`STORE` in `build.py`), and `APP`
   there carries the same `offers` as the home page.
