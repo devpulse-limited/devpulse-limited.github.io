@@ -9,7 +9,8 @@ import html, json, pathlib, re, sys
 
 ALLOW = ["Import &amp; Export", "Import & Export", "AutoFill &amp; Passwords", "AutoFill & Passwords",
          "Passwords &amp; Keychain", "Passwords & Keychain", "Wi-Fi", "otpauth://", "otpauth-migration://", "1Password",
-         "Time-based One-time Password"]
+         "Time-based One-time Password", "2-Step Verification", "Security &amp; sign-in", "Security & sign-in",
+         "Backup-codes-username.txt", "github-recovery-codes.txt"]
 HERE = pathlib.Path(__file__).parent
 MARKS = re.compile(r"[:;—–\-'’‘\"“”&/()\[\]]")
 # A list of three or more takes a comma before its last "and" or "or". These are the lists the pages repeat most.

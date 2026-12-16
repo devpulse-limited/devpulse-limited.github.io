@@ -73,5 +73,9 @@
   "google-change-password": {"name": "Google Account Help, Change or Reset Your Password", "url": "https://support.google.com/accounts/answer/41078?hl=en-GB"},
   "apple-2fa": {"name": "Apple Support, Two Factor Authentication for Apple Account", "url": "https://support.apple.com/en-gb/102660"},
   "microsoft-entra-authenticator": {"name": "Microsoft Learn, Microsoft Authenticator Authentication Method", "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-authenticator-app"},
-  "microsoft-entra-oath": {"name": "Microsoft Learn, OATH Tokens Authentication Method", "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-oath-tokens"}
+  "microsoft-entra-oath": {"name": "Microsoft Learn, OATH Tokens Authentication Method", "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-oath-tokens"},
+  "github-recovery-methods": {"name": "GitHub Docs, Configuring Two Factor Authentication Recovery Methods", "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication-recovery-methods"},
+  "github-troubleshoot-2fa": {"name": "GitHub Docs, Troubleshooting Two Factor Authentication Issues", "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/troubleshooting-two-factor-authentication-issues"},
+  "microsoft-recovery-code": {"name": "Microsoft Support, How to Get a Microsoft Account Recovery Code", "url": "https://support.microsoft.com/en-us/accounts-billing/manage/how-to-get-a-microsoft-account-recovery-code"},
+  "apple-recovery-key": {"name": "Apple Support, Set Up a Recovery Key for Your Apple Account", "url": "https://support.apple.com/en-gb/109345"}
 }

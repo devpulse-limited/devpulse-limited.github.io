@@ -1,0 +1,78 @@
+{
+  "slug": "what-are-2fa-recovery-codes",
+  "title": "What Are 2FA Recovery Codes and Where Should You Keep Them?",
+  "meta_title": "What Are 2FA Recovery Codes and Where Should You Keep Them?",
+  "description": "Recovery codes sign you in when you cannot get a 2FA code. How to get them from Google and GitHub, where to keep them, and when they stop working.",
+  "card": "Spare codes that sign you in when you cannot get a 2FA code. How to get them, where to keep them, and when they stop working.",
+  "lede": "2FA recovery codes are spare codes that a service gives you so you can still sign in when you cannot get a 2FA code, for example because your phone is lost. Keep them somewhere safe that you can reach without your phone, such as on paper with your passport or in a password manager. Each one usually works once. Some services call them backup codes, and they are the same thing.",
+  "sections": [
+    {
+      "h2": "How Recovery Codes Work",
+      "nav": "How They Work",
+      "html": "<p>You normally sign in with your password and then a 2FA code from your authenticator app or a text message. A recovery code takes the place of that 2FA code. You normally still need your password.</p><ul><li><strong>A 2FA code</strong> is made when you need it and is soon replaced by a new one.</li><li><strong>A recovery code</strong> is made in advance and waits until you use it. At Google and GitHub, it stops working once you have signed in with it, when you make a new set, or if you delete the set at Google or turn 2FA off and on again at GitHub.</li></ul><p>They look different from one service to the next. A Google backup code is 8 digits. A GitHub recovery code is 10 letters and numbers with a hyphen in the middle.</p><p>The service makes recovery codes, not your authenticator app. Each set belongs to one service, so the set from Google does nothing at GitHub. The National Cyber Security Centre, the NCSC, says some accounts give you a list when you switch on the second step, so do not assume that every service does.</p><p>If you are locked out now, go straight to <a href=\"#use-recovery-codes\">how to use one</a>.</p>"
+    },
+    {
+      "h2": "How to Get Your Recovery Codes",
+      "nav": "How to Get Them",
+      "id": "get-recovery-codes",
+      "html": "<p>Some services show them as you turn on 2FA. At others you have to create them. Either way, sign in while your 2FA codes still work and look in the security settings, near the 2FA options.</p><p class=\"caution\">Making a new set cancels the old one at both Google and GitHub, including every copy you have printed or saved, and Delete at Google cancels the set too. If you only want to see or save the set you have, do not choose Refresh or Delete at Google, or Generate new recovery codes at GitHub. If you do make a new set, save it before you close the page, then destroy the old copies.</p><p>For a Google Account, on a computer, Google gives these steps.</p><ol><li>Go to your Google Account and click Security &amp; sign-in.</li><li>Under How you sign in to Google, click 2-Step Verification. You may need to sign in again.</li><li>Under Backup codes, click Continue, then Get backup codes.</li><li>Download or print them.</li></ol><p>On an iPhone or iPad, Google says you can go to myaccount.google.com and tap through the same names. Google also says you cannot download backup codes if you are in its Advanced Protection Program.</p><p>For GitHub, the steps are these.</p><ol><li>Click your profile picture, then Settings.</li><li>Click Password and authentication.</li><li>Next to Recovery codes, click View.</li><li>Choose Download, Print, or Copy.</li></ol>"
+    },
+    {
+      "h2": "Where to Keep Recovery Codes",
+      "nav": "Where to Keep Them",
+      "html": "<p>Google suggests printing a copy and keeping it where you keep your passport or other important documents. GitHub recommends a secure password manager. The NCSC says to store them somewhere safe.</p><p>Paper can be lost or burnt, but it needs no phone and no password. A password manager is easy to search, but you have to be able to open it. For your email and anything else you could not bear to lose, keep one copy in each.</p><ul><li><strong>Do not let the only copy live on your phone.</strong> A lost phone would take your 2FA codes and your recovery codes together.</li><li><strong>Do not keep them behind the sign in they rescue.</strong> Backup codes for your Google Account are no help in Google Drive if you are locked out of Google. The same goes for the recovery codes of your password manager. Check that you can open the manager without your phone too.</li><li><strong>Do not leave them in plain sight.</strong> Anyone who has your password and one unused recovery code can get past 2FA. A password manager that holds both has both steps in one place, so protect it well, or keep the recovery codes somewhere else.</li><li><strong>Label each set</strong> with the service, the username, and the date, so you know which set is the latest.</li></ul><p>Never give one to a person who asks for it. Google says it never asks for a backup code other than at sign in.</p>"
+    },
+    {
+      "h2": "How to Use One, and What to Do When They Run Out",
+      "nav": "Using Them",
+      "html": "<p>Start signing in as usual, with your password. When you are asked for a 2FA code, look for another way to sign in.</p><ul><li><strong>Google.</strong> Click Try another way, then the option to enter one of your 8 digit backup codes.</li><li><strong>GitHub.</strong> Under More options, click 2FA recovery code.</li></ul><p>Cross off each one as you use it. If you used it because your phone is gone, go to the security settings before you sign out and change the authenticator app to the one on your new phone. At GitHub, change it without turning 2FA off, because turning 2FA off and on again cancels the recovery codes you have left. Then make a new set, and save it before you sign out. If you still have your old phone and are only moving, see <a href=\"../do-authenticator-apps-transfer-to-new-iphone/\">whether authenticator apps transfer to a new iPhone</a>.</p><p>Google gives you 10 at a time and GitHub gives you 16. Make a new set before you reach the last one. You may be asked to sign in again to do it, so do not wait until none are left. Make a new set too if you think somebody has seen yours.</p><p>If you have none left and no 2FA codes, the service decides what happens next. GitHub, for example, lets you use a passkey or a security key you have added. If you know your password, it can also email you a one time password, and you then verify with a device you have used before, an SSH key, or a personal access token. GitHub says that can take up to three business days, and that if you cannot use any recovery method, you have permanently lost access. Our guide to <a href=\"../lost-phone-with-authenticator-app/\">losing the phone with your authenticator app</a> goes through the other ways back in.</p>",
+      "id": "use-recovery-codes"
+    },
+    {
+      "h2": "Microsoft and Apple Do It Differently",
+      "nav": "Microsoft and Apple",
+      "html": "<p>Both have something with a similar name, but neither is a set of spare codes for the second step.</p><ul><li><strong>Microsoft account recovery code.</strong> This is a single 25 digit code that helps you get back in if you forget your password, if the account is compromised, or if you have no way left to verify your sign in. You enter it during account recovery, and can then change your password. Microsoft says you cannot look up an existing one, and that creating a new one stops any older one working. To make one, open Manage how I sign in on the security page of your account, scroll to Recovery code, and select Generate a new code. Microsoft says to print it, and not to store it on a device you use to sign in.</li><li><strong>Apple Account recovery key.</strong> This is an optional 28 character code that helps you reset a forgotten password, along with a trusted phone number and an Apple device. Setting one up turns off the standard account recovery process. Apple says that if you lose access to your account and cannot provide the key, you will be locked out permanently. It also says not to store the key in Apple Passwords, iCloud Photos, Notes, or iCloud Drive, as you could not open them to find it.</li></ul>"
+    },
+    {
+      "h2": "Keeping Recovery Codes in AuthSome",
+      "nav": "In AuthSome",
+      "html": "<p>AuthSome is our own free authenticator app for iPhone and iPad. It can keep the recovery codes of a service with its account, and asks for Face ID, Touch ID, or your passcode each time you view them. With iCloud on, they are backed up to your own iCloud, end to end encrypted, with everything else you add to AuthSome. With iCloud off, they are on that one device only.</p><p>Treat that as a second copy, not the only one. You can only read it where you can open AuthSome. If your iPhone is your only device, losing it takes away your 2FA codes and that copy until you have set up a new one with the same Apple Account. With iCloud off, they are gone for good unless you saved an AuthSome export somewhere else. Keep the recovery codes for your email, and whatever you need to get back in to your Apple Account, outside the app as well.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do Recovery Codes Expire?",
+      "a": "The Google and GitHub help pages give no expiry date. What ends one is using it or making a new set. Deleting the set at Google, or turning 2FA off and on again at GitHub, also ends every one in it."
+    },
+    {
+      "q": "Is the Setup Key the Same as a Recovery Code?",
+      "a": "No. The setup key is the secret inside the QR code you scan when you turn on 2FA, shown as text. You type it into an authenticator app, which then makes your 2FA codes. A recovery code is typed into the sign in page of the service itself."
+    },
+    {
+      "q": "Where Do I Look if I Cannot Find Mine?",
+      "a": "Search your computer for the file. Google names its download Backup-codes-username.txt, with your own username in it, and GitHub uses github-recovery-codes.txt. GitHub also suggests looking in your backups and password managers. If you can still sign in, GitHub lets you view and download the set you have, and Google offers to download or print it. Make a new set only if you cannot do that, or if somebody may have seen the old one, because a new set cancels every copy of the old one."
+    },
+    {
+      "q": "Why Is My Recovery Code Not Working?",
+      "a": "It may have been used already, or it may come from an older set. GitHub says to enter one at a time, to try a different one from the set, and to check that you have the latest set."
+    }
+  ],
+  "sources": [
+    "google-backup-codes",
+    "github-recovery-methods",
+    "github-recover-2fa",
+    "github-configure-2fa",
+    "github-troubleshoot-2fa",
+    "microsoft-recovery-code",
+    "apple-recovery-key",
+    "ncsc-2sv"
+  ],
+  "related": [
+    "lost-phone-with-authenticator-app",
+    "do-authenticator-apps-transfer-to-new-iphone",
+    "authenticator-app-on-two-devices"
+  ],
+  "published": "2026-12-16",
+  "order": 12,
+  "modified": "2026-12-16"
+}

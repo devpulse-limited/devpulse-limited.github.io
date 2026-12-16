@@ -72,6 +72,7 @@
     "export-google-authenticator-to-another-app",
     "move-2fa-codes-from-android-to-iphone",
     "authenticator-app-on-two-devices",
-    "lost-phone-with-authenticator-app"
+    "lost-phone-with-authenticator-app",
+    "what-are-2fa-recovery-codes"
   ]
 }
