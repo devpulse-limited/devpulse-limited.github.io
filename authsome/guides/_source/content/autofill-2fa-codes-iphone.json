@@ -27,7 +27,7 @@
     {
       "h2": "How Does AuthSome Fill 2FA Codes?",
       "nav": "AuthSome",
-      "html": "<p>AuthSome is our own authenticator app, on the App Store for iOS 26, iPadOS 26, and macOS 26 or later. It fills 2FA codes through AutoFill on all three.</p><ol><li>In AuthSome, open Settings, then AutoFill, then tap Open Settings. This opens Settings on your device.</li><li>Turn on AuthSome.</li><li>Under Set Up Codes In, choose AuthSome.</li></ol><p>From then on, when a sign in page asks for your 2FA code, AuthSome offers it above the keyboard. It matches by the website saved with the account, and it offers accounts from every profile. You confirm with Face ID or Touch ID each time, whatever lock settings you use in the app. A 2FA code with fewer than five seconds left is not filled. AuthSome waits and fills the next one as soon as it starts.</p><p>AuthSome fills 2FA codes only. It is not a password manager, so your passwords stay in Passwords or the app you already use.</p>"
+      "html": "<p>AuthSome is our own authenticator app, on the App Store for iOS 26 and iPadOS 26, or later. It fills 2FA codes through AutoFill on both.</p><ol><li>In AuthSome, open Settings, then AutoFill, then tap Open Settings. This opens Settings on your device.</li><li>Turn on AuthSome.</li><li>Under Set Up Codes In, choose AuthSome.</li></ol><p>From then on, when a sign in page asks for your 2FA code, AuthSome offers it above the keyboard. It matches by the website saved with the account, and it offers accounts from every profile. You confirm with Face ID or Touch ID each time, whatever lock settings you use in the app. A 2FA code with fewer than five seconds left is not filled. AuthSome waits and fills the next one as soon as it starts.</p><p>AuthSome fills 2FA codes only. It is not a password manager, so your passwords stay in Passwords or the app you already use.</p>"
     },
     {
       "h2": "Why Is My 2FA Code Not Offered Above the Keyboard?",
@@ -42,7 +42,7 @@
     },
     {
       "q": "Can You AutoFill 2FA Codes on a Mac?",
-      "a": "Yes. Apple puts the same AutoFill settings in System Settings on a Mac, under General, and the Passwords app fills verification codes there. AuthSome fills 2FA codes on macOS 26 or later."
+      "a": "Yes. Apple puts the same AutoFill settings in System Settings on a Mac, under General, and the Passwords app fills verification codes there."
     },
     {
       "q": "Which iOS Version Do You Need to AutoFill 2FA Codes From a Third Party App?",

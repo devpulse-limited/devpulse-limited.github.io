@@ -9,7 +9,7 @@ web fonts, no trackers, cookies or analytics). GitHub Pages serves each folder's
 | `index.html`, `styles.css`, `script.js`, `accounts.js` | The page, kept short on purpose: the app's main screen, a six-row list of what it does, three captures and a footer. "How the home page works" below has the detail. |
 | `privacy/`, `support/` | The privacy policy and the support page, as the app's sub-screens look: the system's grouped background with plain plates. They load no script. |
 | `assets/` | `favicon.png` (64px), `header-logo.png` (102px, the header's logo on all three pages, shown at 34px and sharp on a 3x screen), `apple-touch-icon.png` (180px), `app-icon.png` (512px, named in the JSON-LD), `app-icon-112.png` (the About AuthSome box on the guides, shown at 56px) and `app-icon-256.jpg`, which the Apps page's card shows. The last three were made from the published icons with `sips`. |
-| `assets/images/` | Captures of the app on iPhone (`shot-*.jpg`, 540 x 1173) and Mac, taken with its screenshot Accounts, and `social-preview.jpg`, the link preview. The page uses `shot-personal`, `shot-work-list` (`shot-work-list-dark` when the device is in dark mode, each inside a link to its own file, with `styles.css` showing one of the two), `shot-side-projects-dark` and `mac-personal`. Only files a page uses are kept here. Others can be captured again from the app. |
+| `assets/images/` | Captures of the app on iPhone (`shot-*.jpg`, 540 x 1173), taken with its screenshot Accounts, and `social-preview.jpg`, the link preview. The page uses `shot-personal`, `shot-work-list` (`shot-work-list-dark` when the device is in dark mode, each inside a link to its own file, with `styles.css` showing one of the two) and `shot-side-projects-dark`. Only files a page uses are kept here. Others can be captured again from the app. |
 
 The Apps page (`../apps/index.html`) has AuthSome's card (`.as-feature`) and names it in its title and descriptions. Its JSON-LD entry for AuthSome carries the same `@id` as the home page's (`https://devpulse.co.uk/authsome/#app`), so the two describe one app. The card's turning colour and spheres rest while it is off screen. Its label and paragraph are full white with a soft shade behind the letters, because they can lie over the lightest sphere (`#9d6bff`), where white alone measures about 3.5 to 1. The shade is not counted in that figure.
 
@@ -45,8 +45,8 @@ The Apps page (`../apps/index.html`) has AuthSome's card (`.as-feature`) and nam
   HTML, with nothing between its tags. The tiles' heights (one for the phone layout, one for the wider one) were
   measured for the first Profile, so measure again if its Accounts or Folders change.
 - **Without `accounts.js`**, if it fails to load, `script.js` sets `no-demo` on the page, which then stands as it
-  does without scripts, and puts the Mac capture in itself. The App Store badge is a plain link, so it works either way.
-- **Without scripts** the Mac capture (`mac-personal.jpg`) stands in for the tiles, the pitch stands in one column
+  does without scripts, and puts an iPhone capture in itself. The App Store badge is a plain link, so it works either way.
+- **Without scripts** an iPhone capture (`shot-personal.jpg`) stands in for the tiles, the pitch stands in one column
   and the App Store badge is a label on glass, not the black button. Those styles are a `<noscript><style>` in the
   head of `index.html`, not in `styles.css`, so none of it shows for a moment before the scripts run.
 - **Contrast on the band.** The Brand's own shades hold white text to 3 to 1 (black text to 4.5 to 1), which is
@@ -118,15 +118,19 @@ What a guide may say about AuthSome. The lines come from `/llms.txt` and from `d
 and were read against the spec on 9 December 2026. A guide says nothing about AuthSome that is not here or plainly
 in the spec. When the app changes, change this section, `/llms.txt` and the pages together.
 
-- **What it is.** A free authenticator app for iPhone, iPad, and Mac, made by DevPulse in the UK. One app for all
-  three. It makes 2FA codes on the device. It is on the App Store now.
+- **What it is.** A free authenticator app for iPhone and iPad, made by DevPulse in the UK. One app for
+  both. It makes 2FA codes on the device. It is on the App Store now.
 - **Price.** Free. No ads, no subscription, no purchases, and no sign up.
-- **Devices.** iOS 26, iPadOS 26, or macOS 26 or later.
+- **Devices.** iOS 26 or iPadOS 26, or later.
+- **No native Mac version yet.** The App Store has no macOS version of AuthSome, as the developer confirmed on
+  16 December 2026. A Mac with macOS 26 or later and an Apple M1 chip or later can install the iPad app, which the App
+  Store labels as not verified for macOS. The spec and the app's code describe a native Mac app with a menu bar panel.
+  Claim none of that until the developer says it is live, then change the places listed under "The same facts in
+  several places", the support page and the guides together.
 - **Profiles and folders.** Each profile, such as Personal or Work, holds its own accounts, and the user sees only
   the profile they are in. Inside a profile, accounts can be sorted into folders.
 - **Adding an account.** Scan a QR code with the camera, choose an image of a QR code from Photos or Files or paste
-  one, paste a setup link, or type the setup key. A Mac has no camera to scan with, so there it takes an image of
-  the QR code, chosen, dropped, or pasted. It cannot yet read a QR code straight off the Mac's screen.
+  one, paste a setup link, or type the setup key.
 - **2FA codes.** Standard time based codes (TOTP) and counter based codes (HOTP), of 6, 7, or 8 digits. It shows
   a countdown, and can show the next 2FA code. It does not make Steam Guard codes.
 - **Import.** Google Authenticator's export QR codes, scanned or read from screenshots, including an export split
@@ -140,15 +144,14 @@ in the spec. When the app changes, change this section, `/llms.txt` and the page
   codes. Apple cannot read it and neither can DevPulse. With iCloud off the app still works, on that device only.
 - **AutoFill.** It suggests the 2FA code above the keyboard when a sign in page asks for one, and the user confirms
   with Face ID or Touch ID.
-- **Lock.** The app is locked, and opens with Face ID, Touch ID, or the device passcode, or the login password on
-  a Mac. Secrets are kept in the device Keychain.
+- **Lock.** The app is locked, and opens with Face ID, Touch ID, or the device passcode.
+  Secrets are kept in the device Keychain.
 - **Recovery codes.** A service's recovery codes can be kept with its account. Seeing them needs Face ID, Touch ID,
   or the passcode each time.
 - **Recently Deleted.** A deleted account stays there for 30 days.
-- **Mac menu bar.** A panel lists the accounts with their 2FA codes, and a click copies one.
 - **Privacy.** AuthSome collects nothing. No servers of its own, no tracking, no code from other companies.
 - **Languages.** 44.
-- **What it does not have.** No Android, Windows, or Apple Watch version, no widgets, no push sign in approvals, and
+- **What it does not have.** No native Mac, Android, Windows, or Apple Watch version, no widgets, no push sign in approvals, and
   no sync with Android. It keeps no passwords or passkeys, as the spec describes neither.
 
 ## Being found
@@ -166,11 +169,11 @@ in the spec. When the app changes, change this section, `/llms.txt` and the page
 - **The same facts in several places.** What the app is and the devices it needs are written by hand in
   `index.html` (the pitch, the meta and social descriptions and the JSON-LD), `guides/_source/build.py` (`ABOUT`,
   `ABOUT_SHORT` and `APP`), `/llms.txt` and the Apps page (the card and its JSON-LD entry). Change all four together.
-  The pitch's second sentence, "Free for iPhone, iPad, and Mac.", appears word for word in the social descriptions and the
+  The pitch's second sentence, "Free for iPhone and iPad.", appears word for word in the social descriptions and the
   Apps card (`check.py` compares them). The pitch must stay at
   least two sentences, as `check.py` compares what follows its first full stop. The JSON-LD says the same at more
   length, says "the short codes" and spells out two factor authentication for search engines. The devices are
-  always written "iOS 26, iPadOS 26, or macOS 26 or later".
+  always written "iOS 26 or iPadOS 26, or later".
   The home page's `featureList` names only what the visible list says.
 - **AI agents.** `/llms.txt` at the site root is a plain summary of DevPulse's apps with AuthSome's facts in full
   (price, platforms, features, privacy, status), and the date those facts were last checked, which changes when
@@ -196,14 +199,12 @@ has no country in it, so each visitor lands in their own country's store. Keep i
 - **Privacy.** The policy and the home page's Free and Private row ("Nothing collected") say what the in-app Privacy page says (SPEC §4.14 and §5):
   nothing is collected, and usage notes stay in the system log. The policy also says DevPulse runs no servers. If an analytics provider is ever chosen (ADR 0012),
   update `privacy/index.html` and its date, and the Free and Private row on the home page, before that version ships.
-- **Facts quoted on the pages**: iOS, iPadOS and macOS 26 (the home page's footer, and the support page), no
+- **Facts quoted on the pages**: iOS and iPadOS 26 (the home page's footer, and the support page), no
   Android or Apple Watch version (the support page), 44 languages (`/llms.txt` only), Face ID or Touch ID to
-  confirm AutoFill, the lock with Face ID, Touch ID or the passcode (the login password on a Mac, which the support
-  page and `/llms.txt` say), 30 days in Recently Deleted, the five seconds before the next 2FA code is copied, the
+  confirm AutoFill, the lock with Face ID, Touch ID or the passcode, 30 days in Recently Deleted, the five seconds before the next 2FA code is copied, the
   import sources (Google Authenticator, 2FAS, Aegis, setup links, AuthSome backups), and, on the support page, how a
-  2FA code is copied in the Grid and the List, and recovery codes kept in the Account details. The Mac menu bar is
-  named only in `/llms.txt`.
-- Only what v1 has is claimed. No Apple Watch, Android, widgets or scanning a QR code on a Mac's screen.
+  2FA code is copied in the Grid and the List, and recovery codes kept in the Account details.
+- Only what v1 has is claimed. No native Mac app, Apple Watch, Android or widgets.
 
 ## Copy rules
 

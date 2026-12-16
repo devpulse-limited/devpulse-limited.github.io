@@ -38,7 +38,7 @@
     {
       "h2": "Where AuthSome Fits",
       "nav": "Where AuthSome Fits",
-      "html": "<p>AuthSome is a free authenticator app for iPhone, iPad, and Mac, on the App Store now. It syncs your profiles, folders, and accounts through your own iCloud, end to end encrypted. On a new device you sign in to iCloud with the same Apple Account, install AuthSome, and open it, and they arrive by themselves. If AuthSome says Not backed up, your accounts are only on that device, so fix that before you switch.</p><p>AuthSome needs iOS 26, iPadOS 26, or macOS 26 or later, and has no Android version. It imports Google Authenticator export QR codes and backup files from 2FAS and Aegis. It cannot import from Authy or Microsoft Authenticator, or bring back 2FA codes that are already lost.</p>"
+      "html": "<p>AuthSome is a free authenticator app for iPhone and iPad, on the App Store now. It syncs your profiles, folders, and accounts through your own iCloud, end to end encrypted. On a new device you sign in to iCloud with the same Apple Account, install AuthSome, and open it, and they arrive by themselves. If AuthSome says Not backed up, your accounts are only on that device, so fix that before you switch.</p><p>AuthSome needs iOS 26 or iPadOS 26, or later, and has no Android version. It imports Google Authenticator export QR codes and backup files from 2FAS and Aegis. It cannot import from Authy or Microsoft Authenticator, or bring back 2FA codes that are already lost.</p>"
     }
   ],
   "faq": [

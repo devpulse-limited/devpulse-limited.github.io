@@ -58,15 +58,15 @@ AUTHOR = {"@type": "Person", "@id": "https://devpulse.co.uk/#junaid-younus", "na
 # enough of it for the reference to mean something. These values are copied from ../../index.html.
 STORE = "https://apps.apple.com/app/authsome-2fa-authenticator/id6835941768"
 APP = {"@type": "SoftwareApplication", "@id": BASE + "#app", "name": "AuthSome", "url": BASE,
-       "applicationCategory": "UtilitiesApplication", "operatingSystem": "iOS 26, iPadOS 26, macOS 26",
+       "applicationCategory": "UtilitiesApplication", "operatingSystem": "iOS 26, iPadOS 26",
        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP", "availability": "https://schema.org/InStock", "url": STORE},
        "installUrl": STORE}
 # A guide that uses one of these words must explain it where it first appears, inside <dfn>.
 TERM_WORDS = {"secret key": r"\bsecret keys?\b", "entry": r"\bentr(?:y|ies)\b"}
 CAUTION_LABEL = "Caution"
 LLMS = "https://devpulse.co.uk/llms.txt"
-ABOUT = "AuthSome is a free authenticator app for iPhone, iPad, and Mac. It keeps personal and work 2FA codes apart and backs up to your own iCloud."
-ABOUT_SHORT = "A free authenticator app for iPhone, iPad, and Mac."
+ABOUT = "AuthSome is a free authenticator app for iPhone and iPad. It keeps personal and work 2FA codes apart and backs up to your own iCloud."
+ABOUT_SHORT = "A free authenticator app for iPhone and iPad."
 INDEX_TITLE = "AuthSome Guides. Help With 2FA Codes and Authenticator Apps"
 INDEX_DESCRIPTION = "Short, plain guides to 2FA codes and authenticator apps on iPhone, iPad, and Mac. Moving to a new phone, using a Mac, free apps, and AutoFill."
 

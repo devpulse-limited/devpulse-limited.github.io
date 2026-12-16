@@ -121,14 +121,14 @@ function heroColourImage(palette) {
 const screenElement = document.querySelector('#screen');
 if (screenElement && (typeof PROFILES === 'undefined' || typeof LOGOS === 'undefined')) {
   // accounts.js did not arrive, so there are no Accounts to draw. The page stands as it does without scripts (the
-  // .no-demo rules in styles.css), with the Mac capture in place of the tiles.
+  // .no-demo rules in styles.css), with an iPhone capture in place of the tiles.
   document.documentElement.classList.add('no-demo');
   const capture = document.createElement('img');
   capture.className = 'capture';
-  capture.src = 'assets/images/mac-personal.jpg';
-  capture.width = 1600;
-  capture.height = 1000;
-  capture.alt = 'AuthSome on a Mac. The chosen account and its 2FA code across the top, and the other accounts in a grid below.';
+  capture.src = 'assets/images/shot-personal.jpg';
+  capture.width = 270;
+  capture.height = 587;
+  capture.alt = 'AuthSome on iPhone. The Personal profile, tinted orange by its chosen account.';
   document.querySelector('#tiles').after(capture);
 } else if (screenElement) {
   const PERIOD = 30;

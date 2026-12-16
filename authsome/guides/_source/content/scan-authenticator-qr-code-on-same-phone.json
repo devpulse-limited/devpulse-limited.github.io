@@ -29,7 +29,7 @@
     {
       "h2": "Where AuthSome Fits",
       "nav": "Where AuthSome Fits",
-      "html": "<p>AuthSome is our own free authenticator app for iPhone, iPad, and Mac, and it has the setup key route and the screenshot route. It adds an account from an image of a QR code that you choose from Photos or Files, or paste in, so a screenshot is enough. Or tap <kbd>+</kbd>, then Enter Manually, and paste the setup key. It also takes a pasted setup link, the kind that starts otpauth://, for a service that offers one.</p><p>The same goes for moving out of Google Authenticator when both apps are on one phone. AuthSome reads the Google Authenticator export QR codes from screenshots. See <a href=\"../export-google-authenticator-to-another-app/\">how to export Google Authenticator to another app</a>.</p><p>AuthSome needs iOS 26, iPadOS 26, or macOS 26 or later, and there is no Android version.</p>"
+      "html": "<p>AuthSome is our own free authenticator app for iPhone and iPad, and it has the setup key route and the screenshot route. It adds an account from an image of a QR code that you choose from Photos or Files, or paste in, so a screenshot is enough. Or tap <kbd>+</kbd>, then Enter Manually, and paste the setup key. It also takes a pasted setup link, the kind that starts otpauth://, for a service that offers one.</p><p>The same goes for moving out of Google Authenticator when both apps are on one phone. AuthSome reads the Google Authenticator export QR codes from screenshots. See <a href=\"../export-google-authenticator-to-another-app/\">how to export Google Authenticator to another app</a>.</p><p>AuthSome needs iOS 26 or iPadOS 26, or later, and there is no Android version.</p>"
     }
   ],
   "faq": [

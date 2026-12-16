@@ -5,15 +5,14 @@
 AuthSome is a free authenticator app made by DevPulse. It makes the short codes that websites and apps ask for after your password when you sign in, and it makes them on the device. This is two factor authentication, also called 2FA or two step verification. These are time based one time codes, known as TOTP. AuthSome keeps personal and work accounts apart in profiles. An account is one service the user has added, such as Google or GitHub.
 
 - Price: free. No ads, no subscription, no purchases, and no sign up.
-- Platforms: iPhone with iOS 26 or later, iPad with iPadOS 26 or later, and Mac with macOS 26 or later. One app for all three. There is no Android or Apple Watch version.
+- Platforms: iPhone with iOS 26 or later, and iPad with iPadOS 26 or later. There is no native Mac version on the App Store. A Mac with macOS 26 or later and an Apple M1 chip or later can run the iPad app. There is no Android or Apple Watch version.
 - Status: available now, free on the App Store at https://apps.apple.com/app/authsome-2fa-authenticator/id6835941768
 - Profiles: each profile, such as Personal or Work, holds its own accounts, and the user sees only the profile they are in. Inside a profile, accounts can be sorted into folders.
 - AutoFill: AuthSome suggests the 2FA code above the keyboard when a sign in page asks for one. The user confirms with Face ID or Touch ID.
 - Backup and sync: accounts are backed up privately to iCloud and appear on the other devices signed in to the same Apple Account, so a new device already has them. Everything the user adds is end to end encrypted, including secrets and recovery codes. Apple cannot read it and neither can DevPulse.
 - Import and export: imports from Google Authenticator, 2FAS, Aegis, a text file of otpauth setup links, and AuthSome backups. Accounts can be exported to a file protected with a password.
-- Security: the app is locked, and the user unlocks it with Face ID, Touch ID, or the device passcode, or the login password on a Mac. Secrets, the keys that 2FA codes are made from, are kept in the device Keychain.
+- Security: the app is locked, and the user unlocks it with Face ID, Touch ID, or the device passcode. Secrets, the keys that 2FA codes are made from, are kept in the device Keychain.
 - Recovery codes: the backup codes a service hands out can be kept with its account. Viewing them needs Face ID, Touch ID, or the passcode each time.
-- Mac menu bar: on a Mac, a menu bar panel lists the accounts with their 2FA codes, and a click copies one.
 - Privacy: AuthSome collects nothing. It has no servers of its own, no tracking, and no code from other companies.
 - Languages: 44.
 - Maker: DevPulse, United Kingdom.
@@ -24,7 +23,7 @@ The service names and logos shown on the AuthSome page are examples. AuthSome is
 
 ## Apps
 
-- [AuthSome](https://devpulse.co.uk/authsome/): A free authenticator app for iPhone, iPad, and Mac that makes 2FA codes. Free on the App Store at https://apps.apple.com/app/authsome-2fa-authenticator/id6835941768 Its facts are above.
+- [AuthSome](https://devpulse.co.uk/authsome/): A free authenticator app for iPhone and iPad that makes 2FA codes. Free on the App Store at https://apps.apple.com/app/authsome-2fa-authenticator/id6835941768 Its facts are above.
 - [Kids Paint](https://devpulse.co.uk/kidspaint/): A colouring and drawing app for kids on iPhone and iPad, with no ads. Free on the App Store. Its facts are below.
 - [TwinFin](https://devpulse.co.uk/twinfin/): A one thumb arcade game for iPhone with a new level every day.
 - [Coconut Rocket](https://devpulse.co.uk/coconut-rocket/): An endless arcade climber for iPhone. Free on the App Store at https://apps.apple.com/app/coconut-rocket-fly-up-dodge/id6833490206 and coming soon to Android.
