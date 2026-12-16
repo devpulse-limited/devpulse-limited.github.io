@@ -1,0 +1,109 @@
+{
+  "slug": "parental-controls-on-ipad",
+  "order": 17,
+  "query": "parental controls ipad",
+  "title": "Parental Controls on iPad, Step by Step for a Young Child",
+  "meta_title": "Parental Controls on iPad. Step by Step for iPadOS 27",
+  "description": "Set up parental controls on an iPad for a young child. The iPadOS 27 steps for purchases, websites, time limits, and an iPad you share.",
+  "card": "The iPadOS 27 steps for purchases, websites, and time limits, for a child's own iPad or one you share.",
+  "campaign": "parental-controls",
+  "lede": "The parental controls on an iPad are in Settings, under Screen Time. If your child has their own iPad, set them up from your own iPhone or iPad, under Family and then your child's name. If your child borrows your iPad, set a Screen Time passcode, block In-App Purchases, ask for a password for anything else, and use Guided Access to keep them in one app.",
+  "sections": [
+    {
+      "h2": "Start With Whose iPad It Is",
+      "nav": "Whose iPad Is It",
+      "html": "<p>The right steps depend on who the iPad belongs to.</p><ul><li><strong>Your child has their own iPad.</strong> Give them a Child Account in your Family Sharing group. You can then manage their iPad from your own device. Start with the next section.</li><li><strong>Your child borrows your iPad.</strong> You do not need a Child Account to block purchases or lock the iPad to one app. Go to <a href=\"#your-own-ipad\">the steps for an iPad you share</a>.</li></ul><p>Apple redesigned its parental controls in iPadOS 27, so many older guides show menus that have moved. The steps here come from Apple's support pages as they were on 16 December 2026. To see which version an iPad has, open Settings, tap General, then About. If yours cannot update, see <a href=\"#older-ipads\">the older names</a> further down.</p>"
+    },
+    {
+      "h2": "Set Up a Child's Own iPad",
+      "nav": "A Child's Own iPad",
+      "html": "<p>Do this on your own iPhone or iPad, apart from step 3 and any update to your child's iPad in step 4.</p><ol><li><strong>Set up Family Sharing.</strong> Open Settings, tap your name, then tap Family and follow the steps.</li><li><strong>Create a Child Account.</strong> In Settings, tap Family, then the Add Member button, then Create Child Account. Enter the correct date of birth, because Apple uses it to choose age appropriate settings.</li><li><strong>Connect your child's iPad.</strong> Your child needs to be signed in on their iPad with their own account. You can do this while setting up a new iPad. If you chose a child age range during set up and skipped the account, open Settings on their iPad and tap Connect to Family.</li><li><strong>Update the family's devices.</strong> Apple says the new controls need version 27 of the software on the devices in your Family Sharing group. Once they are updated, open Settings, tap Family, then Get Started, and follow the steps to upgrade.</li><li><strong>Turn on the controls.</strong> In Settings, tap Family, then your child's name, then Screen Time, and follow the steps.</li><li><strong>Lock them with a passcode.</strong> On your child's page, tap Passcode and Management, then Lock Screen Time Settings. Choose four digits that are not the code that unlocks the iPad.</li></ol><p>In the UK, a child under 13 cannot create an Apple Account without a parent or guardian. Apple may also ask you to confirm that you are 18 or older. You can use a credit card, a passport, a driving licence, some proof of age cards, or a selfie. Apple does not accept a debit card for this.</p><p>Make sure you are in your child's contacts on their iPad. Apple says this is needed so that their requests can reach you.</p>"
+    },
+    {
+      "h2": "Approve Apps, Purchases, and Websites",
+      "nav": "Apps and Websites",
+      "html": "<p>Ask to Buy and Ask to Browse send a request to you instead of letting your child go ahead. Open Settings on your own iPhone or iPad, tap Family, then tap your child's name. Then tap Apps and Websites, and Restrictions.</p><ul><li><strong>Ask to Buy.</strong> Tap Ask to Buy and turn on Require Purchase Approval. You then approve or decline new apps and purchases inside apps.</li><li><strong>Ask to Browse.</strong> Under Websites, tap Filtering and choose Approved Websites Only. Your child can then open only the websites you have approved, in Safari and other supported browsers.</li></ul><p>Apple says both are on by default for children under 13, though ages and defaults can vary by country, so check them yourself. In some places Ask to Buy cannot be turned off for a child. A request that you do not answer within 24 hours lapses, and your child has to ask again.</p><p>Ask to Buy has gaps. Apple says you will not get a request when your child downloads something they already bought, installs an update, or uses a redemption code.</p><p>To block one app or website, go back to Apps and Websites and tap its name in the list. Tap Block App or Block Website, then tap again to confirm.</p>"
+    },
+    {
+      "h2": "Set Time Limits and a Bedtime",
+      "nav": "Time Limits",
+      "html": "<p>Both of these are on your child's page under Family in Settings.</p><ul><li><strong>Time Allowances</strong> set how long. Tap Time Allowances, tap the Add button, and follow the steps. You can set one daily total, then adjust categories such as Games and Entertainment.</li><li><strong>Screen Time Schedule</strong> sets when. Tap Screen Time Schedule, turn on Schedule, then tap Add Schedule and choose the days. Tap Add Time Window to name a time, such as bedtime, set its hours, and choose which kinds of app are allowed.</li></ul><p>Look at Always Allowed too. Apps listed there stay open when the allowance has run out. Apple includes FaceTime, Maps, Phone, and Messages by default, so your child can reach you. If you do not want one of them available at bedtime, tap Always Allowed, then the Edit or Remove button beside it. That change applies all day, not only at bedtime.</p><p>Buttons on your child's page let you pause most apps when you need their attention, or allow unlimited use for something like a long journey.</p><p>Not sure how much time to allow? Our guide to <a href=\"../screen-time-for-toddlers/\">screen time for toddlers</a> sets out the UK guidance by age.</p>"
+    },
+    {
+      "h2": "Check Content, Contacts, and Photos",
+      "nav": "Content and Contacts",
+      "html": "<p>Open Settings on your own iPhone or iPad, tap Family, then tap your child's name.</p><ul><li><strong>Age ratings.</strong> Tap Content and Privacy Restrictions, then choose a type of content, such as apps, films, or TV programmes, and set an age rating. Apple applies many of these settings from your child's age, and you can change them.</li><li><strong>Contacts.</strong> Tap Allowed Contacts, turn on Manage Contacts, and choose the people you approve for calls and messages.</li><li><strong>Communication Safety.</strong> Tap Communication Safety and check that it is on. It blurs photos and videos that appear to show nudity. From iPadOS 27 it also looks for gore and violence. Apple says it is on by default for children with the latest software. The check happens on the device, and Apple says it does not get access to the pictures.</li></ul>"
+    },
+    {
+      "h2": "If Your Child Uses Your iPad",
+      "nav": "An iPad You Share",
+      "id": "your-own-ipad",
+      "html": "<p>These steps are all on the iPad itself.</p><ol><li><strong>Turn on Screen Time.</strong> Open Settings, tap Screen Time, then Manage Screen Time, then Turn On App and Website Activity.</li><li><strong>Set a Screen Time passcode.</strong> In Screen Time, tap Passcode and Management, then Lock Screen Time Settings.</li><li><strong>Block purchases inside apps.</strong> In Screen Time, tap Apps and Websites, then App Store. Tap In-app Purchases and select Blocked. This covers purchases inside apps only, so Apple also suggests requiring a password for every purchase when a child uses your device.</li><li><strong>Keep them in one app.</strong> Guided Access locks the iPad to a single app, and can set a time limit. Our iPad drawing guide has <a href=\"../drawing-app-for-kids-ipad/#guided-access\">the Guided Access steps</a>.</li></ol><p class=\"caution\">Add Screen Time Passcode Recovery when the iPad offers it, and remember which Apple Account you used. Apple says that without that account you will not be able to remove or reset the passcode.</p><p>If Share Across Devices is on, the limits and schedules you set on your iPad also apply to your iPhone and Mac. To keep them apart, open Screen Time, tap Manage Screen Time, and turn off Share Across Devices.</p>"
+    },
+    {
+      "h2": "Choose Apps That Need Fewer Controls",
+      "nav": "Choosing Apps",
+      "html": "<p>Look for no adverts, no chat, and a grown up check before anything is bought or shared. Our guide to <a href=\"../apps-for-3-year-olds/\">apps for 3 year olds</a> has a full checklist.</p><p>Kids Paint, the colouring app we make, has no ads, no chat, and no public profiles. A grown up check comes before buying or sharing. It does offer an optional subscription, so the purchase settings above are still worth having.</p>{{app}}<p>Sit with your child when you can, and try each new app yourself first.</p>"
+    },
+    {
+      "h2": "If the iPad Has Older Software",
+      "nav": "Older iPads",
+      "id": "older-ipads",
+      "html": "<p>Some older iPads cannot run iPadOS 27. Open Settings, tap General, then Software Update to see what yours can install. Apple says you can keep using the previous version of Screen Time if a device in your family cannot update. It also says you can still manage the settings on your child's device directly.</p><p>On iPadOS 26, open Settings, tap Screen Time, then tap your child's name under Family. The names are different there, and Ask to Browse is not available. These are the closest matches.</p><div class=\"table-scroll\"><table><caption>Screen Time names, old and new</caption><thead><tr><th>What you want</th><th>iPadOS 26</th><th>iPadOS 27</th></tr></thead><tbody><tr><td>Set times when most apps are off</td><td>Downtime</td><td>Screen Time Schedule</td></tr><tr><td>Limit the time spent in apps</td><td>App Limits</td><td>Time Allowances</td></tr><tr><td>Choose who your child can contact</td><td>Communication Limits</td><td>Allowed Contacts</td></tr></tbody></table></div><p>On iPadOS 26, Apple says limits can be ignored by default once they are reached. Set a Screen Time passcode, then tap Downtime and turn on Block at Downtime. Without it, your child sees a reminder but can choose to carry on.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where are the parental controls on an iPad?",
+      "a": "In Settings, under Screen Time. To manage a child's own iPad from yours on iPadOS 27, open Settings, tap Family, then tap your child's name."
+    },
+    {
+      "q": "Can I control my child's iPad from my iPhone?",
+      "a": "Yes, if you are the Family Sharing organiser or a parent or guardian in the group, and your child has a Child Account in it. Open Settings, tap Family, then tap your child's name. If some devices are not updated yet, you may need to change the settings on your child's iPad with the Screen Time passcode."
+    },
+    {
+      "q": "How do I set a time limit on an iPad for a child?",
+      "a": "On iPadOS 27, open Settings, tap Family, tap your child's name, then Time Allowances. On iPadOS 26, use App Limits in Screen Time, set a Screen Time passcode, and turn on Block at Downtime so that limits cannot be ignored. For one sitting on your own iPad, Guided Access can set a time limit for a single app."
+    },
+    {
+      "q": "How do I block an app on my child's iPad?",
+      "a": "On your own device with iPadOS 27 or iOS 27, open Settings, tap Family, then your child's name. Tap Apps and Websites, tap the app, then Block App, and tap again to confirm. The app is not deleted, and you can unblock it at any time."
+    },
+    {
+      "q": "Can my child turn the parental controls off?",
+      "a": "Not without the Screen Time passcode, once you have set one. Choose a code they will not guess, and do not let them watch you type it. Apple sends you a notification when the passcode is used on your child's device."
+    },
+    {
+      "q": "What if I forget the Screen Time passcode?",
+      "a": "On your own iPad, open Settings, tap Screen Time, then Passcode and Management. Tap Change Screen Time Passcode, then tap it again. You confirm with Face ID or the passcode that unlocks the iPad, and may be asked for the Apple Account you used to set it up. For a child in your Family Sharing group, change it on your own device. Apple's steps for iPadOS 27 ask for the old passcode, so keep a note of it somewhere safe, and contact Apple Support if it is lost."
+    }
+  ],
+  "sources": [
+    "apple-parental-controls",
+    "apple-screen-time-child",
+    "apple-parental-controls-update",
+    "apple-family-sharing",
+    "apple-child-account",
+    "apple-uk-age",
+    "apple-screen-time-passcode",
+    "apple-change-screen-time-passcode",
+    "apple-ask-to-buy",
+    "apple-ask-to-browse",
+    "apple-schedules-allowances",
+    "apple-always-allowed",
+    "apple-quick-adjust",
+    "apple-communication-safety",
+    "apple-block-purchases",
+    "apple-screen-time-own-ipad",
+    "apple-guided-access",
+    "apple-screen-time-child-ipados-26",
+    "apple-screen-time-ipados-26"
+  ],
+  "related": [
+    "drawing-app-for-kids-ipad",
+    "screen-time-for-toddlers",
+    "apps-for-3-year-olds"
+  ],
+  "published": "2026-12-16",
+  "modified": "2026-12-16"
+}

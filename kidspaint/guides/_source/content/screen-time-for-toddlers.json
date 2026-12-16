@@ -36,7 +36,7 @@
     {
       "h2": "Tools That Help You Keep to It",
       "nav": "Helpful Tools",
-      "html": "<p>On an iPhone or iPad, Guided Access can keep the device in one app and lock the screen when a time limit you choose is up. Screen Time can block purchases inside apps. Our guide to <a href=\"../drawing-app-for-kids-ipad/\">setting up an iPad for a child</a> has the steps for both.</p>"
+      "html": "<p>On an iPhone or iPad, Guided Access can keep the device in one app and lock the screen when a time limit you choose is up. Screen Time can block purchases inside apps. Our guide to <a href=\"../drawing-app-for-kids-ipad/\">setting up an iPad for a child</a> has the steps for both. Our guide to <a href=\"../parental-controls-on-ipad/\">parental controls on iPad</a> covers daily time limits.</p>"
     }
   ],
   "faq": [
@@ -82,7 +82,8 @@
     "colouring-app-offline",
     "christmas-activities-for-toddlers",
     "car-journey-activities-for-kids",
-    "apps-for-3-year-olds"
+    "apps-for-3-year-olds",
+    "parental-controls-on-ipad"
   ],
   "published": "2026-11-19",
   "modified": "2026-12-13"

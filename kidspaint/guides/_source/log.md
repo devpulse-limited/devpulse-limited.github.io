@@ -10,3 +10,4 @@ One line per run, written by publish.py live or by a run that stopped. See DAILY
 - 2026-12-11 apps-for-3-year-olds. Live. Sitemap submitted. Google index status that day: URL is unknown to Google.
 - 2026-12-13 screen-time-for-toddlers. Live. Sitemap submitted. Google index status that day: Submitted and indexed.
 - 2026-12-14 mess-free-painting-for-toddlers. Live. Sitemap submitted. Google index status that day: URL is unknown to Google.
+- 2026-12-15 finger-painting-for-toddlers. Live. Sitemap submitted. Google index status that day: URL is unknown to Google.

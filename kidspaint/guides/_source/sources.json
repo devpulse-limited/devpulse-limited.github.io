@@ -53,5 +53,21 @@
   "art-at-the-start-paints": {"name": "Art at the Start, University of Dundee, Home Made, Safe to Taste, Paints", "url": "https://sites.dundee.ac.uk/artatthestart/home-made-safe-to-taste-paints/"},
   "bsi-finger-paints": {"name": "BSI, Safety of Toys, Finger Paints, Requirements and Test Methods", "url": "https://knowledge.bsigroup.com/products/safety-of-toys-finger-paints-requirements-and-test-methods-2"},
   "nhs-poisoning": {"name": "NHS, Poisoning", "url": "https://www.nhs.uk/conditions/poisoning/"},
-  "nhs-food-allergies": {"name": "NHS, Food Allergies in Babies and Young Children", "url": "https://www.nhs.uk/baby/weaning-and-feeding/food-allergies-in-babies-and-young-children/"}
+  "nhs-food-allergies": {"name": "NHS, Food Allergies in Babies and Young Children", "url": "https://www.nhs.uk/baby/weaning-and-feeding/food-allergies-in-babies-and-young-children/"},
+  "apple-parental-controls": {"name": "Apple Support, Set Up Parental Controls to Manage Your Child's iPhone or iPad", "url": "https://support.apple.com/en-gb/105121"},
+  "apple-screen-time-child": {"name": "Apple Support, Use Screen Time to Manage Your Child's iPhone or iPad", "url": "https://support.apple.com/en-gb/108806"},
+  "apple-parental-controls-update": {"name": "Apple Support, Update Your Family Devices for New Parental Controls", "url": "https://support.apple.com/en-gb/guide/child-safety/jrzvk3ml3unm/web"},
+  "apple-schedules-allowances": {"name": "Apple Support, Set Up Screen Time Schedules and Time Allowances", "url": "https://support.apple.com/en-gb/guide/child-safety/azgjjn208bw9/web"},
+  "apple-always-allowed": {"name": "Apple Support, Choose Apps and People to Always Allow on Your Child's Device", "url": "https://support.apple.com/en-gb/guide/child-safety/j103x81xtz4g/web"},
+  "apple-quick-adjust": {"name": "Apple Support, Quickly Adjust Your Child's Screen Time Settings", "url": "https://support.apple.com/en-gb/guide/child-safety/new8r0p02h10/web"},
+  "apple-screen-time-passcode": {"name": "Apple Support, How to Create a Screen Time Passcode on an iPhone or iPad", "url": "https://support.apple.com/en-gb/126533"},
+  "apple-change-screen-time-passcode": {"name": "Apple Support, Change Your Screen Time Passcode on an iPhone or iPad", "url": "https://support.apple.com/en-gb/102677"},
+  "apple-child-account": {"name": "Apple Support, Create an Apple Account for Your Child", "url": "https://support.apple.com/en-gb/102617"},
+  "apple-family-sharing": {"name": "Apple Support, How to Set Up Family Sharing on Your iPhone or iPad", "url": "https://support.apple.com/en-gb/108380"},
+  "apple-uk-age": {"name": "Apple Support, Age Requirements for Managing an Apple Account in the UK", "url": "https://support.apple.com/en-gb/126788"},
+  "apple-ask-to-browse": {"name": "Apple Support, Use Ask to Browse to Approve the Websites Your Child Can Access", "url": "https://support.apple.com/en-gb/127512"},
+  "apple-communication-safety": {"name": "Apple Support, About Communication Safety on Your Child's Apple Device", "url": "https://support.apple.com/en-gb/105069"},
+  "apple-screen-time-own-ipad": {"name": "Apple Support, Set Up Screen Time for Yourself on iPad", "url": "https://support.apple.com/en-gb/guide/ipad/ipad88efc1ad/ipados"},
+  "apple-screen-time-ipados-26": {"name": "Apple Support, Set Schedules With Screen Time on iPad, iPadOS 26", "url": "https://support.apple.com/en-gb/guide/ipad/ipad37239c84/26/ipados/26"},
+  "apple-screen-time-child-ipados-26": {"name": "Apple Support, Set Up Screen Time for a Child on iPad, iPadOS 26", "url": "https://support.apple.com/en-gb/guide/ipad/ipadb15cb886/26/ipados/26"}
 }

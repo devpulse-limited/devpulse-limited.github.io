@@ -22,7 +22,7 @@
     {
       "h2": "Use Ask to Buy for a Child's Own Apple Account",
       "nav": "Ask to Buy",
-      "html": "<p>With Ask to Buy, when a child asks for an app or an in app purchase, the family organiser or a parent gets a notification to approve or decline it. Apple says it applies whatever the app's age rating. It also says that, depending on where you live, Ask to Buy is on by default for children under 18 and cannot be turned off.</p><p>Your child needs their own Apple Account in your Family Sharing group. Then follow these steps on your own iPhone or iPad, not your child's.</p><ol><li>Open Settings and tap Family.</li><li>Tap your child's name, then Apps and Websites.</li><li>Tap Restrictions, then Ask to Buy, and turn on Require Purchase Approval.</li></ol>"
+      "html": "<p>With Ask to Buy, when a child asks for an app or an in app purchase, the family organiser or a parent gets a notification to approve or decline it. Apple says it applies whatever the app's age rating. It also says that, depending on where you live, Ask to Buy is on by default for children under 18 and cannot be turned off.</p><p>Your child needs their own Apple Account in your Family Sharing group. Then follow these steps on your own iPhone or iPad, not your child's.</p><ol><li>Open Settings and tap Family.</li><li>Tap your child's name, then Apps and Websites.</li><li>Tap Restrictions, then Ask to Buy, and turn on Require Purchase Approval.</li></ol><p>For websites, time limits, and the rest of the settings, see our guide to <a href=\"../parental-controls-on-ipad/\">parental controls on iPad</a>.</p>"
     },
     {
       "h2": "Lock the iPad to One App With Guided Access",
@@ -64,7 +64,8 @@
     "colouring-app-offline",
     "free-colouring-app-no-subscription",
     "colouring-app-for-toddlers",
-    "apps-for-3-year-olds"
+    "apps-for-3-year-olds",
+    "parental-controls-on-ipad"
   ],
   "published": "2026-11-19",
   "modified": "2026-12-06"
